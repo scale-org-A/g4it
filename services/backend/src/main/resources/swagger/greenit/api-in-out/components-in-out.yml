@@ -1,0 +1,789 @@
+openapi: "3.0.3"
+info:
+  title: Swagger GreenIT - Open API 3.0 - Components in out
+  description: This is a GreenIT Server based on the OpenAPI 3.0 specification.
+  version: "1.0.0"
+
+components:
+  schemas:
+    InAiServiceRest:
+      description: In AI Service
+      type: object
+      required: [ serviceName, provider, model, outputTokens ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        inventoryId:
+          type: integer
+          format: int64
+        digitalServiceUid:
+          type: string
+          maxLength: 255
+        digitalServiceVersionUid:
+          type: string
+          maxLength: 255
+        serviceName:
+          type: string
+          maxLength: 255
+        provider:
+          type: string
+          maxLength: 255
+        model:
+          type: string
+          maxLength: 255
+        outputTokens:
+          type: integer
+          format: int64
+        location:
+          type: string
+          maxLength: 255
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        source:
+          type: string
+          maxLength: 255
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+    InNonItActivityRest:
+      description: In Non-IT Activity
+      type: object
+      required: [ activityName, reference, quantity ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        inventoryId:
+          type: integer
+          format: int64
+        activityName:
+          type: string
+          maxLength: 255
+        reference:
+          type: string
+          maxLength: 255
+        quantity:
+          type: integer
+          format: int64
+        entity:
+          type: string
+          maxLength: 255
+        source:
+          type: string
+          maxLength: 255
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+    InAiServiceViewRest:
+      description: In AI Service (view with selected fields only)
+      type: object
+      properties:
+        serviceName:
+          type: string
+          maxLength: 255
+        provider:
+          type: string
+          maxLength: 255
+        outputTokens:
+          type: integer
+          format: int64
+        location:
+          type: string
+          maxLength: 255
+        commonFilters:
+          type: array
+          items:
+            type: string
+            maxLength: 255
+    InDatacenterRest:
+      description: Version
+      type: object
+      required: [ name, location, pue ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+          maxLength: 255
+        inventoryId:
+          type: integer
+          format: int64
+        digitalServiceUid:
+          type: string
+          maxLength: 255
+        digitalServiceVersionUid:
+          type: string
+          maxLength: 255
+        fullName:
+          type: string
+          maxLength: 255
+        location:
+          type: string
+          maxLength: 50
+          pattern: "^[A-Za-zÀ-ÖØ-öø-ÿ' ,-]+$"
+        pue:
+          type: number
+          format: double
+          minimum: 0
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+    InPhysicalEquipmentRest:
+      description: Version
+      type: object
+      required: [ name, quantity ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+          maxLength: 255
+        inventoryId:
+          type: integer
+          format: int64
+        digitalServiceUid:
+          type: string
+          maxLength: 255
+        digitalServiceVersionUid:
+          type: string
+          maxLength: 255
+        datacenterName:
+          type: string
+          maxLength: 255
+        location:
+          type: string
+          maxLength: 50
+          pattern: "^[A-Za-zÀ-ÖØ-öø-ÿ' ,-]+$"
+        quantity:
+          type: number
+          format: double
+          minimum: 0
+        numberOfUsers:
+          type: number
+          format: double
+          minimum: 0
+        type:
+          type: string
+          maxLength: 255
+        model:
+          type: string
+          maxLength: 255
+        manufacturer:
+          type: string
+          maxLength: 255
+        datePurchase:
+          type: string
+          format: date
+        dateWithdrawal:
+          type: string
+          format: date
+        cpuType:
+          type: string
+          maxLength: 255
+        cpuCoreNumber:
+          type: number
+          format: double
+          minimum: 0
+        sizeMemoryGb:
+          type: number
+          format: double
+          minimum: 0
+        sizeDiskGb:
+          type: number
+          format: double
+          minimum: 0
+        source:
+          type: string
+          maxLength: 255
+        quality:
+          type: string
+          maxLength: 255
+        description:
+          type: string
+          maxLength: 255
+        electricityConsumption:
+          type: number
+          format: double
+          minimum: 0
+        durationHour:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 8760
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+    InVirtualEquipmentRest:
+      description: Version
+      type: object
+      required: [ name, quantity, infrastructureType ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+          maxLength: 255
+        inventoryId:
+          type: integer
+          format: int64
+        digitalServiceUid:
+          type: string
+          maxLength: 255
+        digitalServiceVersionUid:
+          type: string
+          maxLength: 255
+        datacenterName:
+          type: string
+          maxLength: 255
+        physicalEquipmentName:
+          type: string
+          maxLength: 255
+        quantity:
+          type: number
+          format: double
+          minimum: 0
+        infrastructureType:
+          type: string
+          maxLength: 255
+        instanceType:
+          type: string
+          maxLength: 255
+        type:
+          type: string
+          maxLength: 255
+        provider:
+          type: string
+          maxLength: 255
+        location:
+          type: string
+          maxLength: 50
+          pattern: "^[A-Za-zÀ-ÖØ-öø-ÿ' ,-]+$"
+        durationHour:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 8784
+        workload:
+          type: number
+          format: double
+          minimum: 0
+        electricityConsumption:
+          type: number
+          format: double
+          minimum: 0
+        vcpuCoreNumber:
+          type: number
+          format: double
+          minimum: 0
+        sizeMemoryGb:
+          type: number
+          format: double
+          minimum: 0
+        sizeDiskGb:
+          type: number
+          format: double
+          minimum: 0
+        allocationFactor:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+    InApplicationRest:
+      description: Version
+      type: object
+      required: [ name, environment ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        inventoryId:
+          type: integer
+          format: int64
+        digitalServiceUid:
+          type: string
+          maxLength: 255
+        name:
+          type: string
+          maxLength: 255
+        environment:
+          type: string
+          maxLength: 255
+        datacenterName:
+          type: string
+          maxLength: 255
+        physicalEquipmentName:
+          type: string
+          maxLength: 255
+        virtualEquipmentName:
+          type: string
+          maxLength: 255
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+            maxLength: 255
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+    OutPhysicalEquipmentRest:
+      description: Out virtual equipment rest
+      type: object
+      properties:
+        name:
+          type: string
+        criterion:
+          type: string
+        lifecycleStep:
+          type: string
+        statusIndicator:
+          type: string
+        datacenterName:
+          type: string
+        location:
+          type: string
+        equipmentType:
+          type: string
+        engineName:
+          type: string
+        engineVersion:
+          type: string
+        referentialVersion:
+          type: string
+        unit:
+          type: string
+        reference:
+          type: string
+        hostingEfficiency:
+          type: string
+        countValue:
+          type: number
+        unitImpact:
+          type: number
+          format: double
+        peopleEqImpact:
+          type: number
+          format: double
+        electricityConsumption:
+          type: number
+          format: double
+        quantity:
+          type: number
+          format: double
+        numberOfUsers:
+          type: number
+          format: double
+        lifespan:
+          type: number
+          format: double
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: string
+        source:
+          type: string
+    OutVirtualEquipmentRest:
+      description: Out virtual equipment rest
+      type: object
+      properties:
+        name:
+          type: string
+        criterion:
+          type: string
+        lifecycleStep:
+          type: string
+        datacenterName:
+          type: string
+        physicalEquipmentName:
+          type: string
+        infrastructureType:
+          type: string
+        instanceType:
+          type: string
+        type:
+          type: string
+        provider:
+          type: string
+        equipmentType:
+          type: string
+        location:
+          type: string
+        engineName:
+          type: string
+        engineVersion:
+          type: string
+        referentialVersion:
+          type: string
+        statusIndicator:
+          type: string
+        countValue:
+          type: number
+        quantity:
+          type: number
+          format: double
+        unitImpact:
+          type: number
+          format: double
+        peopleEqImpact:
+          type: number
+          format: double
+        electricityConsumption:
+          type: number
+          format: double
+        unit:
+          type: string
+        usageDuration:
+          type: number
+          format: double
+        workload:
+          type: number
+          format: double
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filtersPhysicalEquipment:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: string
+        source:
+          type: string
+    OutApplicationRest:
+      description: Out virtual equipment rest
+      type: object
+      properties:
+        name:
+          type: string
+        virtualEquipmentName:
+          type: string
+        environment:
+          type: string
+        criterion:
+          type: string
+        lifecycleStep:
+          type: string
+        location:
+          type: string
+        equipmentType:
+          type: string
+        engineName:
+          type: string
+        engineVersion:
+          type: string
+        referentialVersion:
+          type: string
+        statusIndicator:
+          type: string
+        unit:
+          type: string
+        countValue:
+          type: number
+        unitImpact:
+          type: number
+          format: double
+        peopleEqImpact:
+          type: number
+          format: double
+        electricityConsumption:
+          type: number
+          format: double
+        quantity:
+          type: number
+          format: double
+        provider:
+          type: string
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filtersPhysicalEquipment:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filtersVirtualEquipment:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: string
+
+    OutAiRecommendationRest:
+      description: AI recommendation output from out_ai_reco table
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        taskId:
+          type: integer
+          format: int64
+        electricityConsumption:
+          type: number
+          format: double
+        runtime:
+          type: integer
+          format: int64
+        recommendations:
+          type: string
+        digitalServiceUid:
+          type: string
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+
+    DigitalServiceVersionUidRest:
+      description: Digital Service Version Uids
+      type: object
+      properties:
+        digitalServiceVersionUid1:
+          type: string
+        digitalServiceVersionUid2:
+          type: string
+
+    DigitalServiceVersionComparison:
+      type: object
+      description: "Comparison data of a single digital service version"
+      properties:
+        versionId:
+          type: string
+        versionName:
+          type: string
+        physicalEquipment:
+          type: array
+          items:
+            $ref: "#/components/schemas/OutPhysicalEquipmentRest"
+        virtualEquipment:
+          type: array
+          items:
+            $ref: "#/components/schemas/OutVirtualEquipmentRest"
+        aiService:
+          type: array
+          items:
+            $ref: "#/components/schemas/OutAiServiceRest"
+
+    DigitalServiceVersionComparisonRest:
+      type: array
+      minItems: 2
+      maxItems: 2
+      items:
+        $ref: "#/components/schemas/DigitalServiceVersionComparison"
+
+    digitalServiceVersionUidPathParam:
+      in: path
+      name: digitalServiceVersionUid
+      schema:
+        type: string
+      required: true
+      description: The digital service version uid.
+
+    OutAiServiceRest:
+      description: Out AI service rest
+      type: object
+      properties:
+        name:
+          type: string
+        criterion:
+          type: string
+        lifecycleStep:
+          type: string
+        provider:
+          type: string
+        model:
+          type: string
+        location:
+          type: string
+        engineName:
+          type: string
+        engineVersion:
+          type: string
+        referentialVersion:
+          type: string
+        statusIndicator:
+          type: string
+        countValue:
+          type: number
+        quantity:
+          type: number
+          format: double
+        unitImpact:
+          type: number
+          format: double
+        peopleEqImpact:
+          type: number
+          format: double
+        unit:
+          type: string
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        filters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: string
+        source:
+          type: string
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+
+    OutNonItActivityRest:
+      description: Out Non-IT activity rest
+      type: object
+      properties:
+        name:
+          type: string
+        criterion:
+          type: string
+        lifecycleStep:
+          type: string
+        category:
+          type: string
+        subcategory:
+          type: string
+        reference:
+          type: string
+        itemType:
+          type: string
+          description: Item type resolved from the reference
+        itemCategory:
+          type: string
+          description: Macro category of this item type
+        statusIndicator:
+          type: string
+        quantity:
+          type: integer
+          format: int64
+        unitImpact:
+          type: number
+          format: double
+        peopleEqImpact:
+          type: number
+          format: double
+        unit:
+          type: string
+        commonFilters:
+          type: array
+          maxItems: 5
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: string
+        source:
+          type: string
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time

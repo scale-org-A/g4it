@@ -1,0 +1,701 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-ref_lifecycle_step
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_lifecycle_step
+            columns:
+              - column:
+                  name: code
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_lifecycle_step_pk
+              - column:
+                  name: label
+                  type: varchar(255)
+
+  - changeSet:
+      id: referential-init-ref_lifecycle_step-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_lifecycle_step
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: code
+                  type: varchar(255)
+              - column:
+                  name: label
+                  type: varchar(255)
+            file: db/changelog/referential-data/ref_lifecycle_step.csv
+            tableName: ref_lifecycle_step
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_criterion
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_criterion
+            columns:
+              - column:
+                  name: code
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_criterion_pk
+              - column:
+                  name: label
+                  type: varchar(255)
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: unit
+                  type: varchar(255)
+
+  - changeSet:
+      id: referential-init-ref_criterion-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_criterion
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: label
+                  type: varchar(255)
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: unit
+                  type: varchar(255)
+            primaryKey: code
+            file: db/changelog/referential-data/ref_criterion.csv
+            tableName: ref_criterion
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_hypothesis
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_hypothesis
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_hypothesis_pk
+              - column:
+                  name: code
+                  type: varchar(255)
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: value
+                  type: double
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+        - addUniqueConstraint:
+            columnNames: code, subscriber
+            constraintName: ref_hypothesis_unique
+            tableName: ref_hypothesis
+
+  - changeSet:
+      id: referential-init-ref_hypothesis-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_hypothesis
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: code
+                  type: varchar(255)
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: value
+                  type: double
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+            file: db/changelog/referential-data/ref_hypothesis.csv
+            primaryKey: id
+            tableName: ref_hypothesis
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_item_type
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_item_type
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_item_type_pk
+              - column:
+                  name: type
+                  type: varchar(255)
+              - column:
+                  name: category
+                  type: varchar(255)
+              - column:
+                  name: comment
+                  type: varchar(255)
+              - column:
+                  name: default_lifespan
+                  type: double
+              - column:
+                  name: is_server
+                  type: boolean
+                  constraints:
+                    nullable: false
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: ref_default_item
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+        - addUniqueConstraint:
+            columnNames: type, subscriber
+            constraintName: ref_item_type_unique
+            tableName: ref_item_type
+
+  - changeSet:
+      id: referential-init-ref_item_type-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_item_type
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: type
+                  type: varchar(255)
+              - column:
+                  name: category
+                  type: varchar(255)
+              - column:
+                  name: comment
+                  type: varchar(255)
+              - column:
+                  name: default_lifespan
+                  type: double
+              - column:
+                  name: is_server
+                  type: boolean
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: ref_default_item
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+            file: db/changelog/referential-data/ref_item_type.csv
+            primaryKey: id
+            tableName: ref_item_type
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_item_impact
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_item_impact
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  incrementBy: 100
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_item_impact_pk
+              - column:
+                  name: criterion
+                  type: varchar(255)
+              - column:
+                  name: lifecycle_step
+                  type: varchar(255)
+              - column:
+                  name: name
+                  type: varchar(255)
+              - column:
+                  name: category
+                  type: varchar(255)
+              - column:
+                  name: avg_electricity_consumption
+                  type: double
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: location
+                  type: varchar(255)
+              - column:
+                  name: level
+                  type: varchar(255)
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: tier
+                  type: varchar(255)
+              - column:
+                  name: unit
+                  type: varchar(255)
+              - column:
+                  name: value
+                  type: double
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+        - addUniqueConstraint:
+            columnNames: name, lifecycle_step, criterion, subscriber
+            constraintName: ref_item_impact_unique
+            tableName: ref_item_impact
+
+  - changeSet:
+      id: referential-init-ref_item_impact-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_item_impact
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: criterion
+                  type: varchar(255)
+              - column:
+                  name: lifecycle_step
+                  type: varchar(255)
+              - column:
+                  name: name
+                  type: varchar(255)
+              - column:
+                  name: category
+                  type: varchar(255)
+              - column:
+                  name: avg_electricity_consumption
+                  type: double
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: location
+                  type: varchar(255)
+              - column:
+                  name: level
+                  type: varchar(255)
+              - column:
+                  name: source
+                  type: varchar(255)
+              - column:
+                  name: tier
+                  type: varchar(255)
+              - column:
+                  name: unit
+                  type: varchar(255)
+              - column:
+                  name: value
+                  type: double
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+              - column:
+                  name: version
+                  type: varchar(255)
+            file: db/changelog/referential-data/ref_item_impact.csv
+            primaryKey: id
+            tableName: ref_item_impact
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_matching_item
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_matching_item
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ref_matching_item_pk
+              - column:
+                  name: item_source
+                  type: varchar(255)
+              - column:
+                  name: ref_item_target
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+        - addUniqueConstraint:
+            columnNames: item_source, subscriber
+            constraintName: ref_matching_item_unique
+            tableName: ref_matching_item
+
+  - changeSet:
+      id: referential-init-ref_matching_item-table
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_matching_item
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  name: item_source
+                  type: varchar(255)
+              - column:
+                  name: ref_item_target
+                  type: varchar(255)
+              - column:
+                  name: subscriber
+                  type: varchar(255)
+            file: db/changelog/referential-data/ref_matching_item.csv
+            primaryKey: id
+            tableName: ref_matching_item
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-ref_item_impact_indexes
+      author: G4IT Dev Team
+      changes:
+        - createIndex:
+            tableName: ref_item_impact
+            indexName: idx_ref_item_impact_name
+            unique: false
+            columns:
+              - column:
+                  name: name
+        - createIndex:
+            tableName: ref_item_impact
+            indexName: idx_ref_item_impact_category
+            unique: false
+            columns:
+              - column:
+                  name: category
+
+  - changeSet:
+      id: add-water-use-criterion
+      author: G4IT Dev Team
+      preConditions:
+        - onFail: MARK_RAN
+        - not:
+            sqlCheck:
+              expectedResult: "1"
+              sql: "SELECT COUNT(*) FROM ref_criterion WHERE code = 'WATER_USE'"
+      changes:
+        - insert:
+            tableName: ref_criterion
+            columns:
+              - column:
+                  name: code
+                  value: "WATER_USE"
+              - column:
+                  name: label
+                  value: "Water use"
+              - column:
+                  name: description
+                  value: "Depletion of available water depending on local water scarcity and water needs for human activities and ecosystem integrity."
+              - column:
+                  name: unit
+                  value: "m3 eq"
+
+  - changeSet:
+      id: add-ref-item-impact-data-for-water-use-criterion
+      author: G4IT Dev Team
+      preConditions:
+        - onFail: MARK_RAN
+        - sqlCheck:
+            expectedResult: "0"
+            sql: |
+              SELECT COUNT(*)
+              FROM ref_item_impact
+              WHERE criterion = 'WATER_USE'
+
+      changes:
+        - loadData:
+            file: db/changelog/data/data_for_ref_item_impact_water_use.csv
+            tableName: ref_item_impact
+            separator: ","
+            encoding: UTF-8
+            columns:
+              - column:
+                  name: criterion
+              - column:
+                  name: lifecycle_step
+              - column:
+                  name: name
+              - column:
+                  name: category
+              - column:
+                  name: avg_electricity_consumption
+                  type: NUMERIC
+                  defaultValueComputed: NULL
+              - column:
+                  name: location
+              - column:
+                  name: level
+              - column:
+                  name: source
+              - column:
+                  name: tier
+              - column:
+                  name: unit
+              - column:
+                  name: value
+                  type: NUMERIC
+
+  - changeSet:
+      id: update-ref-sustainable-individual-package-water-use
+      author: G4IT Dev Team
+
+      changes:
+        - update:
+            tableName: ref_sustainable_individual_package
+            columns:
+              - column:
+                  name: individual_sustainable_package
+                  valueNumeric: 22750
+            where: criteria = 'Water use'
+
+
+  # ADD WORKSPACE COLUMN
+  - changeSet:
+      id: add-workspace-id
+      author: G4IT Dev Team
+      changes:
+
+        - addColumn:
+            tableName: ref_item_type
+            columns:
+              - column:
+                  name: workspace_id
+                  type: BIGINT
+
+        - addColumn:
+            tableName: ref_item_impact
+            columns:
+              - column:
+                  name: workspace_id
+                  type: BIGINT
+
+        - addColumn:
+            tableName: ref_matching_item
+            columns:
+              - column:
+                  name: workspace_id
+                  type: BIGINT
+
+  # ADD COMMENTS
+  - changeSet:
+      id: add-workspace-comments
+      author: G4IT Dev Team
+      changes:
+        - setColumnRemarks:
+            tableName: ref_item_type
+            columnName: workspace_id
+            remarks: "Workspace scope (FK to g4it_organization.id). NULL = platform reference data"
+
+        - setColumnRemarks:
+            tableName: ref_item_impact
+            columnName: workspace_id
+            remarks: "Workspace scope (FK to g4it_organization.id). NULL = platform reference data"
+
+        - setColumnRemarks:
+            tableName: ref_matching_item
+            columnName: workspace_id
+            remarks: "Workspace scope (FK to g4it_organization.id). NULL = platform reference data"
+
+  # ADD INDEXES (PERFORMANCE)
+  - changeSet:
+      id: add-workspace-indexes
+      author: G4IT Dev Team
+      changes:
+        - createIndex:
+            tableName: ref_item_type
+            indexName: idx_ref_item_type_workspace
+            columns:
+              - column:
+                  name: workspace_id
+
+        - createIndex:
+            tableName: ref_item_impact
+            indexName: idx_ref_item_impact_workspace
+            columns:
+              - column:
+                  name: workspace_id
+
+        - createIndex:
+            tableName: ref_matching_item
+            indexName: idx_ref_matching_item_workspace
+            columns:
+              - column:
+                  name: workspace_id
+
+  - changeSet:
+      id: add-hide-reference-values-updated
+      author: G4IT Dev Team
+      preConditions:
+        onFail: MARK_RAN
+        onError: HALT
+        not:
+          columnExists:
+            tableName: ref_item_impact
+            columnName: is_hidden
+      changes:
+        - addColumn:
+            tableName: ref_item_impact
+            columns:
+              - column:
+                  name: is_hidden
+                  type: boolean
+                  defaultValueBoolean: true
+                  constraints:
+                    nullable: true
+
+        - update:
+            tableName: ref_item_impact
+            columns:
+              - column:
+                  name: is_hidden
+                  valueBoolean: false
+            where: LOWER(source) LIKE '%base impacts%'
+
+        # Create index on source column
+        - createIndex:
+            indexName: idx_ref_item_impact_source
+            tableName: ref_item_impact
+            columns:
+              - column:
+                  name: source
+
+  - changeSet:
+      id: add-barcode-scanner-using-impact-and-update-poe-sources
+      author: G4IT Dev Team
+      changes:
+        - sql:
+            splitStatements: true
+            stripComments: false
+            sql: |
+              -- Add USING step rows for Barcode scanner (12 criteria)
+              INSERT INTO ref_item_impact (
+                  name,
+                  category,
+                  level,
+                  tier,
+                  lifecycle_step,
+                  criterion,
+                  avg_electricity_consumption,
+                  source,
+                  unit,
+                  value
+              )
+              SELECT
+                  'Barcode scanner',
+                  'Specific',
+                  '2-Equipement',
+                  'End-user/Terminals',
+                  'USING',
+                  c.criterion,
+                  0,
+                  'This step is an addition by G4IT Team to avoid error on indicators for POE equipment',
+                  'Item',
+                  0
+              FROM (
+                  SELECT DISTINCT criterion
+                  FROM ref_item_impact
+                  LIMIT 12
+              ) c
+              WHERE NOT EXISTS (
+                  SELECT 1
+                  FROM ref_item_impact rii
+                  WHERE rii.name = 'Barcode scanner'
+                    AND rii.lifecycle_step = 'USING'
+                    AND rii.criterion = c.criterion
+              );
+              
+              -- Update source value for WiFi hotspot USING steps
+              UPDATE ref_item_impact
+              SET source = 'This step is an addition by G4IT Team to avoid error on indicators for POE equipment'
+              WHERE lifecycle_step = 'USING'
+                AND name IN ('wifi-hotspot-1', 'WiFi hotspot');
+
+  - changeSet:
+      id: change-ref-item-impact-description-to-text
+      author: G4IT Dev Team
+      changes:
+        - modifyDataType:
+            tableName: ref_item_impact
+            columnName: description
+            newDataType: text

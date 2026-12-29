@@ -1,0 +1,107 @@
+<app-inventories-header-footprint
+    [inventory]="inventory()"
+    [inventoryId]="inventoryId"
+    [indicatorType]="'equipment'"
+>
+    <div headerActions class="flex align-items-center gap-3">
+        <p-button
+            #filterButton
+            (onClick)="filterSidebarVisible = true"
+            styleClass="uppercase"
+            id="filter"
+            icon="pi pi-sliders-v"
+            [label]="'digital-services.configure-view' | translate"
+            [ariaLabel]="'digital-services.configure-view' | translate"
+        ></p-button>
+        <dataviz-filter [allFilters]="allUnmodifiedFilters"></dataviz-filter>
+    </div>
+</app-inventories-header-footprint>
+
+<p-scrollPanel [style]="{ width: '100%', height: 'calc(100vh - 170px)' }">
+    <div class="bg-white mt-2">
+        <app-indicator-section
+            [stats]="keyIndicatorStats()"
+            [infoText]="'inventories-footprint.global.key-indicators-info' | translate"
+            [isApplication]="false"
+        ></app-indicator-section>
+        <div
+            class="bg-white mt-1 mb-3 footprint-dashboard-container-app-criteria grid w-full"
+        >
+            <div
+                class="bg-white"
+                [ngClass]="!isCollapsed ? 'col-12 xl:col-3' : 'col-fixed w-7rem'"
+            >
+                <app-impact-sidebar
+                    [(isCollapsed)]="isCollapsed"
+                    [impacts]="impacts"
+                    [selectedCriteria]="selectedCriteria"
+                    [selectedUnit]="selectedUnit"
+                    [entityName]="inventory().name"
+                    [isAllowedWrite$]="userService.isAllowedInventoryWrite$"
+                    (selectedCriteriaChange)="handleChartChange($event)"
+                    (displayPopup)="displayPopupFct()"
+                ></app-impact-sidebar>
+            </div>
+            <div
+                class="bg-gray-color mt-2 mb-5 flex-1 min-w-0"
+                [ngClass]="!isCollapsed ? 'col-12 xl:col-9' : 'col'"
+            >
+                <div class="bg-white m-3 pb-3">
+                    @if (footprintStore.criteria() === multiCriteria) {
+                        <app-inventories-multicriteria-footprint
+                            [footprint]="allUnmodifiedFootprint()"
+                            [filterFields]="filterFields"
+                            [datacenters]="allUnmodifiedDatacenters()"
+                            [equipments]="allUnmodifiedEquipments()"
+                            [inVirtualEquipments]="transformedInVirtualEquipments()"
+                            [inventory]="inventory()"
+                            [sourceList]="sourceList()"
+                        ></app-inventories-multicriteria-footprint>
+                    } @else {
+                        <app-inventories-critere-footprint
+                            [footprint]="allUnmodifiedFootprint()"
+                            [criteriaFootprint]="allUnmodifiedCriteriaFootprint"
+                            [filterFields]="filterFields"
+                            [datacenters]="allUnmodifiedDatacenters()"
+                            [equipments]="allUnmodifiedEquipments()"
+                            [inVirtualEquipments]="transformedInVirtualEquipments()"
+                            [inventory]="inventory()"
+                            [sourceList]="sourceList()"
+                        ></app-inventories-critere-footprint>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</p-scrollPanel>
+
+@if (displayPopup) {
+    <app-criteria-popup
+        [displayPopup]="displayPopup"
+        [type]="'inventory'"
+        [organization]="organization"
+        [workspace]="workspace"
+        [inventory]="inventory()"
+        [selectedCriteriaIS]="selectedCriterias"
+        (outSaveInventory)="saveInventory($event)"
+        (outClose)="displayPopup = false"
+    ></app-criteria-popup>
+}
+
+@if (filterSidebarVisible) {
+    <p-drawer [(visible)]="filterSidebarVisible" position="right" styleClass="w-5">
+        <ng-template #headless>
+            <app-configure-view-filters
+                (filtersApplied)="handleFilters($event)"
+                (sidebarVisibleChange)="
+                    filterButton?.el?.nativeElement?.querySelector('button')?.focus();
+                    filterSidebarVisible = $event
+                "
+                [enableDataInconsistency]="inventory().enableDataInconsistency"
+                [selectedUnit]="selectedUnit"
+                [keyIndicatorOptions]="keyIndicatorOptions()"
+                [selectedKeyIndicators]="displayedKeyIndicatorIds()"
+            ></app-configure-view-filters>
+        </ng-template>
+    </p-drawer>
+}

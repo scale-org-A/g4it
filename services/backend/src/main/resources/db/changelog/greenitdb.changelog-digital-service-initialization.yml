@@ -1,0 +1,1122 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-digital-service-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: digital_service_pk
+                    valueComputed: UUID()
+              - column:
+                  name: name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: organization
+                  type: varchar(255)
+                  constraints:
+                    nullable: true
+                    foreignKeyName: digitalservice_organization_fk
+                    references: organization(name)
+              - column:
+                  name: user_name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: last_calculation_date
+                  type: timestamp
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-digital-service-version-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: digital_service_version
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: digital_service_version_pk
+                    valueComputed: UUID()
+              - column:
+                  name: description
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: last_calculation_date
+                  type: timestamp
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+              - column:
+                  name: item_id
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    referencedTableName: digital_service
+                    referencedColumnNames: uid
+                    foreignKeyName: digital_service_version_item_id_fk
+                    deleteCascade: true
+              - column:
+                  name: version_type
+                  type: varchar(50)
+              - column:
+                  name: note_id
+                  type: bigint
+                  constraints:
+                    referencedTableName: note
+                    referencedColumnNames: id
+                    foreignKeyName: note_id_digital_service_version_fk
+                    deleteCascade: true
+              - column:
+                  name: criteria
+                  type: varchar(255) array
+              - column:
+                  name: created_by
+                  type: bigint
+              - addUniqueConstraint:
+                  columnNames: item_id, description
+                  constraintName: digital_service_version_unique
+                  tableName: digital_service_version
+
+  - changeSet:
+      id: create-terminal-referential
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_device_type
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: device_type_ref_id_pk
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: reference
+                  type: varchar(255)
+              - column:
+                  name: external_referential_description
+                  type: text
+              - column:
+                  name: lifespan
+                  type: number
+              - column:
+                  name: source
+                  type: text
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: varchar(255)
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: lifespan
+                  type: double
+              - column:
+                  header: source
+                  type: text
+            file: db/changelog/data/ref_terminal_device_type.csv
+            primaryKey: id
+            tableName: ref_device_type
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: delete-obsolete-ref_device_type-data
+      author: G4IT Dev Team
+      context: local
+      changes:
+        - delete:
+            tableName: ref_device_type
+            where: "1=1"
+
+  - changeSet:
+      id: referential-init-ref_device_type-table
+      author: G4IT Dev Team
+      context: local
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_device_type
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: varchar(255)
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: lifespan
+                  type: double
+              - column:
+                  header: source
+                  type: text
+            file: db/changelog/referential-data/ref_device_type.csv
+            primaryKey: id
+            tableName: ref_device_type
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-terminal-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: terminal
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: terminal_pk
+                    valueComputed: UUID()
+              - column:
+                  name: digital_service_uid
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    foreignKeyName: terminal-ditalservice-fk
+                    references: digital_service(uid)
+              - column:
+                  name: device_type
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: terminal-devicetype-fk
+                    references: ref_device_type(id)
+              - column:
+                  name: country
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: number_of_users
+                  type: integer
+                  constraints:
+                    nullable: false
+              - column:
+                  name: daily_usage_time_per_user
+                  type: integer
+                  constraints:
+                    nullable: false
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-network-type-ref-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_network_type
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: network_type_ref_id_pk
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: reference
+                  type: varchar(255)
+              - column:
+                  name: external_referential_description
+                  type: text
+              - column:
+                  name: type
+                  type: varchar(255)
+              - column:
+                  name: annual_quantity_of_go
+                  type: integer
+              - column:
+                  name: country
+                  type: varchar(255)
+              - column:
+                  name: source
+                  type: text
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: varchar(255)
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: type
+                  type: varchar(255)
+              - column:
+                  header: annual_quantity_of_go
+                  type: integer
+              - column:
+                  header: country
+                  type: varchar(255)
+              - column:
+                  header: source
+                  type: text
+            file: db/changelog/data/ref_network_type.csv
+            primaryKey: id
+            tableName: ref_network_type
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: delete-obsolete-ref_network_type-data
+      author: G4IT Dev Team
+      context: local
+      changes:
+        - delete:
+            tableName: ref_network_type
+            where: "1=1"
+
+  - changeSet:
+      id: referential-init-ref_network_type-table
+      author: G4IT Dev Team
+      context: local
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_network_type
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: varchar(255)
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: type
+                  type: varchar(255)
+              - column:
+                  header: annual_quantity_of_go
+                  type: integer
+              - column:
+                  header: country
+                  type: varchar(255)
+              - column:
+                  header: source
+                  type: text
+            file: db/changelog/referential-data/ref_network_type.csv
+            primaryKey: id
+            tableName: ref_network_type
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-network-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: network
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: network_pk
+                    valueComputed: UUID()
+              - column:
+                  name: digital_service_uid
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    foreignKeyName: network-ditalservice-fk
+                    references: digital_service(uid)
+              - column:
+                  name: network_type
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: network-networktype-fk
+                    references: ref_network_type(id)
+              - column:
+                  name: daily_quantity_of_gb_exchanged
+                  type: double
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-server-host-ref-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_server_host
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: server_host_ref_id_pk
+              - column:
+                  name: description
+                  type: text
+              - column:
+                  name: reference
+                  type: varchar(255)
+              - column:
+                  name: external_referential_description
+                  type: text
+              - column:
+                  name: type
+                  type: varchar(255)
+              - column:
+                  name: nb_of_vcpu
+                  type: int
+              - column:
+                  name: total_disk
+                  type: int
+              - column:
+                  name: lifespan
+                  type: double
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: text
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: type
+                  type: varchar(255)
+              - column:
+                  header: nb_of_vcpu
+                  type: int
+              - column:
+                  header: total_disk
+                  type: int
+              - column:
+                  header: lifespan
+                  type: double
+            file: db/changelog/data/ref_server_host.csv
+            primaryKey: id
+            tableName: ref_server_host
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: delete-obsolete-ref_server_host-data
+      author: G4IT Dev Team
+      context: local
+      changes:
+        - delete:
+            tableName: ref_server_host
+            where: "1=1"
+
+  - changeSet:
+      id: referential-init-ref_server_host-table
+      author: G4IT Dev Team
+      context: local
+      preConditions:
+        onFail: MARK_RAN
+        sqlCheck:
+          expectedResult: 0
+          sql: SELECT COUNT(*) FROM ref_server_host
+      changes:
+        - loadData:
+            columns:
+              - column:
+                  header: description
+                  type: varchar(255)
+              - column:
+                  header: reference
+                  type: text
+              - column:
+                  header: external_referential_description
+                  type: text
+              - column:
+                  header: type
+                  type: varchar(255)
+              - column:
+                  header: nb_of_vcpu
+                  type: int
+              - column:
+                  header: total_disk
+                  type: int
+              - column:
+                  header: lifespan
+                  type: double
+            file: db/changelog/referential-data/ref_server_host.csv
+            primaryKey: id
+            tableName: ref_server_host
+            separator: ;
+            encoding: UTF-8
+
+  - changeSet:
+      id: create-datacenter-digital-service-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: datacenter_digital_service
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: datacenter_digital_service_pk
+                    valueComputed: UUID()
+              - column:
+                  name: digital_service_uid
+                  type: varchar(255)
+                  constraints:
+                    foreignKeyName: datacenter-ditalservice-fk
+                    references: digital_service(uid)
+              - column:
+                  name: name
+                  type: varchar(255)
+              - column:
+                  name: location
+                  type: varchar(255)
+              - column:
+                  name: pue
+                  type: double
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-server-characteristic-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: server_characteristic
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: server_characteristic_pk
+              - column:
+                  name: type
+                  type: varchar(255)
+              - column:
+                  name: characteristic_value
+                  type: int
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-server-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: server
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: server_pk
+                    valueComputed: UUID()
+              - column:
+                  name: digital_service_uid
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    foreignKeyName: server-digitalservice-fk
+                    references: digital_service(uid)
+              - column:
+                  name: server_characteristic_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: server-characteristic-fk
+                    references: server_characteristic(id)
+              - column:
+                  name: datacenter_uid
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    foreignKeyName: server-datacenterditalservice-fk
+                    references: datacenter_digital_service(uid)
+              - column:
+                  name: server_host_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: server-serverhost-fk
+                    references: ref_server_host(id)
+              - column:
+                  name: name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: mutualization_type
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: type
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: quantity
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: lifespan
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: annual_electricity_consumption
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: annual_operating_time
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-virtual-equipment-characteristic-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: virtual_equipment_characteristic
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: virtual_equipment_characteristic_pk
+              - column:
+                  name: type
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: characteristic_value
+                  type: double
+                  constraints:
+                    nullable: false
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: create-virtual-equipment-digital-service-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: virtual_equipment_digital_service
+            columns:
+              - column:
+                  name: uid
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: virtual_equipment_digital_service_pk
+                    valueComputed: UUID()
+              - column:
+                  name: server_uid
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    foreignKeyName: virtualequipmentditalservice-server-fk
+                    references: server(uid)
+              - column:
+                  name: virtual_equipment_characteristic_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: virtualequipment-virtualequipmentcharacteristic-fk
+                    references: virtual_equipment_characteristic(id)
+              - column:
+                  name: name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: quantity
+                  type: integer
+                  constraints:
+                    nullable: false
+              - column:
+                  name: annual_usage_time
+                  type: double
+                  constraints:
+                    nullable: false
+              - column:
+                  name: creation_date
+                  type: timestamp
+              - column:
+                  name: last_update_date
+                  type: timestamp
+
+  - changeSet:
+      id: rename-and-recalculate-values-network-terminal-daily-to-yearly
+      author: G4IT Dev Team
+      changes:
+        - renameColumn:
+            columnDataType: int
+            newColumnName: yearly_quantity_of_gb_exchanged
+            oldColumnName: daily_quantity_of_gb_exchanged
+            schemaName: public
+            tableName: network
+        - renameColumn:
+            columnDataType: int
+            newColumnName: yearly_usage_time_per_user
+            oldColumnName: daily_usage_time_per_user
+            schemaName: public
+            tableName: terminal
+        - sql: UPDATE public.network SET yearly_quantity_of_gb_exchanged = yearly_quantity_of_gb_exchanged * 365;
+        - sql: UPDATE public.terminal SET yearly_usage_time_per_user = yearly_usage_time_per_user * 365 / 60;
+
+  - changeSet:
+      id: add-note-to-digital-service
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: note_id
+                  type: bigint
+                  constraints:
+                    nullable: true
+                    foreignKeyName: note_id_ds_fk
+                    references: note(id)
+                    deleteCascade: true
+
+  - changeSet:
+      id: add-lifespan-to-terminal
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: terminal
+            columns:
+              - column:
+                  name: lifespan
+                  type: double
+        - sql:
+            UPDATE public.terminal t SET lifespan = (select lifespan from public.ref_device_type rf where rf.id = t.device_type) WHERE lifespan IS NULL;
+
+  - changeSet:
+      id: modifyDataType-avgTime-terminal
+      author: G4IT Dev Team
+      changes:
+        - modifyDataType:
+            columnName: yearly_usage_time_per_user
+            newDataType: double
+            schemaName: public
+            tableName: terminal
+
+  - changeSet:
+      id: add-column-criteria-digital_service
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: criteria
+                  type: varchar(255) array
+
+  - changeSet:
+      id: add-column-is_new_arch-digital_service
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: is_new_arch
+                  type: boolean
+                  defaultValue: false
+        - sql: update digital_service set is_new_arch = false where is_new_arch is null;
+
+  - changeSet:
+      id: add-column-is_migrated-digital_service
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: is_migrated
+                  type: boolean
+                  defaultValue: false
+        - sql: update digital_service set is_migrated = false where is_migrated is null;
+
+  - changeSet:
+      id: update-default-arch-status-digital_service-table
+      author: G4IT Dev Team
+      changes:
+        - sql: update digital_service set is_new_arch = false where is_new_arch is null;
+        - sql: update digital_service set is_migrated = false where is_migrated is null;
+
+
+  - changeSet:
+      id: add-column-is_ai
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: is_ai
+                  type: boolean
+                  defaultValue: false
+
+  - changeSet:
+      id: add-compatible-ecomind-to-reDeviceType
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: ref_device_type
+            columns:
+              - column:
+                  name: compatible_ecomind
+                  type: BOOLEAN
+                  defaultValueBoolean: false
+        - update:
+            tableName: ref_device_type
+            columns:
+              - column:
+                  name: compatible_ecomind
+                  valueBoolean: true
+            where: description IN ('Laptop', 'Desktop')
+        - insert:
+            tableName: ref_device_type
+            columns:
+              - column:
+                  name: description
+                  value: Server
+              - column:
+                  name: reference
+                  value: blade-server-28
+              - column:
+                  name: external_referential_description
+                  value: Server
+              - column:
+                  name: lifespan
+                  valueNumeric: 10
+              - column:
+                  name: source
+                  value: "Data for test"
+              - column:
+                  name: compatible_ecomind
+                  valueBoolean: true
+  - changeSet:
+      id: rollback-add-compatible-ecomind-to-refDeviceType
+      author: G4IT Dev Team
+      changes:
+        - delete:
+            tableName: ref_device_type
+            where: description = 'Server'
+        - dropColumn:
+            tableName: ref_device_type
+            columnName: compatible_ecomind
+  - changeSet:
+      id: create-ref-ecomind-type-ai-table
+      author: G4IT Dev Team
+      changes:
+        - createTable:
+            tableName: ref_ecomind_type_ai
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: ecomind_type_ref_id_pk
+              - column:
+                  name: description
+                  type: varchar(255)
+              - column:
+                  name: reference
+                  type: varchar(255)
+              - column:
+                  name: external_referential_description
+                  type: text
+              - column:
+                  name: lifespan
+                  type: number
+        - insert:
+            tableName: ref_ecomind_type_ai
+            columns:
+              - column:
+                  name: description
+                  value: Server
+              - column:
+                  name: reference
+                  value: blade-server-28
+              - column:
+                  name: external_referential_description
+                  value: Server
+              - column:
+                  name: lifespan
+                  valueNumeric: 10
+        - insert:
+            tableName: ref_ecomind_type_ai
+            columns:
+              - column:
+                  name: description
+                  value: Desktop
+              - column:
+                  name: reference
+                  value: desktop-4
+              - column:
+                  name: external_referential_description
+                  value: Desktop/ 1 CPU 192 mm² 14 nm lithography, 16 GB RAM, 2000 GB HDD, 512 GB SSD, separated graphic card 363 mm² 28 nm lithography
+              - column:
+                  name: lifespan
+                  valueNumeric: 6
+        - insert:
+            tableName: ref_ecomind_type_ai
+            columns:
+              - column:
+                  name: description
+                  value: Laptop
+              - column:
+                  name: reference
+                  value: laptop-3
+              - column:
+                  name: external_referential_description
+                  value: Laptop/ 15.6 inches display, 1 CPU 126 mm² 14 nm lithography, 16 GB RAM, 512 GB SSD, separated graphic card 445 mm² 12 nm lithography
+              - column:
+                  name: lifespan
+                  valueNumeric: 5
+
+  - changeSet:
+      id: add-default-value-columns-to-ref-ecomind-type-ai
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: ref_ecomind_type_ai
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  type: float
+              - column:
+                  name: default_gpu_count
+                  type: bigint
+              - column:
+                  name: default_gpu_memory
+                  type: bigint
+              - column:
+                  name: default_ram_size
+                  type: float
+              - column:
+                  name: default_datacenter_pue
+                  type: float
+  - changeSet:
+      id: insert-default-value-to-ref-ecomind-type-ai
+      author: G4IT Dev Team
+      changes:
+        - update:
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  value: 30
+              - column:
+                  name: default_gpu_count
+                  value: 2
+              - column:
+                  name: default_gpu_memory
+                  value: 32
+              - column:
+                  name: default_ram_size
+                  value: 64
+              - column:
+                  name: default_datacenter_pue
+                  value: 1.5
+            tableName: ref_ecomind_type_ai
+            where: description='Server' and reference='blade-server-28'
+        - update:
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  value: 8
+              - column:
+                  name: default_gpu_count
+                  value: 1
+              - column:
+                  name: default_gpu_memory
+                  value: 12
+              - column:
+                  name: default_ram_size
+                  value: 32
+              - column:
+                  name: default_datacenter_pue
+                  value: 1
+            tableName: ref_ecomind_type_ai
+            where: description='Desktop' and reference='desktop-4'
+        - update:
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  value: 8
+              - column:
+                  name: default_gpu_count
+                  value: 0
+              - column:
+                  name: default_gpu_memory
+                  value: 0
+              - column:
+                  name: default_ram_size
+                  value: 16
+              - column:
+                  name: default_datacenter_pue
+                  value: 1
+            tableName: ref_ecomind_type_ai
+            where: description='Laptop' and reference='laptop-3'
+
+  - changeSet:
+      id: add-column-enableDataInconsistency-digital_service
+      author: G4IT Dev Team
+      changes:
+        - addColumn:
+            tableName: digital_service
+            columns:
+              - column:
+                  name: enable_data_inconsistency
+                  type: boolean
+                  defaultValue: false
+
+  - changeSet:
+      id: update-default-values-in-ref-ecomind-type-ai-table
+      author: G4IT Dev Team
+      changes:
+        - update:
+            columns:
+              - column:
+                  name: reference
+                  value: blade-server--48
+              - column:
+                  name: default_cpu_cores
+                  value: 2
+              - column:
+                  name: default_gpu_count
+                  value: 1
+              - column:
+                  name: default_gpu_memory
+                  value: 32
+              - column:
+                  name: default_ram_size
+                  value: 128
+            tableName: ref_ecomind_type_ai
+            where: description='Server' and reference='blade-server-28'
+        - update:
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  value: 1
+              - column:
+                  name: default_gpu_count
+                  value: 0
+              - column:
+                  name: default_gpu_memory
+                  value: 0
+              - column:
+                  name: default_ram_size
+                  value: 16
+            tableName: ref_ecomind_type_ai
+            where: description='Desktop' and reference='desktop-4'
+        - update:
+            columns:
+              - column:
+                  name: default_cpu_cores
+                  value: 1
+              - column:
+                  name: default_gpu_count
+                  value: 0
+              - column:
+                  name: default_gpu_memory
+                  value: 0
+              - column:
+                  name: default_ram_size
+                  value: 16
+            tableName: ref_ecomind_type_ai
+            where: description='Laptop' and reference='laptop-3'

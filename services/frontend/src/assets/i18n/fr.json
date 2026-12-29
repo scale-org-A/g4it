@@ -1,0 +1,1659 @@
+﻿{
+    "common": {
+        "yes": "Oui",
+        "no": "Non",
+        "powered-by": "Maintenu par ",
+        "powered-by-sopra": "Maintenu par Sopra Steria",
+        "open-time": "4h00 - 19h00",
+        "user-info": "Utilisateur",
+        "lang": "Langue",
+        "button": "Bouton",
+        "open-hours": "Heures d'ouverture",
+        "french": "Français",
+        "french-button": "Sélectionner traduction française",
+        "english": "Anglais",
+        "english-button": "Sélectionner traduction anglaise",
+        "cancel": "Annuler",
+        "edition": "Édition",
+        "delete": "Supprimer",
+        "edit": "Modifier",
+        "create": "Créer",
+        "save": "Sauvegarder",
+        "upload": "Charger",
+        "reset": "Réinitialiser par défaut",
+        "settings": "Paramètres",
+        "next": "Suivant",
+        "previous": "Précédent",
+        "mandatory": "est obligatoire",
+        "optional": "Optionnel",
+        "calculate": "Calculer mon impact",
+        "duplicate": "DUPLIQUER",
+        "add": "Ajouter",
+        "attention": "Attention",
+        "error": "Erreur",
+        "success": "Succès",
+        "heading": "Titre",
+        "subheading": "Sous-titre",
+        "normal": "Normal",
+        "min": "doit être supérieure ou égale à 1",
+        "peopleeq": "Hab. eq.",
+        "peopleeq-min": "hab. eq.",
+        "peopleeq-full": "habitant équivalent",
+        "peopleeq-full-capital": "Habitant équivalent",
+        "unit-of-criterion": "Unité du critère",
+        "no-data": "Aucun résultats disponibles",
+        "loading": "Chargement en cours",
+        "choose-file": "Importer un fichier",
+        "allowed-extensions": "Extensions prises en charges :",
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "email": "Email",
+        "disconnect": "Se déconnecter",
+        "resourcesPopup": {
+            "delete-question": "Voulez-vous vraiment supprimer cette ressource ?"
+        },
+        "week": {
+            "monday": "Lundi",
+            "tuesday": "Mardi",
+            "wednesday": "Mercredi",
+            "thursday": "Jeudi",
+            "friday": "Vendredi",
+            "saturday": "Samedi",
+            "sunday": "Dimanche"
+        },
+        "selected": "Sélectionné",
+        "not-selected": "Non sélectionné",
+        "parameters": "Paramètres",
+        "administration": "Administration",
+        "homepage": "Page d'accueil",
+        "home": "Accueil",
+        "workspace-name": "Espace de travail",
+        "access-filters": "Accéder aux filtres de mes indicateurs",
+        "refresh": "Actualiser",
+        "all": "Tout sélectionner",
+        "empty": "Non renseigné",
+        "organization": "Organisation",
+        "organization-management": "Gestion des organisations",
+        "list-of": "Liste de ",
+        "organizations": "organisations ",
+        "change-organization": "Choisir l'organisation ",
+        "accessibility": {
+            "fold": "Voir plus de détails pour l'inventaire de",
+            "unfold": "Cacher le détail de l'inventaire de",
+            "delete": "Supprimer l'inventaire de",
+            "app": "Voir l'impact des applications pour l'inventaire de",
+            "updateInProgress": "Estimation en cours, {{value}}% déjà atteints'",
+            "preparingResults": "Attendez que vos résultats soient prêts",
+            "eq": "Voir l'impact des équipements pour l'inventaire de",
+            "refresh": "Rafraichir les informations pour l'inventaire de",
+            "addNote": "Cliquer pour ajouter une note",
+            "add-context": "Cliquer pour ajouter le contexte/les hypothèses",
+            "edit-context": "Cliquer pour modifier le contexte/les hypothèses",
+            "attachedNote": "Cliquer pour consulter la Contexte et hypothèses",
+            "download": "Cliquez pour télécharger les résultats",
+            "note": "Note",
+            "accordion-open": "Cliquez pour afficher les sous-domaines",
+            "accordion-close": "Cliquez pour masquer les sous-domaines",
+            "import": "Cliquez pour importer les données de service numériques",
+            "share": "Partager le service numérique",
+            "shared": "Service numérique déjà partagé",
+            "calculate": "Cliquer ici pour calculer votre impact",
+            "add": "Cliquez ici pour ajouter un {{type}}",
+            "close-criteria-dialog": "Cliquez ici pour fermer"
+        },
+        "note": {
+            "add": "Ajouter note",
+            "attached": "Note jointe",
+            "save": "Note sauvegardée avec succès",
+            "delete": "Note supprimée avec succès",
+            "no-content": "Impossible de sauvegarder : la note est vide",
+            "content-length-exceeded": "La taille du contenu dépasse la limite autorisée"
+        },
+        "confirmMessageForEditor": "Êtes-vous sûr de vouloir supprimer cette note ?",
+        "cancelConfirmMsgForEditor": "En quittant cette page, tout travail non sauvegardé sera perdu. Êtes-vous sûr de vouloir continuer ?",
+        "versions": "G4IT version",
+        "updateInProgress": "mise à jour en cours",
+        "preparingResults": "Résultats en cours de préparation",
+        "fileNoLongerAvailable": "La fichier n'est plus disponible",
+        "other": "Autres",
+        "otherLegend": "Autres (inférieur à 1%)",
+        "mailTo": "support.g4it@soprasteria.com",
+        "active-page": "Page active",
+        "running": "En cours",
+        "pending": "En attente",
+        "completed": "Terminé",
+        "completed-with-errors": "Terminé avec erreurs",
+        "failed": "Echoué",
+        "failed-headers": "En-têtes en erreur",
+        "ds-menu": "Menu des services numériques",
+        "left-navigation": "Navigation à gauche",
+        "font-selectbox": "Sélectionnez une police",
+        "size-selectbox": "Sélectionnez une taille",
+        "position-selectbox": "Sélectionnez la position du contenu",
+        "about": "À propos de G4IT",
+        "workspaces": "Vos espaces de travail",
+        "logout": "DÉCONNEXION",
+        "useful-info": "Informations utiles",
+        "useful-line": "Vous trouverez ici quelques informations utiles concernant G4IT.",
+        "support": "Contact",
+        "account-settings": "Paramètres du compte",
+        "help-center": "Centre d'aide",
+        "github-link": "Aller à G4IT GitHub",
+        "boaviztapi-github-link": "Aller à BoaviztAPI GitHub",
+        "doc-link": "Aller à la documentation",
+        "useful-info-desc": "Versions G4IT, heures d'ouverture et contact",
+        "shared-useful-info-desc": "Présentation de G4IT, versions des modules, horaires d'ouverture et contact",
+        "inventories": "Inventaires",
+        "digital-services": "Services numériques",
+        "eco-mind-ai": "EcoMind AI (Bêta)",
+        "skip-to-main-content": "Accéder au contenu principal",
+        "overgreen-logo": "G4IT Logo",
+        "soprasteria-logo": "Sopra Steria Logo",
+        "no-document-upload": "Aucun document téléchargé",
+        "no-month-name-choosen": "Aucun mois ou nom choisi",
+        "workspace": {
+            "create": "Créer un nouvel espace de travail",
+            "mandatory": "Obligatoire",
+            "choose-organisation": "Choisissez une organisation",
+            "no-organization-chosen": "Aucune organisation choisie",
+            "set-workspace-name": "Définir un nom",
+            "no-space-name": "Aucun nom d'espace indiqué",
+            "hint-text": "Avant de créer votre espace, veuillez vérifier dans quelle organisation il sera situé.",
+            "hint-text-workspace-name": "Choisissez un nom pour votre espace de travail. Il ne doit pas dépasser 20 caractères et ne peut contenir ni espaces ni caractères spéciaux.",
+            "select-organisation": "Sélectionnez une organisation",
+            "type-space-name": "Tapez le nom de l'espace",
+            "workspace-created": "Espace de travail créé",
+            "completed": "Complété",
+            "form-description": "Cet espace de travail vous permet d’évaluer l’impact environnemental de vos services numériques et de vos inventaires. Vous pouvez également inviter et gérer des contributeurs pour collaborer à vos évaluations.",
+            "cancel": "Annuler la création",
+            "create-workspace": "Créer un espace de travail",
+            "duplicate-error": "Le nom de l'espace de travail existe déjà",
+            "no-organization": "Aucune organisation correspondant à votre nom de domaine n’a été trouvée. Veuillez contacter votre administrateur pour demander l’accès ou vérifier la configuration de votre organisation.",
+            "space-name-maxlength": "Le nom de l'espace de travail ne doit pas dépasser 20 caractères.",
+            "space-name-pattern": "Les caractères spéciaux @ / ; ? ne sont pas autorisés.",
+            "search-by-name": "Recherche par nom",
+            "search-by-name-label": "Recherche par nom d'espace de travail"
+        },
+        "plus-menu": "Plus",
+        "add-button": "Ajouter",
+        "actions": "Actions",
+        "nav-panel": "Ouvrir le menu de navigation",
+        "key-indicator": "Indicateurs clés",
+        "key-indicators-configure-text": "Les indicateurs affichés par défaut ont été sélectionnés en fonction des résultats de votre évaluation et des principaux facteurs contribuant à l'impact (sur le critère 'Changement climatique') de votre système d'information. Choisissez les indicateurs les plus pertinents pour votre analyse.",
+        "infrastructure": "Infrastructure",
+        "energy": "Énergie",
+        "expand-impact": "Cliquez ici pour développer la section sur l'impact",
+        "collapse-impact": "Cliquez ici pour réduire la section d'impact",
+        "unit-manage": "Gestion des unités",
+        "data-consistency-text": "Afficher les données qui n'ont pas pu être calculées",
+        "unit-manage-text": "Votre choix s'appliquera à toutes les unités",
+        "criteria": "Critères",
+        "renew-service-title": "Prolonger le délai avant la suppression des données",
+        "renew-service-body": "Les données associées à {{serviceName}} expireront le {{expiryDate}}. Si la durée de conservation des données n'est pas renouvelée, elles seront supprimées. Ce mécanisme a été mis en place pour éviter le stockage de données inutiles et ainsi réduire l'impact de G4IT. Pour conserver les données {{retentionDays}} jours de plus, cliquez sur le bouton suivant.",
+        "renew-button": "Prolonger",
+        "renew-button-extended": "Prolongée",
+        "renew-service-success-message": "prolongée avec succès",
+        "renew-service-not-renewed-message": "Impossible de prolonger la période de conservation",
+        "source": {
+            "title": "Source",
+            "engine-title": "Moteurs de calcul utilisés",
+            "reference-title": "Références utilisées",
+            "engine": "Les calculs des équipements physiques sont effectués à l'aide de <strong>NumEcoEval</strong>. </br> Les calculs des équipements virtuels (non basés sur le cloud) sont également gérés par <strong>NumEcoEval</strong>. </br> Pour les équipements virtuels basés sur le cloud, les calculs sont effectués à l'aide de <strong>Boavizta</strong>. </br> Pour les services d'IA, les calculs sont effectués à l'aide de <strong>Ecologits</strong>."
+        },
+        "main-navigation": "Navigation principale",
+        "country.all": "Tous les pays",
+        "entity.all": "Toutes les entités",
+        "equipment.all": "Tous les équipements",
+        "status.all": "Tous les statuts",
+        "environment.all": "Tous les environnements",
+        "equipmentType.all": "Tous les types d'équipements",
+        "lifeCycle.all": "Tous les cycles de vie",
+        "domain.all": "Tous les domaines et sous-domaines",
+        "release-notes": {
+            "title": "Notes de Version",
+            "hide": "Ne plus afficher ces notes de version",
+            "give-feedback": "Donner mon avis",
+            "close": "Fermer"
+        }
+    },
+    "useful-information": {
+        "computing-engines": "Moteurs de calcul",
+        "g4it-line": "Veuillez consulter le détail du contenu de cette version",
+        "documentation": "dans la documentation en ligne",
+        "link-to-github": "lien vers le repertoire github",
+        "overview": "Présentation G4IT",
+        "module-available": "Les modules disponibles"
+    },
+    "errors": {
+        "error-occurred": "Une erreur est survenue"
+    },
+    "digital-services": {
+        "headerForCreatedByMe": "CRÉÉ{{plural}} PAR MOI ({{count}})",
+        "headerForSharedWithMe": "PARTAGÉ{{plural}} AVEC MOI ({{count}})",
+        "not-found": "Le service numérique n'existe pas.",
+        "version-not-found": "Le version du service numérique n'existe pas.",
+        "link-expiry-info": "Le lien suivant peut être partagé avec des personnes ne possédant pas de compte G4IT. Il permet de visualiser les ressources et l'impact du service numérique.",
+        "title": "Mes Services Numériques - {{WorkspaceName}}",
+        "page-title": "Mes Services Numériques",
+        "add": "Evaluer Un Nouveau Service",
+        "empty-digital-services": "Vous n'avez pas de service numérique.",
+        "impacts": "Impacts",
+        "raw": "Unité",
+        "Terminal": "Terminaux",
+        "Server": "Infrastructures privées",
+        "CloudService": "Clouds Publics - IaaS",
+        "AIService": "Service IA",
+        "infrastructure": "Infrastructure",
+        "AiParameters": "Paramètres AI",
+        "Network": "Réseaux",
+        "visualize": "Visualiser",
+        "lifecycle": "Cycle de vie",
+        "vm": "VM",
+        "country": "Pays",
+        "type": "Type",
+        "creatorInfo": "Créateur",
+        "membersInfo": "Membres",
+        "popup": {
+            "delete-question": "Êtes-vous sûr de vouloir supprimer le service numérique",
+            "delete-text": "Toutes les informations et les indicateurs d'impact associés seront définitivement supprimés.",
+            "delete-question-shared": "En supprimant le lien vers ce service numérique, vous n'y aurez plus accès. Êtes-vous sûr ?"
+        },
+        "return": "Retourner à la liste de mes services numériques",
+        "choose-criteria": "Choisir les critères pour le service numérique {{digitalServiceName}}",
+        "criteria-note": "Pour les services d'IA, seuls les facteurs suivants sont pris en compte dans le calcul : changement climatique, épuisement ressources, utilisation des ressources fossiles et utilisation de l'eau.",
+        "delete-criteria": "Supprimer le service numérique {{digitalServiceName}}",
+        "unlink-digital-service": "Supprimer le lien avec le service digital {{digitalServiceName}}",
+        "import": "Importer",
+        "share": "Partager",
+        "shared": "Partagé",
+        "edit-criteria": "GERER LES CRITERES D'IMPACT",
+        "set-view": "Activer la cohérence des données",
+        "link-created": "Partager le lien public",
+        "link-extend": "Prolonger de 2 mois",
+        "close": "Fermer",
+        "link-valid-para": "Le lien est valable jusqu'au {{date}}",
+        "copyLink": "COPIER LE LIEN",
+        "linkCopied": "LIEN COPIÉ !",
+        "data-consistency-checkbox-text": "Je souhaite activer la cohérence des données",
+        "data-consistency-description": "La cohérence des données indique où l'évaluation n'a pas été en mesure de produire des indicateurs. Cela ne signifie pas qu'il n'y a pas d'impact, mais seulement qu'une partie de l'impact n'a pas pu être évaluée. Les causes d'incohérence sont principalement des données manquantes dans le référentiel comme par exemple, pour BoaviztAPI, les facteurs d'impacts pour les phases de distribution et de fin de vie ne sont pas disponibles.",
+        "reset-settings": "Réinitialiser le paramétrage",
+        "save-settings": "Enregistrer les paramètres",
+        "configure-criteria": "Configurer la vue pour le service numérique {{digitalServiceName}}",
+        "configure-view": "Configurer la vue",
+        "view-resources": "Voir les ressources",
+        "visualize-results": "Visualiser mes resultats",
+        "visualize-parameters": "Voir les paramètres",
+        "back": "Retour",
+        "hide-menu-buttons": "Cacher les options du service numérique",
+        "show-menu-buttons": "Montrer les options du service numérique",
+        "save-inplace": "Sauvegarder le nom du service numérique",
+        "version": {
+            "ds-name": "Nom du service numérique",
+            "active-version-name": "Nom de la version active",
+            "version-name": "Nom de la version",
+            "add-ds": "Ajouter un service numérique",
+            "ds-text": "Envie de créer un service numérique utile et responsable ? Intégrez dès le départ l’ajout de vos ressources et faites le calcul de l’impact environnemental. C’est l’occasion de concevoir un service plus sobre, plus transparent et plus respectueux de la planète.",
+            "ds-name-placeholder": "Saisir un nom de service numérique",
+            "ds-version-name-placeholder": "Saisir un nom de version",
+            "ds-version-text": "Vous pourrez faire <strong>plusieurs versions</strong> de votre service numérique.<br> Chaque version capture un état précis, ce qui permet de suivre vos progrès, de tester différentes hypothèses et de comparer leurs effets sans compromettre la version stable. Si vous êtes satisfait d’une version, faites la devenir votre version active, l’ancienne version sera automatiquement <strong>archivée</strong>.",
+            "active-text": "Cette version sera active par défaut",
+            "cancel-creation": "Annuler la création",
+            "validate-creation": "Valider la création",
+            "required-field": "Champ obligatoire",
+            "tags": {
+                "active": "Active",
+                "draft": "Brouillon",
+                "archived": "Archivée"
+            },
+            "manage-versions": "Gérer les versions",
+            "versions-management": "Gestion des versions",
+            "status": "Statut",
+            "actions": "Actions",
+            "select": "Sélectionner",
+            "versions": "Versions",
+            "duplicate-version": "Dupliquer la version",
+            "promote-version": "Promouvoir la version",
+            "aria-promote-version": "Cliquer ici pour promouvoir cette version en active",
+            "delete-version": "Supprimer la version",
+            "aria-delete-version": "Cliquez ici pour supprimer cette version",
+            "compare-versions": "Comparer 2 versions",
+            "compare-version-tooltip": "Sélectionner deux versions pour comparer leurs résultats. Les versions doivent avoir des résultats d'impact calculés.",
+            "compare-versions-title": "Comparer l'impact des versions",
+            "not-calculated": "Non calculé",
+            "select-version": "Cliquez pour sélectionner une version {{versionTableName}}",
+            "promote-popup": {
+                "title": "Promouvoir une version",
+                "description": "Vous allez promouvoir cette version comme <strong>active</strong>.<br/> Votre ancienne <strong>version active</strong> sera archivée.<br/> <strong>Souhaitez-vous promouvoir cette version ?</strong>",
+                "save": "Valider la promotion"
+            },
+            "popup": {
+                "delete-question": "Etes vous sûr de vouloir supprimer cette version",
+                "archived-text": "Vous êtes sur le point de supprimer une verison archivée, vous ne pourrez plus intégrer cette version dans votre suivi d'évolution."
+            },
+            "context-and-assumptions": "Contexte et hypothèses",
+            "edit-context-assumptions": "EDIT CONTEXTE/HYPOTHESES",
+            "add-context-assumptions": "AJOUTER CONTEXTE/HYPOTHESES",
+            "context-text": "Nous vous invitons à décrire ici le contexte de votre analyse ainsi que les hypothèses retenues (sources, choix méthodologiques, limites, etc.). Ces éléments permettent de mieux comprendre, tracer et comparer votre évaluation d’impact. <br /> Ces éléments pourront être complétés ultérieurement."
+        },
+        "error.digital-service-already-exists": "Le service numérique existe déjà",
+        "error.digital-service-version-already-exists": "La version existe déjà",
+        "error.xss-detected": "Les scripts et le HTML ne sont pas autorisés",
+        "comparison": {
+            "description": "Ces graphiques représentent les différents impacts environnementaux attribués à votre service numérique pour 1 an de fonctionnement.  <br /> - Le premier graphique correspond à la version {{version1Name}}. Les critères actuellement séléctionnés pour cette version sont : {{impactsV1}}.<br /> - Le second graphique correspond à la version {{version2Name}}. Les critères actuellement séléctionnés pour cette version sont : {{impactsV2}}. <br /> Il prend en compte l’ensemble du cycle de vie des équipements qui permettent à votre service de fonctionner (leur fabrication, distribution, utilisation et leur fin de vie), pour l’ensemble des critères sélectionnés lors du calcul. ",
+            "scale": "L'ensemble des graphiques de l'outil sont exprimés en « habitant équivalent ». Pour comprendre cette unité, imaginez que l’on définisse de manière égalitaire un forfait à chaque habitant de la planète correspondant aux limites planétaires à ne pas dépasser individuellement pour garantir l’équilibre global du système. Ce forfait théorique est obtenu en divisant la quantité maximale d’externalité négatives admise par le système Terre (définit <a href='https://saas-g4it.com/documentation/2-functional-documentation/global_concepts/uc2_people_equivalent/index.html' target='_blank'>dans ce rapport sur la consommation et l'empreinte du consommateur</a>), par son nombre d’habitant. <br /> ​Cette unité permet de comparer les critères entre eux et de cibler votre plan d’action d’écoconception (cf. <a href='https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/Partie3/FichesConcept/FC3.4.1-EcoconceptionPilierEconomieCirculaire-MoocImpactNum.html?lang=en' target='_blank'>définition de l'éco-conception</a>) sur ce qui compte vraiment, en évitant les transferts d’impact.",
+            "text-description": "Voici le tableau de répartition de l'impact des versions présentées par critères :",
+            "criteria": "Critères"
+        },
+        "global-access-link": "accèder à l'impact détaillé sur l'axe {{criteria}}",
+        "criteria-access-link": "accèder à l'impact détaillé pour les {{type}}",
+        "resource-access-link": "accèder à l'impact détaillé pour {{type}}",
+        "expiry-warning": "les données vont être supprimées le {{expiryDate}}",
+        "click-extend": "cliquez sur ce lien pour les conserver"
+    },
+    "eco-mind-ai": {
+        "headerForCreatedByMe": "CRÉÉ{{plural}} PAR MOI ({{count}})",
+        "headerForSharedWithMe": "PARTAGÉ{{plural}} AVEC MOI ({{count}})",
+        "copyLink": "COPIER LE LIEN",
+        "not-found": "Le service numérique IA n'existe pas.",
+        "linkCopied": "LIEN COPIÉ !",
+        "title": "Mes Services Numériques IA - {{WorkspaceName}}",
+        "page-title": "Mes Services Numériques IA",
+        "add": "Evaluer Un Nouveau Service IA",
+        "empty-digital-services": "Vous n'avez pas de service numérique.",
+        "impacts": "IMPACTS",
+        "raw": "Unité",
+        "Terminal": "Terminaux",
+        "Server": "Infrastructures privées",
+        "CloudService": "Clouds Publics - IaaS",
+        "infrastructure": "Infrastructure",
+        "AiParameters": "Paramètres IA",
+        "Network": "Réseaux",
+        "visualize": "Visualiser",
+        "lifecycle": "Cycle de vie",
+        "vm": "VM",
+        "country": "Pays",
+        "type": "Type",
+        "creatorInfo": "Créateur",
+        "membersInfo": "Membres",
+        "popup": {
+            "delete-question": "Êtes-vous sûr de vouloir supprimer le service numérique IA",
+            "delete-text": "Toutes les informations et les indicateurs d'impact associés seront définitivement supprimés.",
+            "delete-question-shared": "En supprimant le lien vers ce service numérique IA, vous n'y aurez plus accès. Êtes-vous sûr ?"
+        },
+        "return": "Retourner à la liste de mes services numériques IA",
+        "choose-criteria": "Choisir les critères pour le service numérique IA {{digitalServiceName}}",
+        "delete-criteria": "Supprimer le service numérique IA {{digitalServiceName}}",
+        "unlink-digital-service": "Supprimer le lien avec le service IA {{digitalServiceName}}",
+
+        "ai-parameters": {
+            "success": "Paramètres sauvegardés avec succès",
+            "error": "Erreur lors de la récupération des modèles IA",
+            "missing-fields": "Champs manquants :",
+            "parameters-form": "Formulaire Paramètres :",
+            "infrastructure-form": "Formulaire Infrastructure :",
+            "save-success": "Données sauvegardées avec succès",
+            "save-error": "Une erreur est survenue lors de la sauvegarde",
+            "service-id-missing": "ID du service numérique non trouvé",
+            "fill-all-fields": "Veuillez remplir tous les champs et ouvrir les deux formulaires avant de sauvegarder"
+        }
+    },
+    "digital-services-terminals": {
+        "new": "Nouveau terminal",
+        "edit": "Édition terminal",
+        "devices": "Terminaux",
+        "device": "Terminal",
+        "id": "#",
+        "type": "Type de terminal",
+        "typeCode": "Type de terminal",
+        "country": "Pays",
+        "name": "Nom",
+        "nb-user": "Nombre d'utilisateurs uniques",
+        "nb-user-tooltip": "Nombre total d'utilisateurs uniques au cours de l'année.",
+        "numberOfUsers": "Nombre d'utilisateurs uniques",
+        "yearly-usage": "Temps moyen passé par utilisateur et par an",
+        "hours": "heures",
+        "usage-time": "Temps d'utilisation",
+        "table-yearly-usage": "Temps d'utilisation annuel par utilisateur",
+        "table-yearly-usage-tooltip": "Durée totale d'utilisation par utilisateur sur un an (en heures).",
+        "yearlyUsageTimePerUser": "Temps d'utilisation annuel par utilisateur",
+        "lifespan": "Durée de vie moyenne de l'équipement (années)",
+        "internal-usage": "Usage interne",
+        "internal-usage-tooltip": "Durée d'utilisation moyenne avant remplacement (en années).",
+        "error.terminal-already-exists": "Le terminal existe déjà",
+        "terminal-name": "Nom du terminal",
+        "information-step": "ÉTAPE 1",
+        "information-text": "Décrivez les équipements utilisés par les utilisateurs de votre service numérique. Cette étape vous permet d’estimer l’impact du matériel (ordinateur, smartphone, etc.) nécessaire à l’utilisation de votre service.<br/> Si vous ne disposez pas de données précises, vous pouvez faire une estimation pour réaliser une première évaluation.",
+        "information-li1": "Si vos utilisateurs utilisent plusieurs types d’équipements → créez plusieurs lignes (une par type d’appareil).",
+        "information-li2": "Si vos utilisateurs sont situés dans plusieurs pays → créez une ligne par pays pour plus de précision ou choisissez le pays d’utilisation principal pour une estimation rapide.",
+        "information-li3": "Si la localisation n'est pas connue, mettez 'World' par défaut.",
+        "device-identification": "Identification de l'équipement",
+        "identification-text": "Définissez les caractéristiques générales du groupe d'équipements utilisés par vos utilisateurs.</br> Selon la localisation des équipements utilisés, les impacts peuvent changer du simple au décuple (ex : si le pays utilise du charbon pour produire sont electricité).",
+        "use-of-service": "Utilisation du service",
+        "use-of-service-text": "Ces informations vous permettent d'attribuer une partie de l'impact des équipements à votre service.</br> Remarque : Si nécessaire, commencez par l'utilisation quotidienne (par exemple, minutes/jour) pour estimer un total annuel.",
+        "device-lifetime": "Durée de vie de l'équipement",
+        "device-lifetime-text": "Définissez la durée d'utilisation de l'appareil au sein de votre organisation."
+    },
+    "digital-services-networks": {
+        "new": "Nouveau Réseau",
+        "edit": "Édition Réseau",
+        "networks": "Réseaux",
+        "network": "Réseau",
+        "id": "#",
+        "name": "Nom",
+        "type": "Type",
+        "network-stream-name-tooltip": "Nom du flux réseau.",
+        "network-type-tooltip": "Type et emplacement du réseau.",
+        "typeCode": "Type",
+        "data-exchanged": "Volume de données échangées",
+        "data-exchanged-tooltip": "Volume total de données échangées sur une année (en GB).",
+        "yearly-go": "Quantité totale de Go échangés par an pour tous les utilisateurs",
+        "table-yearly-go": "Quantité annuelle de Go échangés",
+        "yearlyQuantityOfGbExchanged": "Quantité annuelle de Go échangés",
+        "network-name": "Nom du réseau",
+        "error.network-already-exists": "Le réseau existe déjà",
+        "information-step": "ÉTAPE 2",
+        "information-text": "Décrivez le volume de données échangées entre les utilisateurs et les serveurs ou entre serveurs, sur les réseaux filaires (=fixe) et ou mobile.",
+        "information-li1": "Si votre service utilise plusieurs types de réseau (ex : mobile et wifi), créez une ligne par type.",
+        "information-li2": "Si vous ne connaissez pas le volume exact, estimez-le à partir du nombre d’utilisateurs et de leur usage.",
+        "network-description": "Descriptif du réseau",
+        "network-description-text": "Précisez le type de réseau principalement utilisé (mobile pour les connexion de type 2G/3G/4G/5G, filaire pour les autres) et le volume total de données échangées sur une année.</br> Ce volume correspond à toutes les données transférées entre les utilisateurs et votre service (requêtes + réponses).</br> Si vous ne connaissez pas ces données : estimez-les à partir du nombre d’utilisateurs et du trafic moyen par utilisateur."
+    },
+    "digital-services-servers": {
+        "Dedicated": "Dédié",
+        "Shared": "Partagé",
+        "Compute": "Calcul",
+        "Storage": "Stockage",
+        "AI": "IA",
+        "server-type": {
+            "Dedicated-Compute": "Calcul Dédié",
+            "Dedicated-Storage": "Stockage Dédié",
+            "Dedicated-AI": "IA Dédié",
+            "Shared-Compute": "Calcul Partagé",
+            "Shared-Storage": "Stockage Partagé",
+            "Shared-AI": "IA Partagé"
+        },
+        "edit": "Édition Serveur",
+        "new": "Nouveau Serveur",
+        "servers": "Infrastructures privées",
+        "server": "Infrastructure privée",
+        "id": "#",
+        "name": "Nom",
+        "allocation": "Allocation",
+        "mutualizationType": "Allocation",
+        "type": "Type",
+        "quantity": "Quantité",
+        "vms": "VMs",
+        "quantityVms": "Quantité (+VMs)",
+        "host": "Hôte",
+        "hostValue": "Hôte",
+        "hosting-efficiency": "Éfficacité de l'hébergement",
+        "Good": "Bonne",
+        "Medium": "Moyenne",
+        "Bad": "Mauvaise",
+        "datacenter": "Centre de données",
+        "datacenterName": "Centre de données",
+        "total.vcpu": "Total vCPU",
+        "total.vcpu-tooltip": "Puissance de calcul du serveur.",
+        "total.disk": "Capacité totale du disque",
+        "total.disk-tooltip": "Capacité totale de stockage disponible sur le serveur (en Gb).",
+        "total.vram": "Total vRAM",
+        "total.vram-tooltip": "Puissance de calcul du serveur.",
+        "lifespan": "Durée de vie du serveur",
+        "lifespan-tooltip": "Durée d'utilisation du serveur (en années)",
+        "electricity": "Consommation d'électricité",
+        "electricity-tooltip": "Consommation annuelle (kWh).",
+        "electricityConsumption": "Consommation électrique (kwH)",
+        "usage.time": "Temps de fonctionnement",
+        "usage-time-tooltip": "Durée de fonctionnement annuelle (heures).",
+        "annualOperatingTime": "Temps d'utilisation annuel (heure)",
+        "pue": "PUE",
+        "pue.label": "Pour en savoir plus sur l'indicateur d'efficacité énergétique et comment il est calculé, accédez à cette page sur",
+        "pue.label.link": " l'indicateur d'efficacité énergétique",
+        "link": "https://fr.wikipedia.org/wiki/Indicateur_d%27efficacit%C3%A9_%C3%A9nerg%C3%A9tique",
+
+        "country": "Pays",
+        "additional": "Paramètres additionnels",
+        "add": {
+            "datacenter": "Ajouter un Centre de données",
+            "vm": "+ Ajouter une VM"
+        },
+        "vm": "Machines Virtuelles",
+        "accessibility.vm": "Machine Virtuelle",
+        "vcpu": "vCPU",
+        "vCpu": "vCPU",
+        "vRam": "vRam",
+        "disk": "Disque",
+        "error.vcpu": "La somme des vCPUs des VMs dépasse la capacité du serveur",
+        "error.electricityConsumption": "La somme de la consommation électrique des VMs dépasse les capacités du serveur",
+        "error.totalvcpu": "La somme des vCPUs des VMs ({{ totalVmvCpu }} {{totalVmvCpuUnit}}) dépasse la capacité du serveur",
+        "error.totaldisk": "La somme des Disques des VMs ({{ totalVmvCpu }} {{totalVmvCpuUnit}}) dépasse la capacité du serveur",
+        "error.totalvram": "La somme des vRam des VMs ({{ totalVmvCpu }} {{totalVmvCpuUnit}}) dépasse la capacité du serveur",
+        "error.disk": "La capacité de stockage des machines virtuelles dépasse les capacités du serveur",
+        "error.vram": "La somme des vRAM des VMs dépasse les capacités du serveur",
+        "error.quantity": "La quantité ne peut pas être nulle",
+        "pue.rule": "doit être >= 1",
+        "error.server-already-exists": "Le serveur existe déjà",
+        "information-step": "ÉTAPE 3",
+        "information-text": "Décrivez les ressources d'infrastructure nécessaires au fonctionnement de votre service (serveurs, marchines virtuelles, conteneurs). Vous pouvez effectuer des estimations et utiliser les valeurs fournies pour obtenir une première évaluation.</br> Vous pouvez modéliser différents scénarios :",
+        "information-li1": "Serveurs dédiés (utilisés uniquement par votre service),",
+        "information-li2": "Serveurs partagés (partagés avec d'autres services),",
+        "information-li3": "Les serveurs dédiés hostés dans le cloud sont aussi à référencer ici.",
+        "server-description-text1": "Choisissez le type de serveur qui correspond le mieux à vos besoins :",
+        "server-description-text2": "Précisez ensuite son rôle principal :",
+        "server-description-text-li1": "Serveur dédié : utilisé exclusivement par votre service,",
+        "server-description-text-li2": "Serveur partagé : partagé avec d’autres services (virtualisation),",
+        "server-description-text-li3": "Calcul : ressources de calcul (API, backend, traitement),",
+        "server-description-text-li4": "Stockage : stockage de données (fichiers, images, journaux),",
+        "server-description-text-li5": "IA : serveurs spécifiques avec des GPU.",
+        "server-example": "Examples :</br> ",
+        "server-example-1": "- Backend API → Dédié / Calcul",
+        "server-example-2": "- Kubernetes → Partagé / Calcul",
+        "server-example-3": "- Base de données → Dédié / Calcul + Stockage",
+        "server-example-4": "- Stockage de fichiers (S3,...) → Partagé / Stockage",
+        "server-example-5": "- File de messages (Kafka, RabbitMQ,...) → Partagé / Calcul",
+        "server-example-para": "Remarque : Si une partie de votre infrastructure se trouve dans un cloud public (AWS, Azure…), utilisez la section « Cloud » dédiée.",
+        "server-parameter-text": "Fournissez une configuration représentative de votre serveur.</br> Bonnes pratiques :",
+        "server-parameter-li1": "Regroupez les serveurs similaires,",
+        "server-parameter-li2": "Utilisez des ordres de grandeur réalistes,",
+        "server-parameter-li3": "Démarrez par une approximation maitrisée et affinez ensuite.",
+        "server-vm-text": "Décrivez la proportion de ressources utilisées par votre service sur un serveur partagé.</br> Cela correspond généralement à des machines virtuelles (VM) ou à des conteneurs (ex : Kubernetes)."
+    },
+    "digital-services-resources": {
+        "categories": {
+            "label": "Tiers",
+            "collapse-resource": "Réduire le bandeau",
+            "expand-resource": "Développer le bandeau",
+            "devices": "Terminaux",
+            "networks": "Réseaux",
+            "private-infrastructures": "Infrastructures privées",
+            "external-services": "Services externes"
+        }
+    },
+    "digital-services-external-services": {
+        "information-step": "ÉTAPE 4",
+        "information-text": "Décrivez les services externes utilisés par votre service numérique, pouvant être des services Cloud et/ou IA fournis par des fournisseurs tiers."
+    },
+    "digital-services-cloud-services": {
+        "new": "Nouvelle instance Cloud",
+        "edit": "Édition instance Cloud",
+        "cloud-services": "Clouds Publics - IaaS",
+        "cloud-service": "Cloud Public - IaaS",
+        "accessibility.cloud-service": "Cloud Public",
+        "id": "#",
+        "name": "Nom",
+        "location": "Localisation",
+        "locationValue": "Localisation",
+        "cloud-provider": "Cloud provider",
+        "cloudProvider": "Cloud provider",
+        "instance-type": "Type d'instance",
+        "instanceType": "Type d'instance",
+        "instance": "Instance",
+        "average-workload": "Charge moyenne (% d'usage du CPU)",
+        "averageWorkload": "Charge moyenne (% d'usage du CPU)",
+        "annual-usage": "Durée d'utilisation annuelle (heures)",
+        "annualUsage": "Durée d'utilisation annuelle (heures)",
+        "hours": "heures",
+        "quantity": "Quantité",
+        "usage": "Instance usage",
+        "configuration": "Instance configuration",
+        "error.service-already-exists": "Le service cloud existe déjà",
+        "tooltip_average_workload": "Charge de travail moyenne",
+        "tooltip_annual_usage": "Utilisation annuelle"
+    },
+    "digital-services-ai-services": {
+        "id": "#",
+        "name": "Nom du service",
+        "aiProvider": "Fournisseur IA",
+        "aiModel": "Modèle IA",
+        "tokenQuantity": "Nombre de jetons en sortie",
+        "location": "Localisation",
+        "locationValue": "Localisation",
+        "model": "Modèle",
+        "new": "Nouveau service IA",
+        "edit": "Édition service IA",
+        "ai-services": "Services IA",
+        "ai-service": "Service IA",
+        "accessibility.ai-service": "Service IA",
+        "configuration": "Paramètre du service IA",
+        "error.service-already-exists": "Le service IA existe déjà",
+        "error.token-positive-integer": "Le nb de tokens doit être un entier positif.",
+        "ai-description": "Configuration du service IA",
+        "ai-description-text": "Configurez le service IA utilisé par votre service numérique. Le fournisseur, le modèle, le nombre de jetons et la localisation sont exigé par l'API EcoLogits afin de calculer les impacts environnementaux associé aux charges de travail d’inférence par IA."
+    },
+    "digital-services-ai-parameter": {
+        "new": "Nouveau terminal",
+        "devices": "Algorithme",
+        "device": "Algorithme",
+        "id": "#",
+        "country": "Pays",
+        "model": "Détails du modèle",
+        "parameter": "Paramètres",
+        "framework": "Framework",
+        "quantization": "Quantification",
+        "stages": "Etape",
+        "inference": "Inférence",
+        "fintuning": "Fintuning",
+        "finetuning-disabled-message": "Work in progress : le finetuning n'est pas pris en compte pour l'instant",
+        "numberOfUsers": "Nb d'utilisateurs par an",
+        "averageRequest": "Nb de requêtes par an",
+        "averageToken": "Nb de jetons générés par requête",
+        "totalTokenGenerate": "Nb total de jetons générés"
+    },
+
+    "digital-services-ai-infrastructure": {
+        "type": "Type",
+        "cpu-cores": "Nombre de cœurs CPU",
+        "gpu-count": "Nombre de GPU",
+        "gpu-memory": "Mémoire du GPU (Go)",
+        "ram-size": "Taille de la RAM (Go)",
+        "power-effectiveness": "Efficacité électrique",
+        "datacenter-pue": "PUE du datacenter",
+        "complementary-pue": "PUE complémentaire",
+        "energy-efficiency": "Efficacité énergétique",
+        "location": "Localisation"
+    },
+    "digital-services-import": {
+        "import": "Importer des données",
+        "non-cloud-text": "Veuillez procéder au chargement des fichiers CSV contenant des détails sur l'infrastructure, en particulier les centres de données, les serveurs et les machines virtuelles.",
+        "cloud-text": "Veuillez procéder au chargement des fichiers CSV contenant des détails sur l'infrastructure cloud en tant que service (IaaS).",
+        "network-text": "Veuillez procéder au chargement des fichiers CSV qui contiennent des détails sur la quantité de données circulant sur le réseau.",
+        "terminal-text": "Veuillez procéder au chargement des fichiers CSV contenant des détails sur les appareils utilisés par l'utilisateur final.",
+        "template-text": "Si nécessaire, vous pouvez télécharger le modèle pour vous aider à créer de nouveaux fichiers.",
+        "data-model-text": "Ce fichier contient l'ensemble des informations permettant la création de nouveaux éléments sur un service numérique.",
+        "templates": {
+            "datacenter-template-file": "Fichier de modèle de centre de données",
+            "physical-template-file": "Fichier modèle d'équipement physique",
+            "virtual-template-file": "Fichier de modèle d'équipement virtuel",
+            "type-size": "({{type}}, {{size}} Ko )",
+            "data-model": "Modèle de données"
+        },
+        "add-files": "Ajouter fichiers",
+        "add-new-file": "Ajouter un fichier",
+        "loading-history": "Historique des chargements",
+        "finish": "Clore",
+        "start-upload": "Lancer l'import",
+        "date": "Date",
+        "time": "Heure",
+        "status": "Statut",
+        "rejected-files": "Fichiers rejetés",
+        "browse-file": "Charger un fichier",
+        "datacenter": "Centre de données",
+        "physical-equipment": "Équipement physique",
+        "virtual-equipment": "Équipement virtuel",
+        "application": "Application",
+        "ai-services": "Services IA",
+        "non-it-activities": "Activités non-IT"
+    },
+    "welcome-page": {
+        "title": "Page de bienvenue",
+        "name": "Accueil",
+        "hello": "Bonjour",
+        "about-g4it": "G4IT est conçu pour vous aider à mettre en œuvre une <strong>approche numérique durable</strong> pour vos <strong>systèmes d’information</strong> et vos <strong>services numériques.</strong>",
+        "getting-started": "Prêt à démarrer",
+        "getting-started-text": "Lors de votre première connexion, un espace de démonstration est mis à votre disposition. Vous pouvez à tout moment passer d’un espace de travail à un autre via le menu situé en haut à droite de l’application (le nom de l’espace en cours y est affiché). Vous avez également la possibilité de créer un nouvel espace de travail au sein de votre organisation {{ organizationName }}, afin de réaliser vos propres évaluations et inviter d’autres utilisateurs à vous y rejoindre.",
+        "modules-access": "Accès aux modules",
+        "inventories": {
+            "title": "Inventaires",
+            "description": "Évaluez l’impact d’un ensemble d’équipements représentant tout ou partie du système d’information d’une organisation, d’un parc applicatif, d’un projet ou d’une équipe…",
+            "button": "Aller au service",
+            "button-disabled": "Demander de l'aide"
+        },
+        "digital-service": {
+            "title": "Services numériques",
+            "description": "Évaluez l’impact d’un service numérique qui est composé de trois niveaux : les terminaux des utilisateurs, les données échangées sur le réseau, et les infrastructures.",
+            "button": "Aller au service",
+            "button-disabled": "Demander de l'aide"
+        },
+        "eco-mind-ai": {
+            "title": "EcoMind AI",
+            "description": "Calculez l’impact d’un service intégrant un algorithme d’IA, orientez dès le démarrage les choix pour le réduire grâce aux bonnes pratiques et assurez son suivi tout au long du projet.",
+            "go-to-service-button": "Aller au service",
+            "button-disabled": "Demander de l'aide",
+            "request-access-button": "Demander l'accès",
+            "beta": "Bêta"
+        }
+    },
+    "Jan": "janv",
+    "Feb": "févr",
+    "Mar": "mars",
+    "Apr": "avril",
+    "May": "mai",
+    "Jun": "juin",
+    "Jul": "juil",
+    "Aug": "août",
+    "Sep": "sept",
+    "Oct": "oct",
+    "Nov": "nov",
+    "Dec": "déc",
+    "inventories": {
+        "headerForIS": "MES VERSIONS DU SI",
+        "headerForSimulation": "MES SIMULATIONS",
+        "searchSimulator": "Recherche par nom",
+        "duplicateSimulation": "La simulation existe déjà",
+        "nameValidation": "Les caractères spéciaux ne sont pas autorisés",
+        "inventory": "Inventaire",
+        "page-title": "Mon Système d'information",
+        "equipment-page-title": "Mon impact G4IT",
+        "title": "Mon Système d'information - {{WorkspaceName}}",
+        "add": "Nouvel Inventaire",
+        "created": "créé",
+        "create-drawer": {
+            "info": {
+                "title": "Infos d'Inventaire",
+                "description": "Chaque version du système d'information vous permet de suivre l'évolution de son impact au fil du temps. Une simulation vous permet de réaliser une évaluation d'impact sur un inventaire de test."
+            },
+            "infra": {
+                "title": "Infrastructure",
+                "description": "L'infrastructure comprend tous les composants physiques qui hébergent et prennent en charge les systèmes informatiques, tels que les centres de données, les serveurs et les équipements réseau."
+            },
+            "end-user": {
+                "title": "Terminaux Utilisateur",
+                "description": "Cette catégorie comprend tous les appareils utilisés par les collaborateurs dans le cadre de leur travail quotidien pour accéder aux systèmes informatiques, tels que les ordinateurs portables, les smartphones, les écrans et les imprimantes."
+            },
+            "app-service": {
+                "title": "Services Applicatifs",
+                "description": "Cette catégorie couvre les applications et leurs composants d'exécution associés. Elle inclut notamment les machines virtuelles, conteneurs, bases de données et autres services logiciels contribuant à la fourniture de fonctionnalités aux utilisateurs et aux processus métier."
+            },
+            "external-services": {
+                "title": "Services Externes",
+                "description": "Cette catégorie englobe les services fournis par des prestataires externes, tels que le cloud computing, et les fournisseurs de services d'IA. Ces services sont managés en dehors de l'organisation mais sont nécessaires pour que l'organisation délivre sa valeur. Ils doivent donc être comptabilisés."
+            },
+            "non-it-activities": {
+                "title": "Activités non-IT",
+                "description": "Cette section vous permet d'inclure des éléments non informatiques soutenant le système d'information, notamment les installations informatiques, les activités des fournisseurs de services informatiques (homme-jours) et les voyages d'affaires liés aux employés du département informatique."
+            },
+            "create-inventory": "Créer un inventaire",
+            "update-inventory": "Mettre à jour l'inventaire"
+        },
+        "details.equipment": "EQUIPEMENT",
+        "details.application": "APPLICATION",
+        "inventory-date": "La date d'inventaire",
+        "no-inventory": "Vous n'avez pas d'inventaire enregistré sur la plateforme.",
+        "evaluation_batch_status": {
+            "data_extraction": "Extraction des données pour l'évaluation",
+            "data_exposition": "Soumission des données à NumEcoEval en cours",
+            "calculation_submission": "Lancement du calcul",
+            "calculation_in_progress": "Calcul en cours",
+            "aggregation_in_progress": "Agrégation en cours"
+        },
+        "history": {
+            "loadings": "HISTORIQUE DES CHARGEMENTS",
+            "estimations": "HISTORIQUE DES ESTIMATIONS"
+        },
+        "load-files-button": "Charger",
+        "load-files-on": "Charger sur",
+        "launch-estimate": "LANCER L'ESTIMATION",
+        "update-estimate": "ESTIMER",
+        "loading-date": "Chargement du ",
+        "estimate-date": "Estimation du ",
+        "results": "Resultats",
+        "no-results": "Resultats indisponibles",
+        "dc": "Centres de données",
+        "eq-phys": "Équipements",
+        "eq-virt": "Équipements Virtuels",
+        "app": "Applications",
+        "cloud": "Services cloud",
+        "ai": "Services IA",
+        "date": "La date au format MM/AAAA",
+        "type": {
+            "is-version": "Version du SI",
+            "simulation": "Simulation",
+            "dc": "Centre de données",
+            "eq-phys": "Équipement Physique",
+            "eq-virt": "Équipement Virtuel",
+            "app": "Application",
+            "name": "Type d'inventaire",
+            "month": "Mois de l'inventaire",
+            "simulation-name": "Nom de l'inventaire",
+            "ai-service": "Services IA"
+        },
+        "popup": {
+            "delete-question": "Êtes-vous sûr de vouloir supprimer l'inventaire",
+            "delete-text": "Si vous confirmez, toutes les informations de l'inventaire et les indicateurs d'impacts associés seront définitivement supprimés.",
+            "estimate": "Vous êtes sur le point de commencer le calcul de l'impact environnemental de votre inventaire. Ce calcul prendra plusieurs minutes et mobilisera nos serveurs, générant ainsi un impact environnemental. Soyons économes dans son utilisation ! Confirmez-vous cette action ?"
+        },
+        "return": "Retourner à la liste de mes inventaires",
+        "details-alt.equipment": "Accéder aux indicateurs des équipements de",
+        "details-alt.application": "Accéder aux indicateurs des applications de",
+        "download-alt": "Télécharger",
+        "download-result": "Télécharger le fichier du résultat d'intégration pour",
+        "creation-successful": "Inventaire créé avec succès",
+        "new-inventory-choose": "Choisissez entre une version du SI et une simulation",
+        "input-simulation-aria": "Ecrivez le nom de votre simulation",
+        "templates": {
+            "datacenter-template-file": "Fichier de modèle de centre de données",
+            "physical-template-file": "Fichier modèle d'équipement physique",
+            "virtual-template-file": "Fichier de modèle d'équipement virtuel",
+            "application-template-file": "Fichier de modèle d'application",
+            "AIservices-template-file": "Fichier de modèle de services IA",
+            "nonitactivities-template-file": "Fichier de modèle d'activités non-IT",
+            "all-template-files": "Tous les fichiers modèles",
+            "data-model": "Modèle de données de la plateforme",
+            "starter-pack": "Kit de départ",
+            "workspace-settings": "Paramètres spécifiques à l'espace de travail"
+        },
+        "choose-criteria": "Choisir les critères pour l'inventaire {{inventoryName}}",
+        "ai-services-criteria-note": "Pour les services d'IA, seuls les facteurs suivants sont pris en compte dans le calcul : changement climatique, épuisement ressources, utilisation des ressources fossiles et utilisation de l'eau.",
+        "calendar": "Calendrier",
+        "apply-selection": "Appliquer la sélection",
+        "unit-para1": "La valeur de l’impact peut être affichée soit dans l’<strong>unité propre aux critères d’impact sélectionnés</strong>, soit en <strong>habitants équivalents</strong>.",
+        "unit-para2": "Cette unité repose sur le principe des limites planétaires : elle correspond à un quota théorique d’impacts attribué de manière égale à chaque habitant de la planète afin de préserver l’équilibre du système Terre. Ce quota est calculé en divisant la quantité maximale d’externalités négatives que la Terre peut absorber telle que définie dans le rapport sur la consommation et l’empreinte du consommateur par le nombre total d’habitants.",
+        "visualisation": {
+            "application": "Visualisation des applications",
+            "equipment": "Visualisation des équipements"
+        },
+        "more-data-message": "Limite de résultats atteinte",
+        "click-info": "Cliquez pour plus d'informations",
+        "more-data-message-body": "Le calcul s'est terminé avec succès, mais le nombre de lignes de résultats générées dépasse la limite maximale autorisée.</br> Pour réduire le volume de résultats, veuillez sélectionner moins de critères environnementaux et relancer le calcul.",
+        "more-data-message-email": "Si vous avez besoin d'aide ou si vous estimez que cette limite ne correspond pas à votre cas d'usage, veuillez contacter l'équipe de support à l'adresse "
+    },
+    "inventories-footprint": {
+        "active-filters": "Filtres activés",
+        "filter": "Filtrer ma visualisation",
+        "back-to": "Retour à : ",
+        "filter-tabs": {
+            "country": "Pays",
+            "entity": "Entités",
+            "equipment": "Équipements",
+            "status": "Statuts"
+        },
+        "filter-tabs-application": {
+            "environment": "Environnement",
+            "equipmentType": "Équipements",
+            "lifeCycle": "Cycle de vie",
+            "location": "Pays",
+            "domain": "Domaine"
+        },
+        "header": {
+            "manage": "Manage inventories",
+            "export": "Exporter",
+            "download": "Télécharger"
+        },
+        "data-consistency": "Cohérence des données",
+        "ai-services-category": "Services IA {{provider}}",
+        "not-specified-status": "Non spécifié",
+        "sunburst-category": {
+            "devices": "Terminaux",
+            "infrastructure": "Infrastructure",
+            "externalServices": "Services ext.",
+            "cloud": "Services cloud",
+            "ai": "Services IA",
+            "nonIT": "Hors IT",
+            "unclassified": "Non classé"
+        },
+        "round-button": {
+            "acvStep": "Cycle de vie",
+            "country": "Pays",
+            "entity": "Entités",
+            "equipment": "Item",
+            "status": "Statuts"
+        },
+        "application-round-button": {
+            "environment": "Environnement",
+            "equipmentType": "Équipements",
+            "lifeCycle": "Cycle de vie",
+            "location": "Pays"
+        },
+        "global": {
+            "global-vision": "Vision Globale",
+            "global-vision-by": "Vision globale par {{variable}}",
+            "impact-domain-by-subdomain": "Impact du domaine {{domain}} par sous-domaine",
+            "impact-subdomain-by-application": "Impact du sous-domaine {{subdomain}} par application",
+            "impact-application-by-equipment": "Impact de l'application {{application}} par équipement",
+            "impact-domain-by-application": "Impact du domaine {{domain}} par application",
+            "criteria": "critères",
+            "type_global": "domaine",
+            "type_domain": "sous-domaine",
+            "type_subdomain": "application",
+            "info-fis-title": "Quel est la signification d'équivalent habitant ?",
+            "info-fis-text": "Si chaque être humain respectait les limites planétaires, chacun d'entre nous disposerait d'un forfait individuel qui garantirait l'équilibre soutenable du système : le concept d'équivalent humain (Hab. eq.) représente le nombre de personnes respectant ce forfait individuel soutenable. Il a été obtenu en divisant la limite de la planète pour chaque critère (réf. Rapport technique du CCR - Consommation et empreinte du consommateur : méthodologie et résultats) par le nombre d'habitants de la Terre.",
+            "datacenter": "CENTRE DE DONNÉES",
+            "datacenters": "Centres de données",
+            "ave-pue": "PUE moy.",
+            "years": "années",
+            "kwh": "kWh",
+            "ave-age": "Durée de vie moy.",
+            "low-impact": "Faible Impact",
+            "elec-consumption": "Consommation électrique totale",
+            "equipment": "ÉQUIPEMENT",
+            "equipments": "Équipements",
+            "qty-virtual-equipment": "Quantité d'équipements virtuels",
+            "cloud-services": "Clouds Publics - IaaS",
+            "cloud-instances": "Instances cloud",
+            "ai-usage": "Usage IA ext. (tokens de sortie)",
+            "key-indicators-info": "Les indicateurs affichés par défaut ont été sélectionnés en fonction des résultats de votre évaluation et des principaux facteurs contribuant à l'impact (sur le critère 'Changement climatique') de votre système d'information. Vous pouvez les modifier via 'Configurer la vue'.",
+            "multi-criteria-view": "Vue multicritères",
+            "tooltip": {
+                "nb-cloud": "Nombre d'instances Cloud",
+                "ai-usage": "Nombre total de tokens de sortie consommés par les services d'IA externes de l'inventaire",
+                "nb-dc": "Nombre de centre de données",
+                "ave-pue": "PUE moyen pondéré par le nombre d'équipements physiques hébergés dans les centres de données (hors services externes)",
+                "nb-eq": "Nombre d'équipements physiques (hors services externes)",
+                "low-impact": "% d'équipements utilisés dans un pays à faible impact multicritère sur le mix électrique (1er quartile, hors Services externes)",
+                "ave-age": "Durée de vie moyenne des équipements (hors services externes)",
+                "elec-consumption": "Consommation électrique totale de mes équipements sur une année (hors services externes)",
+                "qty-vEq": "Somme les quantités d'équipements virtuels et d'instances Cloud de l'inventaire",
+                "vEq-elec-consumption": "Consommation électrique totale des équipements virtuels de l'inventaire (estimée pour les services cloud)"
+            }
+        },
+        "application": {
+            "applications.title": "APPLICATIONS",
+            "applications": "applications",
+            "graph-title-global": "Vision Multicritères des impacts en équivalent habitant",
+            "graph-global": "Graphique multicritère des impacts en équivalent habitant",
+            "graph-critere": "Graphique des impacts du critère en équivalent habitant",
+            "graph-lifecycle": "Graphique des impacts regroupés selon leur étape de cycle de vie",
+            "graph-env": "Graphique des impacts regroupés selon leur environnement",
+            "graph-view-btn": "Vue Graphique",
+            "table-view-btn": "Vue Tableau",
+            "tooltip": {
+                "nb-app": "Nombre d'applications",
+                "nb-sd": "Nombre de sous-domaines",
+                "impact": "Impact moyen",
+                "app-impact": "Impact de l'application",
+                "cluster": "Cluster",
+                "equipment": "Equipement",
+                "environnement": "Environnement"
+            },
+            "graph-mc": "Vue multicritères",
+            "graph-cv": "Vue critère",
+            "application.avg": "IMPACT MOYEN",
+            "app.impact": "IMPACT DE L'APPLICATION",
+            "critere": {
+                "graph.title": "impact en équivalent habitant"
+            },
+            "application-view": "Graphique application pour",
+            "subdomain-view": "Graphique sous domaine pour",
+            "domain-view": "Graphique domain pour",
+            "selected-infos": "Impacts en équivalent habitant pour",
+            "additional-elements": "Éléments supplémentaires d'analyse"
+        },
+        "critere": {
+            "repartition": "Répartition"
+        },
+        "export-message": "L'export peut durer plusieurs minutes. Êtes-vous sûr de vouloir exporter les données ?",
+        "table-view": {
+            "header": {
+                "name": "Nom",
+                "criteria": "Critère",
+                "impact": "Impact multicritères (Habitant eq.)",
+                "raw-impact": "Impact Brut"
+            },
+            "caption": "Vue tabulaire des impacts des applications"
+        },
+        "filter-view": "Filtrer la vue",
+        "filter-text": "Filtres",
+        "filter-description": "Ces filtres vous permettent de ne visualiser qu'un partie des données calculées par G4IT. Vos choix s’appliqueront à toute la page et mettront à jour les indicateurs clés et les impacts selon le filtre définit.",
+        "inverse-axis": "Inverser les axes",
+        "on": "On",
+        "off": "Off"
+    },
+    "error-page": {
+        "title": {
+            "service-unavailable": "Service indisponible",
+            "forbidden": "Access interdit",
+            "access-denied": "Accès refusé"
+        },
+        "text": {
+            "service-unavailable": "Nous sommes désolés pour la gêne occasionnée, mais notre service est indisponible pour le moment. Veuillez réessayer plus tard.",
+            "forbidden": "Nous sommes désolés pour la gêne occasionnée, mais vos identifiants ne vous permettent pas d'accéder au service.",
+            "access-denied": "Pour accéder à G4IT, vous devez être ajouté à une organisation en tant que membre, merci de contacter votre administrateur ou le support support.g4it@soprasteria.com"
+        }
+    },
+    "toast-errors": {
+        "unknown": {
+            "title": "Quelque chose s'est mal passé...",
+            "text": "Une erreur est survenue. En cas de blocage, merci de contacter le support G4IT (support.g4it@soprasteria.com)."
+        },
+        "backend-unreachable": {
+            "title": "Les APIs Backend ne sont pas accessibles",
+            "text": "Une erreur est survenue. En cas de blocage, merci de contacter le support G4IT (support.g4it@soprasteria.com)."
+        },
+        "payload-too-large": {
+            "title": "La taille maximum d'un fichier est dépassées",
+            "text": "La taille maximum d'un fichier est de 100Mo"
+        },
+        "organization-or-workspace-not-found": {
+            "title": "Aucun organisation ou espace de travail trouvé",
+            "text": "Demandez à votre administrateur de vous rattacher à une espace de travail"
+        },
+        "insuffisant-right-organization": {
+            "title": "Organisation non autorisé",
+            "text": "Demandez à votre administrateur de vous rattacher au organisation"
+        },
+        "insuffisant-right-workspace": {
+            "title": "Espace de travail non autorisé",
+            "text": "Demandez à votre administrateur de vous rattacher à l'espace de travail"
+        },
+        "boavitzapi-no-country-found": {
+            "title": "Réferentiel Boavizta",
+            "text": "Aucun pays trouvé dans le référentiel Boavizta"
+        },
+        "boavitzapi-no-cloud-provider-found": {
+            "title": "Réferentiel Boavizta",
+            "text": "Aucun fournisseur cloud trouvé dans le référentiel Boavizta"
+        },
+        "boavitzapi-no-instance-found": {
+            "title": "Réferentiel Boavizta",
+            "text": "Aucune instance trouvé dans le référentiel Boavizta"
+        },
+        "boavitzapi-calculation-failed": {
+            "title": "Evaluation Boavizta",
+            "text": "L'API Boavizta a echoué à calculer des instances"
+        },
+        "task.already.running": {
+            "title": "Tâche en cours",
+            "text": "Une tâche est déjà en cours de traitement. Merci de relancer le traitement plus tard"
+        },
+        "bad-request": {
+            "title": "Mauvaise demande",
+            "text": "La requête n'a pas pu être traitée en raison d'une syntaxe invalide ou de paramètres manquants."
+        },
+        "csv.columns.missing": "Certaines colonnes obligatoires sont manquantes dans le fichier {0}. Colonnes manquantes : {1}. Veuillez vous référer au modèle de données pour la liste complète des colonnes obligatoires.",
+        "csv.columns.unexpected": "Certaines colonnes inattendues sont présentes dans le fichier {0}. Colonnes inattendues : {1}. Veuillez vous référer au modèle de données pour la liste complète des colonnes valides.",
+        "csv.columns.order.invalid": "Ordre de colonnes invalide dans le fichier {0} à la position {1}. Colonne attendue : '{2}', mais trouvé : '{3}'. Veuillez vous assurer que les colonnes sont dans l'ordre correct comme spécifié dans le modèle de données.",
+        "csv.decimal.comma.invalid": "Les nombres décimaux ne doivent pas contenir de virgule, mais un point (ex : 1.25) à la ligne {0}.",
+        "csv.format.invalid": "Le format du fichier CSV est incorrect. Veuillez vous assurer d'utiliser le point-virgule (;) comme délimiteur et que toutes les colonnes requises sont présentes. Consultez le modèle de données pour plus d'informations.",
+        "itemimpact.required.fields.missing": "Certaines informations obligatoires sont manquantes. Merci de vous référer au dataModel pour connaître les données demandées.",
+        "itemimpact.criterion.invalid": "Certains critères d'impact [{0}] renseignés sont inconnus. Merci de vous référer aux valeurs indiquées dans le dataModel.",
+        "itemimpact.lifecyclestep.invalid": "Certaines étapes du cycle de vie [{0}] renseignées sont inconnues. Merci de vous référer aux valeurs indiquées dans le dataModel.",
+        "itemimpact.electricity.consumption.missing": "La consommation d'électricité doit être indiquée pour toutes les lignes relatives à l'étape « UTILISATION » du cycle de vie [{0}].",
+        "itemimpact.duplicate.triplet": "Valeur en double trouvée pour le triplet (critère/étape du cycle de vie/nom) pour l'élément suivant : [{0}]",
+        "itemtype.required.fields.missing": "Certaines informations obligatoires sont manquantes. Merci de vous référer au dataModel pour connaître les données demandées.",
+        "itemtype.duplicate.type": "Certains types [{0}] d'équipement sont en doublon dans le fichier d'import.",
+        "itemtype.lifespan.invalid": "La durée de vie par défaut d'un type d'équipement [{0}] doit être strictement supérieure à 0.",
+        "matchingitem.required.fields.missing": "Certaines informations obligatoires sont manquantes. Merci de vous référer au dataModel pour connaître les données demandées.",
+        "matchingitem.invalid.reference": "La référence [{0}] est inconnue dans la table ref_item_impact."
+    },
+    "digital-services-cards": {
+        "global-vision": {
+            "title": "Vers l'écoconception de votre service",
+            "content": "Ce graphique représente les différents impacts environnementaux attribués à votre service numérique pour 1 an de fonctionnement. Il prend en compte l’ensemble du cycle de vie des équipements qui permettent à votre service de fonctionner (leur fabrication, distribution, utilisation et leur fin de vie), pour l’ensemble des critères mentionnés à gauche de l’écran. <br> <br> ​Il vous permet de déterminer par où commencer votre analyse pour réduire efficacement les impacts de votre service. Mais attention, en cherchant à réduire l'impact d'un critère, vous risquerez de transférer les impacts vers un autre critère ou une autre phase du cycle de vie (<a href='https://www.eco-conception.fr/static/leco-conception-les-concepts.html' target='_blank'>principes de l'éco-conception</a>). L’une des manières d’éviter cet écueil est des faire preuve de sobriété à tous les niveaux de votre service. <br> <h3 role='content'>​ Une échelle adaptée à l'analyse multicritère : l’équivalent habitant. </h3>​ L'ensemble des graphiques de l'outil sont exprimés en « habitant Eq ». Pour comprendre cette unité, imaginez que l’on définisse de manière égalitaire un forfait à chaque habitant de la planète correspondant aux limites planétaires à ne pas dépasser individuellement pour garantir l’équilibre global du système. Ce forfait théorique est obtenu en divisant la quantité maximale d’externalité négatives admise par le système Terre (définit <a href='https://saas-g4it.com/documentation/2-functional-documentation/global_concepts/uc2_people_equivalent/index.html' target='_blank'>dans ce rapport sur la consommation et l'empreinte du consommateur</a>), par son nombre d’habitant. <br> <br> ​Cette unité permet de comparer les critères entre eux et de cibler votre plan d’action d’écoconception (cf. <a href='https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/Partie3/FichesConcept/FC3.4.1-EcoconceptionPilierEconomieCirculaire-MoocImpactNum.html?lang=en' target='_blank'>définition de l'éco-conception</a>) sur ce qui compte vraiment, en évitant les transferts d’impact. <br> <br>​ Pour aller plus loin sur la compréhension des enjeux : <a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='blank'>consultez ce rapport sur l'impact environnemental des TIC</a>. <br> <br>​ Pour réaliser un audit de votre application, le Référentiel Général d’Ecoconception de Services Numériques (<a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>) est un très bon point de départ."
+        },
+        "global-vision-ai": {
+            "title": "Comment faire mieux"
+        },
+        "terminal": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Vous regardez ici l'impact des terminaux utilisant votre service numérique.​ <br> <br> La méthode de calcul qui fait actuellement référence dans les méthodes d'<a href='https://en.wikipedia.org/wiki/Life-cycle_assessment' target='_blank'>ACV</a> prend en compte le type d'équipement sollicité, sa localisation et le temps de parcours utilisateurs. ​<br> <br> Le type d'équipement sur lequel le service est consommé a une influence sur l'impact à la fabrication, à la distribution et à la fin de vie du matériel : plus l'équipement est imposant et complexe, plus ses impacts sont importants. Pour réduire l'impact, vous pouvez faire en sorte que votre service tourne sur des terminaux avec de petits écrans, sur des équipements anciens (OS sup à 5 ans, …) et peu performants; vous contribuerez alors à réduire le renouvellement du matériel…et la fracture numérique. ​<br> <br> La localisation des utilisateurs influe sur l'impact du service. Il est directement lié aux modes de production de <a href='https://ourworldindata.org/electricity-mix' target='_blank'>l'énergie électrique consommée lors de la phase d'utilisation du service</a>.​ <br> <br> Enfin, vous pouvez faire en sorte d'optimiser le parcours utilisateur en éliminant les fonctionnalités qui n'apportent que peu ou pas de valeur, ce qui permettra aussi d'alléger les infrastructures nécessaires."
+        },
+        "network": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Ce graphique représente l'impact lié aux données échangées sur le réseau.​ <br> <br> Cet impact est proportionnel à la quantité de Go échangés sur le réseau pour le mobile, et en ce qui concerne la partie fixe, l'impact influe surtout sur le dimensionnement du réseau (fibre ou cuivre)​ <br> <br> Il est généralement préférable de favoriser la sollicitation d'un réseau fixe qui est moins impactant que le réseau mobile si on ramène l'impact au nombre de Go échangés (voir <a href='https://www.greenit.fr/wp-content/uploads/2021/12/EU-Study-LCA-7-DEC-EN.pdf' target='_blank'>cette étude sur les technologies numériques en Europe</a> et <a href='https://www.arcep.fr/uploads/tx_gspublication/enquete-PNS-edition2022-infographie_avril2022.pdf' target='_blank'>cette enquête sur le numérique soutenable</a>). ​<br> <br> Pour réduire cet impact, réduisez au maximum la quantité de données échangées en :​ <br> <br> - Questionnant le besoin (<a href='https://theshiftproject.org/article/climat-insoutenable-usage-video/' target='_blank'>la présence d'une vidéo est-elle nécessaire?</a> Un texte peut-il remplacer une image? La HD est-elle indispensable? ​<br> <br> - Optimisant les formats (taille et compression des images) ​<br> <br> - <a href='https://gr491.isit-europe.org/en/?tag=VOL&famille=contents' target='_blank'>Respectant les bonnes pratiques concernant la volumétrie</a> (ne pas lancer automatiquement les vidéos, éviter le défilement infini des pages, utiliser des polices de caractères standard, etc.)"
+        },
+        "server": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Voici la répartition des impacts liés à l'hébergement de votre service. Ce graphique vous permet de détecter les serveurs sur lesquels vous devez focaliser votre attention.​ <br> <br>Pour réduire l'impact des serveurs, vos leviers d'actions sont relatifs à :​ <br> <br>- L'équipement physique mobilisé : remplacement du serveur dédié par l'un des VM pour mutualiser les ressources, ajuster au plus près des besoins les caractéristiques du serveur telles que sa puissance de calcul, sa RAM, sa capacité de stockage, etc. ​<br> <br>- La manière dont vous les utilisez : arrêt en dehors des plages d'utilisation, autoscaling, taux de charge (même s'il n'est pas encore pris en compte dans le calcul), durée de conservation des datas, l'utilisation de caches, etc. ​<br> <br>- La manière dont il est maintenu par les équipes de l'infrastructure : durée de vie du matériel, mutualisation des ressources, efficience du centre de données, etc. ​<br> <br>Vous pouvez cliquer sur le graphique pour préciser les leviers que vous pouvez mobiliser sur vos serveurs"
+        },
+        "server-lifecycle": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Voici la répartition de l'impact de votre serveur selon l'étape de son cycle de vie. ​<br> <br>Pour réduire l'impact à l'utilisation, vous devez réduire la quantité d'énergie consommée par votre serveur ou votre VM. Pour ce faire, vous pouvez migrer vers un datacenter plus efficient (c'est-à-dire, avec un <a href='https://fr.wikipedia.org/wiki/Coefficient_d%27utilisation_énergétique' target='_blank'>PUE</a> plus bas et situé dans un pays dont le mix électrique a moins d'impact – <a href='https://innersource.soprasteria.com/g4it/docs/-/blob/main/Hosting%20Efficiency.md' target='_blank'>voir le tableau sur l'impact des mélanges électriques</a>).​ ​<br> <br>Pour un serveur de calcul, il s'agit de réduire la quantité de calculs effectués (en sélectionnant des <a href='https://thenewstack.io/which-programming-languages-use-the-least-electricity/' target='_blank'>technologies moins gourmandes</a>, en supprimant des fonctionnalités, en optimisant les traitements… <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>voir les bonnes pratiques en matière d'éco-conception de services numériques pour les développeurs</a>).​ ​<br> <br>Pour un serveur de stockage, l'objectif est principalement de réduire les opérations de lecture/écriture et d'optimiser les taux de remplissage pour limiter le nombre de serveurs requis. ​<br> <br>Pour les autres impacts, les leviers dépendent des serveurs, de leur durée de vie, de leur niveau de mutualisation, et de leur type. "
+        },
+        "cloudservice": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Voici la répartition des impacts liés à l'hébergement cloud de votre service. Ce graphique vous permet de détecter les instances sur lesquelles vous devez focaliser votre attention.​ <br/> <br/> Attention : Contrairement aux serveurs on-premise, les fournisseurs de services cloud révèlent peu d'informations sur les ressources physiques allouées. Nous utilisons donc une méthode de calcul qui n'est pas celle des cloud providers. <br/><br/> Pour réduire l'impact des instances cloud, vos leviers d'actions sont relatifs à :​ <br/><br/> - La manière dont vous les utilisez : arrêt en dehors des plages d'utilisation, autoscaling, taux de charge (même s'il n'est pas encore pris en compte dans le calcul), durée de conservation des datas, l'utilisation de caches, etc. ​<br/><br/> - La localisation de vos instances : privilégier un hébergeur dont les serveurs sont situés dans un pays avec une électricité à faible impact. Dans la mesure du possible, il est également pertinent de privilégier un hébergeur qui soit proche des utilisateurs ou des activités identifiées.<br/><br/> Vous pouvez aussi suivre les guides des bonnes pratiques sustainability propres à chaque cloud provider public :<br/> - <a href='https://techcommunity.microsoft.com/blog/azurearchitectureblog/announcing-sustainability-guidance-in-the-azure-well-architected-framework/3649812' target='_blank'>Guide bonnes pratiques Azure</a> ​<br/> - <a href='https://cloud.google.com/architecture/framework/sustainability?hl=en' target='_blank'>Guide bonnes pratiques GCP</a><br/> - <a href='https://aws.amazon.com/fr/blogs/aws/sustainability-pillar-well-architected-framework/' target='_blank'>Guide bonnes pratiques AWS</a> <br/><br/> Vous pouvez cliquer sur le graphique pour préciser les leviers que vous pouvez mobiliser sur vos serveurs."
+        },
+        "cloud-lifecycle": {
+            "title": "Analyse et levier de l'écoconception",
+            "content": "Voici la répartition de l'impact de votre instance cloud selon l'étape de son cycle de vie. ​<br/><br/> Pour réduire l'impact à l'utilisation, vous devez réduire la quantité d'énergie consommée. Pour ce faire, vous pouvez migrer vers un datacenter plus efficient (c'est-à-dire, avec un <a href='https://fr.wikipedia.org/wiki/Coefficient_d%27utilisation_%C3%A9nerg%C3%A9tique' target='_blank'>PUE</a> plus bas et situé dans un pays dont le mix électrique a moins d'impact – <a href='https://innersource.soprasteria.com/g4it/docs/-/blob/main/Hosting%20Efficiency.md' target='_blank'>voir le tableau sur l'impact des mélanges électriques</a>).​ <br/><br/> Pour un serveur de calcul, il s'agit de réduire la quantité de calculs effectués (en sélectionnant des <a target='_blank' href='https://thenewstack.io/which-programming-languages-use-the-least-electricity/'>technologies moins gourmandes</a>, en supprimant des fonctionnalités, en optimisant les traitements… <a target='_blank' href='https://cnrs.hal.science/ECOINFO/hal-03977001v1'>voir plus</a>).​ ​<br/><br/> Pour un serveur de stockage, l'objectif est principalement de réduire les opérations de lecture/écriture et d'optimiser les taux de remplissage pour limiter le nombre de serveurs requis. <br/><br/> Pour les autres impacts, les leviers dépendent des serveurs, de leur durée de vie, de leur niveau de mutualisation, et de leur type. ​"
+        }
+    },
+    "ds-graph-module": {
+        "digital-service": "service numérique",
+        "inventory": "inventaire",
+        "service": "service"
+    },
+    "ds-graph-description": {
+        "global-vision": {
+            "description": "Ce graphique représente les différents impacts environnementaux attribués à votre {{module}} pour 1 an de fonctionnement. Il prend en compte l’ensemble du cycle de vie des équipements qui permettent à votre service de fonctionner (leur fabrication, distribution, utilisation et leur fin de vie), pour l’ensemble des critères sélectionnés lors du calcul.<br /> Les critères actuellement séléctionnés sont : {{criteria}}.",
+            "scale": "L'ensemble des graphiques de l'outil sont exprimés en « habitant équivalent ». Pour comprendre cette unité, imaginez que l’on définisse de manière égalitaire un forfait à chaque habitant de la planète correspondant aux limites planétaires à ne pas dépasser individuellement pour garantir l’équilibre global du système. Ce forfait théorique est obtenu en divisant la quantité maximale d’externalité négatives admise par le système Terre (définit <a href='https://saas-g4it.com/documentation/2-functional-documentation/global_concepts/uc2_people_equivalent/index.html' target='_blank'>dans ce rapport sur la consommation et l'empreinte du consommateur</a>), par son nombre d’habitant.<br />​Cette unité permet de comparer les critères entre eux et de cibler votre plan d’action d’écoconception (cf. <a href='https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/Partie3/FichesConcept/FC3.4.1-EcoconceptionPilierEconomieCirculaire-MoocImpactNum.html?lang=en' target='_blank'>définition de l'éco-conception</a>) sur ce qui compte vraiment, en évitant les transferts d’impact.",
+            "text-description": "Dans l'ordre décroissant, l'impact se trouve sur :<br/>",
+            "text-description-first-prefix": "- l'axe ",
+            "text-description-iterate-prefix": "- puis l'axe ",
+            "text-description-iterate": " {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}}) avec la catégorie {{resource}} représentant {{resourceValue}} habitant équivalent ({{resourceRawValue}} {{resourceUnit}})",
+            "analysis": "Ce graphique vous permet de déterminer par où commencer votre analyse pour réduire efficacement les impacts de votre {{module}}. Mais attention, en cherchant à réduire l'impact d'un critère, vous risquerez de transférer les impacts vers un autre critère ou une autre phase du cycle de vie (<a href='https://www.eco-conception.fr/static/leco-conception-les-concepts.html' target='_blank'>principes de l'éco-conception</a>). L’une des manières d’éviter cet écueil est des faire preuve de sobriété à tous les niveaux de votre {{module}}.",
+            "to-go-further": "- Mieux comprendre les enjeux : <a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='blank'>consultez ce rapport sur l'impact environnemental des TIC</a>.<br />-  Réaliser un audit de votre application : le Référentiel Général d’Ecoconception de Services Numériques (<a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>) est un très bon point de départ.",
+            "inventory-to-go-further": "- Mieux comprendre les enjeux : <a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='blank'>consultez ce rapport sur l'impact environnemental des TIC</a>."
+        },
+        "criteria": {
+            "description": "Ce graphique correspond à la répartition des impacts pour votre {{module}}, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​",
+            "text-description": "Dans l'ordre décroissant pour le critère {{resource}}, les 3 impacts les plus importants sont :<br/>",
+            "text-description-iterate": "- les {{impactName}} avec  {{impactValue}} habitant équivalent  ({{rawValue}} {{unit}}) représentant {{resourceValue}}%",
+            "analysis": "Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​",
+            "to-go-further": "Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "inventory-application-text-description-iterate": "- les {{impactName}} avec  {{impactValue}} habitant équivalent  ({{rawValue}} {{unit}}) avec la catégorie {{resource}} représentant {{resourceValue}} habitant équivalent ({{resourceRawValue}} {{resourceUnit}})"
+        },
+        "terminal-type": {
+            "description": "Ce graphique correspond à la répartition de l'impact des terminaux utilisant votre service numériques en fonction de leur type.",
+            "text-description": "Les types de terminaux  les plus impactant dans l'utilisation du service dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les terminaux les plus représentatif dans l'utilisation du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Le type d'équipement sur lequel le service est consommé a une influence sur l'impact à la fabrication, à la distribution et à la fin de vie du matériel : plus l'équipement est imposant et complexe, plus ses impacts sont importants. Pour réduire l'impact, vous pouvez faire en sorte que votre service tourne sur des terminaux avec de petits écrans, sur des équipements anciens (OS sup à 5 ans, …) et peu performants; vous contribuerez alors à réduire le renouvellement du matériel…et la fracture numérique. ​​",
+            "to-go-further": "Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>."
+        },
+        "terminal-country": {
+            "description": "Ce graphique correspond à l'impact de l'utilisation des terminaux sur votre service numériques en fonction de leur situation géographique.<br />La localisation des utilisateurs influe sur l'impact du service. Il est directement lié aux mode de production de l'énergie électrique consommé par l'utilisation du service.",
+            "text-description": "Les pays les plus représentatifs dans l'utilisation du service dans l'ordre décroissant sont :<br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les terminaux les plus représentatif dans l'utilisation du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Les données révèles des écarts notables entre pays. Cela dépends particulièrement de la production énergétique propre à chaque pays.",
+            "to-go-further": "La localisation des utilisateurs influe sur l'impact du service. Il est directement lié aux modes de production de <a href='https://ourworldindata.org/electricity-mix' target='_blank'>l'énergie électrique consommée lors de la phase d'utilisation du service</a>.​ "
+        },
+        "terminal-lifecycle": {
+            "description": "Ce graphique correspond à la répartition des impacts de vos terminaux en fonction de leur cycle de vie (fabrication, transport, utilisation, fin de vie).",
+            "text-description": "Les phases du cycle de vie ayant le plus fort impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "analysis": "La méthode de calcul qui fait actuellement référence dans les méthodes d'ACV prend en compte le type d'équipement sollicité, sa localisation et le temps de parcours utilisateurs. ​<br />Le type d'équipement sur lequel le service est consommé a une influence sur l'impact à la fabrication, à la distribution et à la fin de vie du matériel : plus l'équipement est imposant et complexe, plus ses impacts sont importants. Pour réduire l'impact, vous pouvez faire en sorte que votre service tourne sur des terminaux avec de petits écrans, sur des équipements anciens (OS sup à 5 ans, …) et peu performants; vous contribuerez alors à réduire le renouvellement du matériel…et la fracture numérique. ​",
+            "to-go-further": "La localisation des utilisateurs influe sur l'impact du service. Il est directement lié aux modes de production de <a href='https://ourworldindata.org/electricity-mix' target='_blank'>l'énergie électrique consommée lors de la phase d'utilisation du service</a>.​<br />Vous pouvez faire en sorte d'optimiser le parcours utilisateur en éliminant les fonctionnalités qui n'apportent que peu ou pas de valeur, ce qui permettra aussi d'alléger les infrastructures nécessaires."
+        },
+        "network": {
+            "description": "Ce graphique correspond à la répartition de l'impact de vos services numériques en fonction des réseaux utilisés.",
+            "text-description": "Les réseaux ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "analysis": "Ce graphique représente l'impact lié- aux données échangées sur le réseau <br />Cet impact est proportionnel à la quantité de Go échangés sur le réseau pour le mobile et sur le dimensionnement du réseau (fibre ou cuivre) pour la partie fixe.",
+            "to-go-further": "Il est généralement préférable de favoriser la sollicitation d'un réseau fixe qui est moins impactant que le réseau mobile si on ramène l'impact au nombre de Go échangés (voir <a href='https://www.greenit.fr/wp-content/uploads/2021/12/EU-Study-LCA-7-DEC-EN.pdf' target='_blank'>cette étude sur les technologies numériques en Europe</a> et <a href='https://www.arcep.fr/uploads/tx_gspublication/enquete-PNS-edition2022-infographie_avril2022.pdf' target='_blank'>cette enquête sur le numérique soutenable</a>). ​<br /><br />Pour réduire cet impact, réduisez au maximum la quantité de données échangées en :​<br />- Questionnant le besoin (<a href='https://theshiftproject.org/article/climat-insoutenable-usage-video/' target='_blank'>la présence d'une vidéo est-elle nécessaire?</a> Un texte peut-il remplacer une image? La HD est-elle indispensable? ​<br />- Optimisant les formats (taille et compression des images) ​<br />- <a href='https://gr491.isit-europe.org/en/?tag=VOL&famille=contents' target='_blank'>Respectant les bonnes pratiques concernant la volumétrie</a> (ne pas lancer automatiquement les vidéos, éviter le défilement infini des pages, utiliser des polices de caractères standard, etc.)"
+        },
+        "server": {
+            "description": "Ce graphique correspond à la répartition de l'impact des différentes instances de vos Infrastructures privées.",
+            "text-description": "Les instances non cloud les plus impactantes dans l'utilisation du service dans l'ordre décroissant sont :<br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les instances non cloud les plus représentatif dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique vous permet de detecter les Infrastructures privées sur lesquels vous devez focaliser votre attention.",
+            "to-go-further": "Pour réduire l'impact des serveurs, vos leviers d'actions sont relatifs à :<br />- L'équipement physique mobilisé : remplacement du serveur dédié par l'un des VM pour mutualiser les ressources, ajuster au plus près des besoins les caractéristiques du serveur telles que sa puissance de calcul, sa RAM, sa capacité de stockage, etc. <br />- La manière dont vous les utilisez : arrêt en dehors des plages d'utilisation, autoscaling, taux de charge (même s'il n'est pas encore pris en compte dans le calcul), durée de conservation des datas, l'utilisation de caches, etc.<br />- La manière dont il est maintenu par les équipes de l'infrastructure : durée de vie du matériel, mutualisation des ressources, efficience du centre de données, etc."
+        },
+        "server-lifecycle": {
+            "description": "Ce graphique correspond à la répartition de l'impact de votre instance en fonction de son cycle de vie.",
+            "text-description": "Les phases les plus impactantes dans le cycle de vie de votre instance  dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "analysis": "Ce graphique vous permet de detecter les impacts de votre instance en fonction de son cycle de vie.",
+            "to-go-further": "Pour réduire l'impact à l'utilisation, vous devez réduire la quantité d'énergie consommée par votre serveur ou votre VM. Pour ce faire, vous pouvez migrer vers un datacenter plus efficient (c'est-à-dire, avec un <a href='https://fr.wikipedia.org/wiki/Coefficient_d%27utilisation_énergétique' target='_blank'>PUE</a> plus bas et situé dans un pays dont le mix électrique a moins d'impact – <a href='https://innersource.soprasteria.com/g4it/docs/-/blob/main/Hosting%20Efficiency.md' target='_blank'>voir le tableau sur l'impact des mélanges électriques</a>).​ ​<br />Pour un serveur de calcul, il s'agit de réduire la quantité de calculs effectués (en sélectionnant des <a target='_blank' href='https://thenewstack.io/which-programming-languages-use-the-least-electricity/'>technologies moins gourmandes</a>, en supprimant des fonctionnalités, en optimisant les traitements… <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>voir les bonnes pratiques en matière d'éco-conception de services numériques pour les développeurs</a>).​ ​<br />Pour un serveur de stockage, l'objectif est principalement de réduire les opérations de lecture/écriture et d'optimiser les taux de remplissage pour limiter le nombre de serveurs requis. <br />​Pour les autres impacts, les leviers dépendent des serveurs, de leur durée de vie, de leur niveau de mutualisation, et de leur type."
+        },
+        "server-vm": {
+            "description": "Ce graphique correspond à la répartition de l'impact de votre VM.",
+            "text-description": "Dans l'ordre décroissant, les VM ayant le plus fort impact sont :<br />",
+            "text-description-iterate": "- {{impactName}} à un impact de {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les instances non cloud les plus représentatif dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique vous permet de detecter les impacts de votre instance en fonction des VM",
+            "to-go-further": "Pour réduire l'impact à l'utilisation, vous devez réduire la quantité d'énergie consommée par votre serveur ou votre VM. Pour ce faire, vous pouvez migrer vers un datacenter plus efficient (c'est-à-dire, avec un <a href='https://fr.wikipedia.org/wiki/Coefficient_d%27utilisation_énergétique' target='_blank'>PUE</a> plus bas et situé dans un pays dont le mix électrique a moins d'impact – <a href='https://innersource.soprasteria.com/g4it/docs/-/blob/main/Hosting%20Efficiency.md' target='_blank'>voir le tableau sur l'impact des mélanges électriques</a>).​ ​<br />Pour un serveur de calcul, il s'agit de réduire la quantité de calculs effectués (en sélectionnant des <a target='_blank' href='https://thenewstack.io/which-programming-languages-use-the-least-electricity/'>technologies moins gourmandes</a>, en supprimant des fonctionnalités, en optimisant les traitements… <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>voir les bonnes pratiques en matière d'éco-conception de services numériques pour les développeurs</a>).​ ​<br />Pour un serveur de stockage, l'objectif est principalement de réduire les opérations de lecture/écriture et d'optimiser les taux de remplissage pour limiter le nombre de serveurs requis.<br /> ​Pour les autres impacts, les leviers dépendent des serveurs, de leur durée de vie, de leur niveau de mutualisation, et de leur type."
+        },
+        "cloudservice-location": {
+            "description": "Ce graphique correspond à la répartition de l'impact de vos services cloud en fonction de leur localisation.",
+            "text-description": "Les localisations ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les instances clouds les plus représentatif dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique présente la répartition des impacts liés à l'hébergement cloud de votre service en fonction de leur localisation <br /><br />Attention : Contrairement aux serveurs on-premise, les fournisseurs de services cloud révèlent peu d'informations sur les ressources physiques allouées. Nous utilisons donc une méthode de calcul qui n'est pas celle des cloud providers.",
+            "to-go-further": "Pour réduire l'impact des instances cloud, vos leviers d'actions sont relatifs à :​ <br />- La manière dont vous les utilisez : arrêt en dehors des plages d'utilisation, autoscaling, taux de charge (même s'il n'est pas encore pris en compte dans le calcul), durée de conservation des datas, l'utilisation de caches, etc. ​<br />- La localisation de vos instances : privilégier un hébergeur dont les serveurs sont situés dans un pays avec une électricité à faible impact. Dans la mesure du possible, il est également pertinent de privilégier un hébergeur qui soit proche des utilisateurs ou des activités identifiées. <br />Vous pouvez aussi suivre les guides des bonnes pratiques sustainability propres à chaque cloud provider public : <br /> - <a href='https://techcommunity.microsoft.com/blog/azurearchitectureblog/announcing-sustainability-guidance-in-the-azure-well-architected-framework/3649812' target='_blank'>Guide bonnes pratiques Azure</a> ​<br/> - <a href='https://cloud.google.com/architecture/framework/sustainability?hl=en' target='_blank'>Guide bonnes pratiques GCP</a><br/> - <a href='https://aws.amazon.com/fr/blogs/aws/sustainability-pillar-well-architected-framework/' target='_blank'>Guide bonnes pratiques AWS</a> <br />Vous pouvez cliquer sur le graphique pour préciser les leviers que vous pouvez mobiliser sur vos serveurs."
+        },
+        "cloudservice-instance": {
+            "description": "Ce graphique correspond à la répartition de l'impact de vos differentes instances cloud.",
+            "text-description": "Les instances clouds ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les instances clouds les plus représentatif dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique présente la répartition des impacts liés à l'hébergement cloud de votre service. Ce graphique vous permet de détecter les instances sur lesquelles vous devez focaliser votre attention.​ <br /><br />Attention : Contrairement aux serveurs on-premise, les fournisseurs de services cloud révèlent peu d'informations sur les ressources physiques allouées. Nous utilisons donc une méthode de calcul qui n'est pas celle des cloud providers.",
+            "to-go-further": "Pour réduire l'impact des instances cloud, vos leviers d'actions sont relatifs à :​ <br />- La manière dont vous les utilisez : arrêt en dehors des plages d'utilisation, autoscaling, taux de charge (même s'il n'est pas encore pris en compte dans le calcul), durée de conservation des datas, l'utilisation de caches, etc. ​<br />- La localisation de vos instances : privilégier un hébergeur dont les serveurs sont situés dans un pays avec une électricité à faible impact. Dans la mesure du possible, il est également pertinent de privilégier un hébergeur qui soit proche des utilisateurs ou des activités identifiées. <br />Vous pouvez aussi suivre les guides des bonnes pratiques sustainability propres à chaque cloud provider public : ​<br /> - <a href='https://techcommunity.microsoft.com/blog/azurearchitectureblog/announcing-sustainability-guidance-in-the-azure-well-architected-framework/3649812' target='_blank'>Guide bonnes pratiques Azure</a> ​<br/> - <a href='https://cloud.google.com/architecture/framework/sustainability?hl=en' target='_blank'>Guide bonnes pratiques GCP</a><br/> - <a href='https://aws.amazon.com/fr/blogs/aws/sustainability-pillar-well-architected-framework/' target='_blank'>Guide bonnes pratiques AWS</a> <br />Vous pouvez cliquer sur le graphique pour préciser les leviers que vous pouvez mobiliser sur vos serveurs."
+        },
+        "cloudservice-lifecycle": {
+            "description": "Ce graphique correspond à la répartition de l'impact de votre instances cloud en fonction de son cycle de vie.",
+            "text-description": "Les étapes du cycle de vie du service cloud {{resourceName}} ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "analysis": "Ce graphique présente la répartition des impacts liés à l'hébergement cloud de votre service en fonction de son cycle de vie. <br /><br />Attention : Contrairement aux serveurs on-premise, les fournisseurs de services cloud révèlent peu d'informations sur les ressources physiques allouées. Nous utilisons donc une méthode de calcul qui n'est pas celle des cloud providers.",
+            "to-go-further": "Pour réduire l'impact à l'utilisation, vous devez réduire la quantité d'énergie consommée par votre serveur ou votre VM. Pour ce faire, vous pouvez migrer vers un datacenter plus efficient (c'est-à-dire, avec un <a href='https://fr.wikipedia.org/wiki/Coefficient_d%27utilisation_%C3%A9nerg%C3%A9tique' target='_blank'>PUE</a> plus bas et situé dans un pays dont le mix électrique a moins d'impact – <a href='https://innersource.soprasteria.com/g4it/docs/-/blob/main/Hosting%20Efficiency.md' target='_blank'>voir le tableau sur l'impact des mélanges électriques</a>).​ ​<br />Pour un serveur de calcul, il s'agit de réduire la quantité de calculs effectués (en sélectionnant des <a target='_blank' href='https://thenewstack.io/which-programming-languages-use-the-least-electricity/'>technologies moins gourmandes</a>, en supprimant des fonctionnalités, en optimisant les traitements… <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>voir les bonnes pratiques en matière d'éco-conception de services numériques pour les développeurs</a>).​ ​<br />Pour un serveur de stockage, l'objectif est principalement de réduire les opérations de lecture/écriture et d'optimiser les taux de remplissage pour limiter le nombre de serveurs requis. ​<br >Pour les autres impacts, les leviers dépendent des serveurs, de leur durée de vie, de leur niveau de mutualisation, et de leur type."
+        },
+        "aiservice-location": {
+            "description": "Ce graphique correspond à la répartition de l'impact de vos modèles IA en fonction de leur localisation.",
+            "text-description": "Les localisation ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les modèles IA les plus représentatifs dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique présente la répartition des impacts liés aux services d'intelligence artificielle utilisés par votre service numérique en fonction de leur localisation. Il vous permet d'identifier les modèles, fournisseurs ou usages sur lesquels concentrer vos efforts de réduction d'impact.</br></br>Attention : Les fournisseurs de services d'IA communiquent peu d'informations sur les infrastructures matérielles mobilisées et sur les ressources réellement consommées lors de l'exécution des modèles. Les impacts affichés sont donc estimés à partir des données disponibles et d'une méthode de calcul spécifique, qui peut différer de celle utilisée par les fournisseurs.",
+            "to-go-further": "Pour réduire l'impact de vos services d'intelligence artificielle, vos principaux leviers d'action sont liés à :</br>- Le choix et l'utilisation des modèles : privilégier les modèles les plus sobres répondant au besoin, limiter les appels inutiles, optimiser les prompts, réduire les volumes de données traitées et mutualiser les requêtes lorsque cela est possible.</br>- Le choix du fournisseur et de la localisation des traitements : privilégier des infrastructures hébergées dans des régions bénéficiant d'une électricité à faible impact. Lorsque cela est pertinent, rapprocher également les traitements des utilisateurs ou des activités concernées.</br>- La gestion du cycle de vie des données : limiter les données conservées, les échanges inutiles et les volumes transmis aux modèles.</br></br>Vous pouvez également consulter les guides de bonnes pratiques en matière de sobriété numérique et d'IA responsable proposés par les principaux fournisseurs de services cloud et IA.</br>Vous pouvez cliquer sur le graphique pour obtenir des recommandations plus détaillées sur les leviers d'action applicables à chaque service d'IA."
+        },
+        "aiservice-model": {
+            "description": "Ce graphique correspond à la répartition de l'impact de vos différents modèles IA.",
+            "text-description": "Les modèles IA ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "resource-text-description": "Les modèles IA les plus représentatifs dans l'impact du service dans l'ordre décroissant sont :<br />",
+            "analysis": "Ce graphique présente la répartition des impacts liés aux services d'intelligence artificielle utilisés par votre service numérique. Il vous permet d'identifier les modèles, fournisseurs ou usages sur lesquels concentrer vos efforts de réduction d'impact.</br></br>Attention : Les fournisseurs de services d'IA communiquent peu d'informations sur les infrastructures matérielles mobilisées et sur les ressources réellement consommées lors de l'exécution des modèles. Les impacts affichés sont donc estimés à partir des données disponibles et d'une méthode de calcul spécifique, qui peut différer de celle utilisée par les fournisseurs.",
+            "to-go-further": "Pour réduire l'impact de vos services d'intelligence artificielle, vos principaux leviers d'action sont liés à :</br>- Le choix et l'utilisation des modèles : privilégier les modèles les plus sobres répondant au besoin, limiter les appels inutiles, optimiser les prompts, réduire les volumes de données traitées et mutualiser les requêtes lorsque cela est possible.</br>- Le choix du fournisseur et de la localisation des traitements : privilégier des infrastructures hébergées dans des régions bénéficiant d'une électricité à faible impact. Lorsque cela est pertinent, rapprocher également les traitements des utilisateurs ou des activités concernées.</br>- La gestion du cycle de vie des données : limiter les données conservées, les échanges inutiles et les volumes transmis aux modèles.</br></br>Vous pouvez également consulter les guides de bonnes pratiques en matière de sobriété numérique et d'IA responsable proposés par les principaux fournisseurs de services cloud et IA.</br>Vous pouvez cliquer sur le graphique pour obtenir des recommandations plus détaillées sur les leviers d'action applicables à chaque service d'IA."
+        },
+        "aiservice-lifecycle": {
+            "description": "Ce graphique correspond à la répartition de l'impact de votre modèle IA en fonction de son cycle de vie.",
+            "text-description": "Les étapes du cycle de vie du modèle IA {{resourceName}} ayant le plus d'impact dans l'ordre décroissant sont : <br />",
+            "text-description-iterate": "- {{impactName}} avec {{impactValue}} habitant équivalent ({{rawValue}} {{unit}})",
+            "analysis": "Ce graphique présente la répartition des impacts liés aux services d'intelligence artificielle utilisés par votre service numérique. Il vous permet d'identifier les modèles, fournisseurs ou usages sur lesquels concentrer vos efforts de réduction d'impact.</br></br>Attention : Les fournisseurs de services d'IA communiquent peu d'informations sur les infrastructures matérielles mobilisées et sur les ressources réellement consommées lors de l'exécution des modèles. Les impacts affichés sont donc estimés à partir des données disponibles et d'une méthode de calcul spécifique, qui peut différer de celle utilisée par les fournisseurs.",
+            "to-go-further": "Pour réduire l'impact de vos services d'intelligence artificielle, vos principaux leviers d'action sont liés à :</br>- Le choix et l'utilisation des modèles : privilégier les modèles les plus sobres répondant au besoin, limiter les appels inutiles, optimiser les prompts, réduire les volumes de données traitées et mutualiser les requêtes lorsque cela est possible.</br>- Le choix du fournisseur et de la localisation des traitements : privilégier des infrastructures hébergées dans des régions bénéficiant d'une électricité à faible impact. Lorsque cela est pertinent, rapprocher également les traitements des utilisateurs ou des activités concernées.</br>- La gestion du cycle de vie des données : limiter les données conservées, les échanges inutiles et les volumes transmis aux modèles.</br></br>Vous pouvez également consulter les guides de bonnes pratiques en matière de sobriété numérique et d'IA responsable proposés par les principaux fournisseurs de services cloud et IA.</br>Vous pouvez cliquer sur le graphique pour obtenir des recommandations plus détaillées sur les leviers d'action applicables à chaque service d'IA."
+        }
+    },
+    "ds-description-heading": {
+        "description": "La description",
+        "scale": "L'échelle",
+        "text-description": "La description textuelle",
+        "analysis": "L'analyse",
+        "to_go_further": "Aller plus loin",
+        "graph-description": "Description du graphique",
+        "aria-expand-graph": "Cliquez pour développer la section de description du graphique",
+        "aria-collapse-graph": "Cliquez pour réduire la section de description du graphique"
+    },
+    "acvStep": {
+        "TRANSPORTATION": "Distribution",
+        "MANUFACTURING": "Fabrication",
+        "END_OF_LIFE": "Fin de vie",
+        "USING": "Utilisation"
+    },
+    "criteria-title": {
+        "global-vision": {
+            "title": "Vision Globale"
+        },
+        "multi-criteria": {
+            "title": "Multicritère"
+        }
+    },
+    "criteria": {
+        "climate-change": {
+            "title": "Changement climatique",
+            "name": "Climate change",
+            "unite": "kg éq. CO<sub>2</sub>",
+            "inventory-title": "Changement climatique (kg éq. CO2)",
+            "inventory-text": "Phénomène climatique mondial caractérisé par une augmentation générale des températures moyennes, modifiant de manière permanente les équilibres météorologiques et les écosystèmes.",
+            "digital-services-card-title": "Pourquoi le changement climatique est-il important et comment agir ?",
+            "digital-services-card-content": "<strong>Changement climatique (kg CO<sub>2</sub> éq.) :</strong> ce critère mesure le forçage radiatif en tant que potentiel de réchauffement global (PRG100) qui augmente la température globale moyenne résultant des émissions de gaz à effet de serre. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "climate",
+            "scale": "<strong>Changement climatique (kg éq. CO<sub>2</sub>) :</strong> ce critère mesure le forçage radiatif en tant que potentiel de réchauffement global (PRG100) qui augmente la température globale moyenne résultant des émissions de gaz à effet de serre."
+        },
+        "resource-use": {
+            "title": "Épuisement ressources",
+            "name": "Resource use",
+            "unite": "kg éq. Sb",
+            "inventory-title": "Épuisement des ressources naturelles (kg éq. Sb)",
+            "inventory-text": "Ressources non vivantes naturellement présentes dans l'environnement. Parmi elles, les terres rares, dont l'extraction croissante entraîne la libération de polluants toxiques, sont en quantités limitées.",
+            "digital-services-card-title": "Pourquoi l'utilisation des ressources est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Utilisation des ressources (kg Sb éq.) :</strong> ce critère mesure l'épuisement des ressources abiotiques par rapport à la réserve ultime. Les ressources abiotiques correspondent à toutes les matières premières qui ne proviennent pas d'organismes vivants et qui ne sont pas renouvelables. Leur épuisement prive les générations futures. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "hourglass",
+            "scale": "<strong>Utilisation des ressources (kg Sb éq.) :</strong> ce critère mesure l'épuisement des ressources abiotiques par rapport à la réserve ultime. Les ressources abiotiques correspondent à toutes les matières premières qui ne proviennent pas d'organismes vivants et qui ne sont pas renouvelables. Leur épuisement prive les générations futures."
+        },
+        "ionising-radiation": {
+            "title": "Radiations ionisantes",
+            "name": "Ionising radiation",
+            "unite": "éq. KBq U<sub>235</sub>",
+            "inventory-title": "Radiations ionisantes (éq. kBq U235)",
+            "inventory-text": "Certains rayonnements possèdent une énergie suffisante pour transformer les atomes qu'ils traversent. Même à faibles doses, elle peut entraîner des risques d'effets à long terme, comme le cancer.",
+            "digital-services-card-title": "Pourquoi les radiations ionisantes sont-elles importantes et comment agir ?",
+            "digital-services-card-content": "<strong>Radiations ionisantes (kBq U<sub>235</sub> éq.) :</strong> ce critère mesure l'efficacité de l'exposition humaine par rapport à l'Uranium 235, qui produit des ionisations dans la matière à travers laquelle il passe. Même à de faibles doses, cela peut entraîner des risques d'effets à long terme tels que le cancer. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "ion",
+            "scale": "<strong>Radiations ionisantes (éq. KBq U<sub>235</sub>) :</strong> ce critère mesure l'efficacité de l'exposition humaine par rapport à l'Uranium 235, qui produit des ionisations dans la matière à travers laquelle il passe. Même à de faibles doses, cela peut entraîner des risques d'effets à long terme tels que le cancer."
+        },
+        "acidification": {
+            "title": "Acidification",
+            "name": "Acidification",
+            "unite": "éq. mol H<sup>+</sup>",
+            "inventory-title": "Acidification (éq. mol. H+)",
+            "inventory-text": "L'émission de composés soufrés (principalement due aux processus de combustion dans la production d'électricité, le chauffage et les transports) génère l'acidification des océans, de l'atmosphère et des sols, qui perturbe les écosystèmes.",
+            "digital-services-card-title": "Pourquoi l'acidification est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Acidification (mol H<sup>+</sup> éq.) :</strong> ce critère mesure l'excès cumulé d'ions H+ produits par les émissions de composés soufrés (principalement dus aux processus de combustion dans la production d'électricité, le chauffage et les transports), générant l'acidification des océans, de l'atmosphère et des sols, perturbant les écosystèmes. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "ph",
+            "scale": "<strong>Acidification (éq. mol H<sup>+</sup>) :</strong> ce critère mesure l'excès cumulé d'ions H+ produits par les émissions de composés soufrés (principalement dus aux processus de combustion dans la production d'électricité, le chauffage et les transports), générant l'acidification des océans, de l'atmosphère et des sols, perturbant les écosystèmes."
+        },
+        "particulate-matter": {
+            "title": "Émission de particules",
+            "name": "Émission de particules",
+            "unite": "Occurence des maladies",
+            "inventory-title": "Émissions de particules fines (Occurence des maladies)",
+            "inventory-text": "Particules microscopiques en suspension dans l'air ambiant. Elles sont assez fines pour pénétrer dans les voies respiratoires et avoir un effet nocif sur la santé.",
+            "digital-services-card-title": "Pourquoi l'émission de particules est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Émission de particules (Occurence des maladies) :</strong> ce critère mesure l'impact sur la santé humaine (occurence des maladies) causé par des particules microscopiques en suspension dans l'air ambiant (suffisamment fines pour pénétrer dans les voies respiratoires et avoir un effet nocif sur la santé) et ses précurseurs (par exemple, les oxydes de soufre et d'azote). <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "factory",
+            "scale": "<strong>Émission de particules (Occurence des maladies) :</strong> ce critère mesure l'impact sur la santé humaine (occurence des maladies) causé par des particules microscopiques en suspension dans l'air ambiant (suffisamment fines pour pénétrer dans les voies respiratoires et avoir un effet nocif sur la santé) et ses précurseurs (par exemple, les oxydes de soufre et d'azote)."
+        },
+        "ozone-depletion": {
+            "title": "Appauvrissement de la couche d'ozone",
+            "name": "Ozone depletion",
+            "unite": "kg CFC-11 eq",
+            "inventory-title": "Appauvrissement de la couche d'ozone (kg CFC-11 eq.)",
+            "inventory-text": "L'appauvrissement de la couche d'ozone stratosphérique qui protège des rayonnements ultraviolets dangereux.",
+            "digital-services-card-title": "Pourquoi l'appauvrissement de l'ozone est-il important et comment agir ?",
+            "digital-services-card-content": "<strong>Appauvrissement de l'ozone (kg CFC-11 eq.) :</strong> ce critère mesure l'appauvrissement de la couche d'ozone stratosphérique qui protège des rayons ultraviolets dangereux. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "ozone",
+            "scale": "<strong>Appauvrissement de l'ozone (kg CFC-11 eq.) :</strong> ce critère mesure l'appauvrissement de la couche d'ozone stratosphérique qui protège des rayons ultraviolets dangereux."
+        },
+        "photochemical-ozone-formation": {
+            "title": "Formation d'ozone photochimique",
+            "name": "Photochemical ozone formation",
+            "unite": "kg NMVOC eq",
+            "inventory-title": "Formation d'ozone photochimique (kg NMVOC eq.)",
+            "inventory-text": "Potentiel de formation d'ozone troposphérique nocif ('smog estival') à partir des émissions atmosphériques.",
+            "digital-services-card-title": "Pourquoi la Formation d'ozone photochimique est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Formation d'ozone photochimique (kg NMVOC eq.) :</strong> ce critère mesure le potentiel de formation d'ozone troposphérique nocif ('smog estival') à partir des émissions atmosphériques. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "photochemical",
+            "scale": "<strong>Photochemical ozone formation (kg NMVOC eq.) :</strong> this criteria measures the otential of harmful tropospheric ozone formation ('summer smog') from air emissions."
+        },
+        "eutrophication-terrestrial": {
+            "title": "Eutrophisation terrestre",
+            "name": "Eutrophication, terrestrial",
+            "unite": "mol N eq",
+            "inventory-title": "Eutrophisation terrestre (mol N eq.)",
+            "inventory-text": "Eutrophisation et impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion et aux systèmes d'égouts.",
+            "digital-services-card-title": "Pourquoi l'Eutrophisation terrestre est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Eutrophisation terrestre (mol N eq.) :</strong> ce critère mesure l'eutrophisation et l'impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion, et aux systèmes d'égouts. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "terrestrial",
+            "scale": "<strong>Euthrophication, terrestrial (mol N eq.) :</strong> this criteria measures the eutrophication and potential impact on ecosystems caused by nitrogen and phosphorous emissions mainly due to fertilizers, combustion, sewage systems."
+        },
+        "eutrophication-freshwater": {
+            "title": "Eutrophisation des eaux douces",
+            "name": "Eutrophication, freshwater",
+            "unite": "kg P eq",
+            "inventory-title": "Eutrophisation des eaux douces (kg P eq.)",
+            "inventory-text": "Eutrophisation et impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion et aux systèmes d'égouts.",
+            "digital-services-card-title": "Pourquoi l'Eutrophisation des eaux douces est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Eutrophisation des eaux douces (kg P eq.) :</strong> ce critère mesure l'eutrophisation et l'impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion, et aux systèmes d'égouts. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "freshwater",
+            "scale": "<strong>Eutrophisation des eaux douces (kg P eq.) :</strong> ce critère mesure l'eutrophisation et l'impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion, et aux systèmes d'égouts."
+        },
+        "eutrophication-marine": {
+            "title": "Eutrophisation marine",
+            "name": "Eutrophication, marine",
+            "unite": "kg N eq",
+            "inventory-title": "Eutrophisation marine (kg N eq.)",
+            "inventory-text": "Eutrophisation et impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion et aux systèmes d'égouts.",
+            "digital-services-card-title": "Pourquoi l'Eutrophisation marine est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Eutrophisation marine (kg N eq.) :</strong> ce critère mesure l'eutrophisation et l'impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion, et aux systèmes d'égouts. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "marine",
+            "scale": "<strong>Eutrophisation marine (kg N eq.) :</strong> ce critère mesure l'eutrophisation et l'impact potentiel sur les écosystèmes causés par les émissions de phosphore et d'azote, principalement dues aux engrais, à la combustion, et aux systèmes d'égouts."
+        },
+        "resource-use-fossils": {
+            "title": "Utilisation des ressources fossiles",
+            "name": "Resource use, fossils",
+            "unite": "MJ",
+            "inventory-title": "Utilisation des ressources fossiles (MJ)",
+            "inventory-text": "Épuisement des ressources non renouvelables et privation pour les générations futures.",
+            "digital-services-card-title": "Pourquoi l'Utilisation des ressources fossiles est-elle importante et comment agir ?",
+            "digital-services-card-content": "<strong>Utilisation des ressources fossiles (MJ) :</strong> ce critère mesure l'épuisement des ressources non renouvelables et la privation pour les générations futures. <br> <br> Les études bibliographiques (<a href='https://theshiftproject.org/en/article/lean-ict-our-new-report/' target='_blank'>rapport sur l'impact environnemental des TIC</a> + <a href='https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html' target='_blank'>ce dossier sur l'empreinte environnementale du numérique</a>) montrent souvent que l'impact le plus important d'un service numérique est celui lié aux terminaux utilisateurs, suivi des serveurs et enfin des réseaux.​<br><br>Ce graphique correspond à la répartition des impacts pour votre service numérique, et constitue votre point d'entrée vers l'action concrète : en effet, selon le tiers observé, les actions que vous pouvez engager diffèrent.​<br><br>Cliquez sur le graphique pour analyser plus précisément d'où proviennent les impacts de votre service. Vous retrouverez dans ces encarts quelques leviers d'actions et pour aller plus loin voici quelques références pertinentes: <a href='https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/' target='_blank'>RGESN</a>, <a href='https://github.com/cnumr/best-practices' target='_blank'>115 Bonnes Pratiques Web</a>, <a href='https://eco-conception.designersethiques.org/guide/en/' target='_blank'>Designers Ethiques</a>, <a href='https://cnrs.hal.science/ECOINFO/hal-03977001v1' target='_blank'>EcoInfo</a>, <a href='https://github.com/cnumr/GreenIT-Analysis/blob/master/README.md' target='_blank'>GreenIT Analysis</a>.",
+            "icon": "fossils",
+            "scale": "<strong>Utilisation des ressources fossiles (MJ) :</strong> ce critère mesure l'épuisement des ressources non renouvelables et la privation pour les générations futures."
+        },
+        "water-use": {
+            "title": "Utilisation de l'eau",
+            "name": "Utilisation de l'eau",
+            "unite": "m<sup>3</sup> eq.",
+            "inventory-title": "Utilisation des ressources en eau (m<sup>3</sup> eq.)",
+            "inventory-text": "L'épuisement des ressources en eau disponibles dépend de la rareté de l'eau au niveau local et des besoins en eau pour les activités humaines et l'intégrité des écosystèmes.",
+            "icon": "wateruse",
+            "scale": "<strong>Utilisation de l'eau (m<sup>3</sup> eq.) :</strong> Ce critère mesure l'épuisement des ressources en eau disponibles en fonction de la rareté de l'eau au niveau local et des besoins en eau pour les activités humaines et l'intégrité des écosystèmes."
+        }
+    },
+    "administration": {
+        "title": "Panneau d'administration",
+        "manage-users": "Gérer les utilisateurs",
+        "manage-workspaces": "Gérer les espaces de travail",
+        "super-admin-title": "Super Admin",
+        "update-platform-referential": "Mettre à jour le référentiel de la plateforme",
+        "update-workspace-referential": "Mettre à jour le référentiel de l'espace de travail",
+        "download-workspace-referential": "Télécharger le référentiel de l'espace de travail",
+        "update-reference-paragraph": "La mise à jour des données de référence permet de remplacer les valeurs par défaut des modèles physiques existants ou d'en charger de nouveaux.",
+        "organization-placeholder": "Choisissez l'organisation",
+        "accessibility": {
+            "placeholder": "Sélection du souscripteur, {{name}} actuellement sélectionné.",
+            "on-deletion": "Confirmez la suppresion de la suppression de toutes les données de l'organisation.",
+            "on-edit": "Changer le nom de l'organisation"
+        },
+        "user-placeholder": "Choisissez un espace de travail",
+        "delete": "Supprimer",
+        "cancel-deletion": "Annuler la suppression",
+        "cancel-deletion-accessibility": "Annuler la suppresion de l'organisation {{organizationName}}",
+        "cancel-deletion-message": "Les données de votre espace de travail seront supprimées le {{date}}",
+        "cancel-deletion-non-SubscriberAdmin": "Veuillez contacter votre administrateur pour annuler la suppression.",
+        "delete-confirmation": "Confirmation de la suppresion",
+        "delete-message": "Après 7 jours, toutes les données de votre espace de travail seront supprimées. Voulez-vous vraiment supprimer cet espace de travail ?",
+        "user": {
+            "accessAndRole": "Sélectionnez l'accès et le rôle",
+            "access": "Accéder",
+            "is-module": "Module Système d'Information",
+            "ds-module": "Module Services Numériques",
+            "ecomind-module": "Module EcoMind",
+            "role": "Rôle",
+            "actions": "Actions",
+            "add": "AJOUTER À L'ORGANISATION",
+            "select-org": "Sélectionnez un espace de travail",
+            "search-user": "Rechercher un utilisateur référencé",
+            "list-members": "Liste des membres",
+            "members": "membres",
+            "member": "membre",
+            "first-name": "Prénom",
+            "last-name": "Nom",
+            "mail": "Mail",
+            "search-result": "Résultat de la recherche",
+            "no-results": "Aucun utilisateur trouvé",
+            "already-member": "DÉJÀ MEMBRE",
+            "searchEmailValidation": "Les caractères spéciaux ne sont pas autorisés sauf @.-_",
+            "delete-message": "L'utilisateur {{FirstName}} {{LastName}} n'aura plus accès à cette organisation. Êtes-vous sur de vouloir continuer ?",
+            "search": "Recherche",
+            "choose-criteria": "Choisissez les critères pour l'organisation {{organization}}",
+            "error": "Au moins un critère doit être sélectionné",
+            "is-header": "Module système d'information",
+            "ds-header": "Module service numérique",
+            "title": "Utilisateur",
+            "unauthorized-domain": "Le domaine de l'email de l'utilisateur n'est pas autorisé pour le role Administrateur"
+        },
+        "role": {
+            "read": "Lecture",
+            "write": "Ecriture",
+            "user": "Utilisateur",
+            "admin": "Administrateur"
+        },
+        "organization": {
+            "new": "Nouvel espace de travail",
+            "addAnOrganization": "Ajouter un espace de travail",
+            "addAnOrganizationValidation": "Les caractères spéciaux ne sont pas autorisés sauf -_",
+            "duplicateOrganizationValidation": "L'organisation existe déjà",
+            "spaceValidation": "L'espace n'est pas autorisé",
+            "accessibility": {
+                "addAnOrganization": "Ajouter un espace de travail"
+            },
+            "choose-criteria": "Choisissez les critères de l'espace de travail {{workspaceName}}",
+            "error": "Au moins un critère doit être sélectionné",
+            "information-system-module": "Information system",
+            "digital-service-module": "Digital service module"
+        },
+        "super-admin": {
+            "launch-release-script": "Lancer les scripts de la version"
+        },
+        "uploadcsv": {
+            "uploaded": "Fichier importé :",
+            "description": "Importez un fichier CSV pour alimenter les données de référentiel",
+            "select-endpoint": "Sélectionner le référentiel cible",
+            "select-endpoint-placeholder": "Choisissez le référentiel pour vos données CSV",
+            "workspace-endpoint-placeholder": "Choisissez le tableau de données de référentiel à mettre à jour",
+            "supported-formats": "Formats supportés : .csv",
+            "max-file-size": "Taille maximale : 100MB",
+            "upload-button": "Télécharger le fichier",
+            "download-button": "Télécharger le référentiel actuel",
+            "processing": "Traitement de votre fichier...",
+            "success": "Fichier téléchargé avec succès",
+            "error": "Erreur lors du téléchargement du fichier",
+            "delete-file": "Supprimer le fichier",
+            "imported-lines": "Lignes importées",
+            "validation-errors": "Erreurs de validation",
+            "validation-errors-title": "Détails des erreurs"
+        },
+        "workspace-reference": {
+            "data-model-text": "Si nécessaire, ce fichier peut vous aider à renseigner vos données de référence.",
+            "loading-result": "Chargement résultat"
+        },
+        "release-notes-referential": "Notes de version",
+        "release-notes-paragraph": "Saisissez le contenu des notes de version qui seront affichées aux utilisateurs après leur connexion afin de mettre en évidence les nouvelles fonctionnalités, les améliorations, les corrections de bugs et autres mises à jour importantes.",
+        "release-notes": {
+            "undo": "Annuler les modifications",
+            "publish": "Publier les notes de version",
+            "save-success": "Notes de version publiées avec succès",
+            "save-error": "Une erreur est survenue lors de la publication des notes de version.",
+            "save-invalid": "Saisissez les notes de version avant de les publier.",
+            "save-unchanged": "Aucune modification à publier."
+        }
+    },
+    "error-graph": {
+        "impact-calculated": "Impacts calculés",
+        "unable-calculate": "Impossible de calculer"
+    },
+    "header": {
+        "menu": "menu principal"
+    },
+    "declarations": {
+        "title": "G4IT Déclarations",
+        "accessibility-text": "Accessibilité : Non conforme",
+        "ecodesign": "Éco-conception",
+        "ecodesign-declaration": "Déclaration d’écoconception",
+        "objectives": "Objectifs",
+        "commited-paragraph": "L'équipe G4IT s’engage dans une démarche d’écoconception visant à réduire l’empreinte environnementale de ses services numériques. La présente déclaration a été rédigée le 28/04/2025 dans le cadre de la mise en œuvre du Référentiel général d’écoconception de services numériques (version 2024).",
+        "framework-paragraph": "Ce référentiel, élaboré conjointement par l’Arcep et l’Arcom, en collaboration avec l’ADEME, la DINUM, la CNIL et l’Inria, définit les grandes orientations pour intégrer les enjeux de sobriété numérique dans la conception et l’exploitation des services numériques. Le document officiel est accessible sur le site de l’Arcep : ",
+        "framework-link": "Référentiel général d’écoconception des services numériques – version 2024",
+        "objectives-paragraph": "Sa mise en œuvre repose sur quatre objectifs principaux :",
+        "functional-areas-paragraph": "Dans cette déclaration, nous nous efforçons d’être exhaustifs quant aux cas d’usage couverts par l’application, représentés par quatre grands volets fonctionnels :",
+        "first-objectives": "Concevoir des services numériques plus durables, afin de prolonger la durée de vie des équipements des utilisateurs ;",
+        "second-objectives": "Favoriser une logique de sobriété numérique, en réponse aux stratégies de captation de l’attention, et en cohérence avec les engagements environnementaux internationaux ;",
+        "third-objectives": "Réduire les ressources informatiques mobilisées sur l’ensemble du cycle de vie des services numériques, notamment via l’optimisation du trafic de données et de l’infrastructure numérique ;",
+        "fourth-objectives": "Renforcer la transparence sur l’empreinte environnementale des services numériques.",
+        "functional-areas-first": "L’évaluation de l’impact d’un inventaire, pouvant correspondre à un système d’information, un parc applicatif, ou un ensemble d’équipements physiques et virtuels ;",
+        "functional-areas-second": "L’évaluation de l’impact d’un service numérique ;",
+        "functional-areas-third": "L’administration des organisations et des utilisateurs de la plateforme.",
+        "key-results": {
+            "title": "Résultats principaux",
+            "key-results-paragraph": "L'audit de conformité a permis d'évaluer à {{ecoDesignPercent}}% la conformité RGESN (version 2024) du site web en date du 28/04/2025.",
+            "strategy": "Stratégie : {{percentage}}%",
+            "specifications": "Spécifications : {{percentage}}%",
+            "architecture": "Architecture : {{percentage}}%",
+            "user-experience": "Expériences et interface utilisateur : {{percentage}}%",
+            "content": "Contenus : {{percentage}}%",
+            "frontEnd": "FrontEnd : {{percentage}}%",
+            "backEnd": "BackEnd : {{percentage}}%",
+            "hosting": "Hébergement : {{percentage}}%",
+            "algorithms": "Algorithmie : {{percentage}}%"
+        },
+        "commitment": "Engagements et plan d’avancement",
+        "action-item": {
+            "title": "D’autre part, les pistes d’actions suivantes seront mises en place en 2025 :",
+            "item": {
+                "one": "Amélioration de l'affichage avec un zoom de 200% pour permettre l'utilisation sur différents types d'écran ;",
+                "two": "Faire un POC sur la compilation native de Springboot 3.3 afin de limiter la consommation RAM et CPU ;",
+                "three": "Migrer l'environnement d'intégration vers un DC France et migration des hébergements vers un cloud provider plus engagé, souverain et transparent."
+            }
+        },
+        "future-development": "Pour ce faire, des revues et audits seront réalisés tous les ans et l'attention à l'écoconception des nouvelles fonctionnalités est réalisée au quotidien.",
+        "download-declaration": "Télécharger la déclaration complète (PDF, {{pdfSize}}Ko)",
+        "declaration-unavailable-error": "La déclaration n'a pas pu être ouverte. Veuillez réessayer.",
+        "declaration-popup-blocked": "Votre navigateur a bloqué l'onglet de la déclaration. Veuillez autoriser les pop-ups pour ce site et réessayer.",
+        "declaration-sign-in-required": "Connectez-vous à G4IT pour télécharger cette déclaration.",
+        "accessibility-declaration": "Déclaration d'accessibilité",
+        "accessibility-declaration-para": "L'équipe G4IT s’engage à rendre ses sites internet, intranet, extranet et ses logiciels accessibles, conformément à l’article 47 de la loi n° 2005-102 du 11 février 2005.",
+        "declaration-applies": "Cette déclaration d’accessibilité s’applique au site",
+        "compliance-status": "État de conformité",
+        "compliance-status-para": "Le site n’est pas conforme au Référentiel général d’amélioration de l’accessibilité (RGAA), version 4. La non-conformité résulte des points et dérogations listés ci-dessous.",
+        "test-result": {
+            "title": "Résultats des tests",
+            "one": "45,31 % des critères RGAA version 4 sont respectés",
+            "two": "Taux de conformité moyen du site : 57,34 %"
+        },
+        "non-accessible-content": {
+            "title": "Contenus non accessibles",
+            "one": "Graphiques du site",
+            "two": "Modales",
+            "three": "Structure des pages"
+        },
+        "technology-used": {
+            "title": "Technologies utilisées",
+            "one": "Angular - 21.2.12",
+            "two": "HTML5",
+            "three": "CSS"
+        },
+        "test-env": {
+            "title": "Environnement de test",
+            "one": "Chrome, Firefox et NVDA",
+            "two": "Safari et VoiceOver"
+        },
+        "accessibility-evaluation-tools": {
+            "title": "Outils d’évaluation de l’accessibilité",
+            "one": "Web Developer",
+            "two": "Stylus",
+            "three": "HeadingsMap",
+            "four": "WCAG Contrast Checker"
+        },
+        "pages-audited": {
+            "title": "Pages du site ayant fait l’objet de la vérification de conformité",
+            "equipment-page": "Page Équipement",
+            "service-details": "Détail du service",
+            "visualization": "Visualisation"
+        },
+        "feedback-contact": {
+            "title": "Retour d’information et contact",
+            "para": "Si vous ne parvenez pas à accéder à un contenu ou à un service, vous pouvez contacter la personne responsable de G4IT pour obtenir une alternative accessible ou le contenu sous une autre forme.",
+            "send-message": "Envoyer un message : ",
+            "contact-entity": "Contacter l’entité responsable du service en ligne"
+        },
+        "appeal-procedures": {
+            "title": "Voies de recours",
+            "para": "Si vous constatez un défaut d’accessibilité et que vous n’obtenez pas de réponse satisfaisante, vous pouvez :",
+            "one": "Écrire au Défenseur des droits :",
+            "two": "Contacter le délégué du Défenseur des droits dans votre région :",
+            "three": "Envoyer un courrier sans affranchissement à : Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07",
+            "list-delegates": "liste des délégués",
+            "form": "formulaire"
+        },
+        "accessibility": {
+            "declaration-pdf": "Téléchargez la déclaration complète d'éco-conception au format PDF ({{pdfSize}}Ko)",
+            "internal-link": "Redirection vers la page du site {{title}}",
+            "external-link": "Overture de la page {{title}} dans un nouvel onglet",
+            "email-link": "Envoyez un e-mail à support.g4it@soprasteria.com",
+            "heading-link": "Faites défiler jusqu'à la section {{title}}"
+        },
+        "multi-year-accessibility-plan": {
+            "title": "Schéma pluriannuel de mise en accessibilité",
+            "para": "Conformément au RGAA et dans une démarche d'amélioration continue, nous nous engageons à renforcer l’accessibilité de nos services numériques. Notre plan d’action s’organise selon les échéances suivantes :",
+            "short-term": {
+                "title": "Court terme (dans un délai d’un mois) :",
+                "training": {
+                    "title": "Plan de formation :",
+                    "para": "Tous les membres de l’équipe G4IT (à l’exception des contributeurs occasionnels) devront avoir suivi, dans le premier mois de leur mission, un module de sensibilisation en e-learning sur le développement web accessible."
+                },
+                "checklist": {
+                    "title": "Checklist accessibilité :",
+                    "para": "Mise en place d’une checklist accessibilité dans la Definition of Done (DoD) pour tous les développements front-end US, afin de vérifier les principales bonnes pratiques d’accessibilité."
+                },
+                "monitoring": {
+                    "title": "Suivi de l’accessibilité :",
+                    "para": "Suivi de chaque scénario CYPRESS et correction des anomalies critiques et majeures avant toute mise en production."
+                }
+            },
+            "medium-term": {
+                "title": "Moyen terme (dans un délai de 3 à 6 mois) :",
+                "zoom": {
+                    "title": "Zoom 200 % :",
+                    "para": "Permettre à l’utilisateur de zoomer à 200 % sans perte de contenu ni de fonctionnalité sur les deux parcours principaux :"
+                },
+                "is-module": {
+                    "title": "Inventory Module :",
+                    "para": "Visualisation de l’impact des équipements physiques."
+                },
+                "ds-module": {
+                    "title": "Digital Service Module :",
+                    "para": "Visualisation de l’impact d’un service numérique."
+                },
+                "training-plan": {
+                    "title": "Plan de formation :",
+                    "para": "Les Product Owners de l’équipe G4IT devront avoir suivi une formation sur la conception de sites accessibles dans les 3 premiers mois de leur mission."
+                }
+            },
+            "long-term": {
+                "title": "Long terme (dans un délai de 6 à 12 mois) ",
+                "graph": {
+                    "title": "Graphiques :",
+                    "para": "Implémentation d’une description textuelle des principales informations présentées dans les radars multicritères."
+                },
+                "audit": {
+                    "title": "Audit d’accessibilité :",
+                    "para": "Réalisation d’un nouvel audit d’accessibilité en 2026."
+                },
+                "training-plan": {
+                    "title": "Plan de formation :",
+                    "para": "Tous les membres de l’équipe G4IT doivent avoir suivi une formation adaptée à leur profil (Product Owner, développeur front-end, testeur, etc.) sur la conception de sites accessibles dans les 3 premiers mois de leur mission.m"
+                }
+            }
+        }
+    }
+}

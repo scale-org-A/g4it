@@ -1,0 +1,53 @@
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.cards-grid-app {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.cards-grid-single {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.info-text {
+    color: #555;
+}
+
+.stat-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.label {
+    font-size: 13px;
+    color: #555;
+}
+
+.info-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    border-radius: 50%;
+}
+
+.info-button:focus-visible {
+    outline: 2px solid var(--light-green-color);
+    outline-offset: 2px;
+    border-radius: 50%;
+}
+
+@media (max-width: 900px) {
+    .cards-grid,
+    .cards-grid-single {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .cards-grid,
+    .cards-grid-single {
+        grid-template-columns: 1fr;
+    }
+}

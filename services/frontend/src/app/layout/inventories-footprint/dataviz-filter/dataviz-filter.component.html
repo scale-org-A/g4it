@@ -1,0 +1,29 @@
+<p-button
+    #eqFilterButton
+    (onClick)="openFilterSidebar()"
+    styleClass="p-button-secondary-blue uppercase"
+    id="filter-button"
+    [icon]="selectedFilterNames().length ? 'pi pi-filter-fill' : 'pi pi-filter'"
+    [ariaLabel]="'inventories-footprint.filter-view' | translate"
+></p-button>
+
+@if (filterSidebarVisible) {
+    <app-base-filter-sidebar
+        [(visible)]="filterSidebarVisible"
+        [localFilters]="localFilters"
+        [tabs]="tabs"
+        [allFilters]="allFilters"
+        [translationKeyPrefix]="'inventories-footprint.filter-tabs'"
+        (filtersApplied)="
+            applyFilters();
+            eqFilterButton?.el?.nativeElement?.querySelector('button')?.focus()
+        "
+        (checkboxChanged)="
+            onCheckboxChange($event.selectedValues, $event.tab, $event.selection)
+        "
+        (filtersCancelled)="
+            eqFilterButton?.el?.nativeElement?.querySelector('button')?.focus()
+        "
+    >
+    </app-base-filter-sidebar>
+}

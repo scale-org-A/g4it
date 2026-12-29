@@ -1,0 +1,54 @@
+<app-spinner></app-spinner>
+<div class="flex h-screen w-screen">
+    <!-- Skip to Main Content Button -->
+    <button
+        #skipButton
+        class="hidden-focus-button"
+        (click)="focusFirstElement()"
+        [attr.aria-label]="'common.skip-to-main-content' | translate"
+    ></button>
+
+    @if (!isMobile()) {
+        <aside
+            class="left-sidebar hidden lg:block"
+            [attr.aria-label]="'common.main-navigation' | translate"
+        >
+            <app-left-sidebar />
+        </aside>
+    }
+
+    <!-- Header -->
+    <header class="header w-full fixed top-0 left-0 z-10 flex items-center" role="banner">
+        <app-top-header />
+    </header>
+
+    <!-- Sidebar + Main content container -->
+    <div class="flex w-full">
+        <!-- Sidebar -->
+
+        <!-- Main content area -->
+        <main role="main" class="flex-1" #mainContent>
+            <!-- show release notes on all pages -->
+            <app-release-notes></app-release-notes>
+            <router-outlet></router-outlet>
+        </main>
+        @if (spaceSidebarVisible) {
+            <!-- Create workspace -->
+            <p-drawer
+                [(visible)]="spaceSidebarVisible"
+                position="right"
+                styleClass="drawer-lg"
+                appendTo="body"
+                ariaCloseLabel="Close"
+                [fullScreen]="isZoom125()"
+            >
+                <ng-template #headless>
+                    <app-workspace
+                        (sidebarVisibleChange)="spaceSidebarVisible = $event"
+                    />
+                </ng-template>
+            </p-drawer>
+        }
+        <footer role="contentinfo"></footer>
+    </div>
+</div>

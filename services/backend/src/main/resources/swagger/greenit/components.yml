@@ -1,0 +1,1803 @@
+openapi: "3.0.3"
+info:
+  title: Swagger GreenIT - Open API 3.0 - Components
+  description: This is a GreenIT Server based on the OpenAPI 3.0 specification.
+  version: "1.0.0"
+
+components:
+  # Define Common Parameters.
+  parameters:
+    organizationPathParam:
+      in: path
+      name: organization
+      schema:
+        type: string
+      required: true
+      description: The organization name.
+    workspacePathParam:
+      in: path
+      name: workspace
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The workspace id.
+    inventoryIdPathParam:
+      in: path
+      name: inventoryId
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The inventory Id.
+    inventoryIdQueryParam:
+      in: query
+      name: inventoryId
+      schema:
+        type: integer
+        format: int64
+      required: false
+      description: The inventory Id.
+    digitalServiceUidPathParam:
+      in: path
+      name: digitalServiceUid
+      schema:
+        type: string
+      required: true
+      description: The digital service uid.
+    digitalServiceVersionUidPathParam:
+      in: path
+      name: digitalServiceVersionUid
+      schema:
+        type: string
+      required: true
+      description: The digital service version uid.
+    noteUidPathParam:
+      in: path
+      name: noteId
+      schema:
+        type: string
+      required: true
+      description: The note uid.
+    taskIdPathParam:
+      in: path
+      name: taskId
+      schema:
+        type: string
+      required: true
+      description: The task id.
+    userIdQueryParam:
+      in: query
+      name: userId
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The user id.
+    workspaceIdQueryParam:
+      in: query
+      name: workspaceId
+      schema:
+        type: integer
+        format: int64
+      required: false
+      description: The workspace id.
+    isAiPathParam:
+      in: query
+      name: isAi
+      schema:
+        type: boolean
+        default: false
+      required: false
+      description: AI service if true.
+    organizationIdQueryParam:
+      in: query
+      name: organizationId
+      schema:
+        type: integer
+        format: int64
+      required: false
+      description: The organization id.
+    organizationQueryParam:
+      in: query
+      name: organization
+      schema:
+        type: string
+      required: false
+      description: The organization.
+    reqOrganizationIdQueryParam:
+      in: query
+      name: organizationId
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The mandatory organization id.
+    reqWorkspaceIdQueryParam:
+      in: query
+      name: workspaceId
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The mandatory workspace id.
+    nameSearchQueryParam:
+      in: query
+      name: searchedName
+      pattern: "^[a-zA-Z0-9\\-\\_]+$"
+      schema:
+        type: string
+      required: true
+      description: The name to search a user.
+    templateFileParam:
+      in: path
+      name: name
+      schema:
+        type: string
+      required: true
+      description: The file name.
+    cloudProviderQueryParam:
+      in: query
+      name: provider
+      schema:
+        type: string
+      required: true
+      description: The cloud provider name.
+    aiProviderQueryParam:
+      in: query
+      name: provider
+      schema:
+        type: string
+      required: true
+      description: The ai provider name.
+    idPathParam:
+      in: path
+      name: id
+      schema:
+        type: integer
+        format: int64
+      required: true
+    physicalEqpIdQueryParam:
+      in: query
+      name: physicalEqpId
+      schema:
+        type: integer
+        format: int64
+      required: true
+      description: The physical equipment id
+    typePathParam:
+      in: path
+      name: type
+      schema:
+        type: string
+        enum: [ LLM, CLASSIFICATION, REGRESSION ]
+      required: true
+      description: The type of ai.
+    stagePathParam:
+      in: path
+      name: stage
+      schema:
+        type: string
+        enum: [ INFERENCE, TRAINING ]
+      required: true
+      description: The stage of ai which is concerned by the estimation.
+    shareidPathParam:
+      in: path
+      name: shareId
+      schema:
+        type: string
+      required: true
+      description: The shareId for shared link for external users.
+    extendLinkQueryParam:
+      in: query
+      name: extendLink
+      schema:
+        type: boolean
+      required: false
+      description: User needs to extend shared link.
+
+  responses:
+    InternalServerError:
+      description: Internal Service error
+      content:
+        "application/json":
+          schema:
+            $ref: "#/components/schemas/RestError"
+    BadRequestError:
+      description: Bad Request error
+      content:
+        "application/json":
+          schema:
+            type: array
+            items:
+              $ref: "#/components/schemas/RestValidationError"
+    UnauthorizedError:
+      description: Access token is missing or invalid
+    NotFoundError:
+      description: Object is not found
+
+  schemas:
+    VersionRest:
+      description: Version
+      type: object
+      properties:
+        g4it:
+          type: string
+        boaviztapi:
+          type: string
+        ecomindai:
+          type: string
+        numecoeval:
+          type: string
+        ecologits:
+          type: string
+
+    UserRest:
+      description: User information
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        email:
+          type: string
+        firstName:
+          type: string
+        lastName:
+          type: string
+        isSuperAdmin:
+          type: boolean
+        organizations:
+          type: array
+          items:
+            $ref: "#/components/schemas/OrganizationRest"
+    UserInfoRest:
+      description: Users' information
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        roles:
+          type: array
+          items:
+            type: string
+
+    LinkUserRoleRest:
+      description: User's roles to add
+      type: object
+      properties:
+        workspaceId:
+          type: integer
+          format: int64
+        users:
+          type: array
+          items:
+            $ref: "#/components/schemas/UserRoleRest"
+
+    UserSearchRest:
+      description: search users
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        roles:
+          type: array
+          items:
+            type: string
+        linkedWorkIds:
+          type: array
+          items:
+            type: integer
+            format: int64
+
+    UserRoleRest:
+      description: User and accessible roles
+      type: object
+      properties:
+        userId:
+          type: integer
+          format: int64
+        roles:
+          type: array
+          items:
+            type: string
+    RolesRest:
+      description: All the roles
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+
+    OrganizationRest:
+      description: Organization information
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        defaultFlag:
+          type: boolean
+        roles:
+          type: array
+          items:
+            type: string
+        criteria:
+          type: array
+          items:
+            type: string
+        authorizedDomains:
+          type: array
+          items:
+            type: string
+        workspaces:
+          type: array
+          items:
+            $ref: "#/components/schemas/WorkspaceRest"
+        ecomindai:
+          type: boolean
+    WorkspaceRest:
+      description: Workspace information
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        defaultFlag:
+          type: boolean
+        roles:
+          type: array
+          items:
+            type: string
+        status:
+          type: string
+          $ref: "#/components/schemas/WorkspaceStatus"
+        deletionDate:
+          type: string
+          format: "date-time"
+        criteriaIs:
+          type: array
+          items:
+            type: string
+        criteriaDs:
+          type: array
+          items:
+            type: string
+    InventoryRest:
+      description: Information of an IS inventory
+      type: object
+      required:
+        - id
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        type:
+          $ref: "#/components/schemas/InventoryType"
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+        workspace:
+          type: string
+        workspaceId:
+          type: integer
+          format: int64
+        workspaceStatus:
+          type: string
+        dataCenterCount:
+          type: integer
+          format: int64
+        physicalEquipmentCount:
+          type: integer
+          format: int64
+        virtualEquipmentCount:
+          type: integer
+          format: int64
+        cloudServiceCount:
+          type: integer
+          format: int64
+        applicationCount:
+          type: integer
+          format: int64
+        aiServiceCount:
+          type: integer
+          format: int64
+        nonItActivityCount:
+          type: integer
+          format: int64
+        outApplicationCount:
+          type: integer
+          format: int64
+        outVirtualCount:
+          type: integer
+          format: int64
+        outPhysicalCount:
+          type: integer
+          format: int64
+        outAiCount:
+          type: integer
+          format: int64
+        outNonItCount:
+          type: integer
+          format: int64
+        criteria:
+          type: array
+          items:
+            type: string
+        enableDataInconsistency:
+          type: boolean
+        tasks:
+          type: array
+          items:
+            $ref: "#/components/schemas/TaskRest"
+        note:
+          $ref: "#/components/schemas/NoteRest"
+        expiryDate:
+          type: string
+
+    FileDescriptionRest:
+      description: Information of a file
+      type: object
+      properties:
+        name:
+          description: the file name
+          type: string
+        type:
+          description: the file name
+          type: string
+        metadata:
+          $ref: "#/components/schemas/FileMetadataRest"
+    FileMetadataRest:
+      description: File's Metadata
+      type: object
+      additionalProperties:
+        type: string
+
+    EquipmentIndicatorsRest:
+      type: object
+      additionalProperties:
+        $ref: "#/components/schemas/EquipmentIndicatorRest"
+    EquipmentIndicatorRest:
+      type: object
+      properties:
+        label:
+          type: string
+        unit:
+          type: string
+        impacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/EquipmentImpactRest"
+    EquipmentImpactRest:
+      type: object
+      properties:
+        acvStep:
+          type: string
+        country:
+          type: string
+        entity:
+          type: string
+        equipment:
+          type: string
+        itemType:
+          type: string
+          description: Item type resolved from the equipment reference
+        itemModel:
+          type: string
+          description: Physical equipment model, when available
+        itemCategory:
+          type: string
+          description: Macro category of this equipment type
+        status:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+        statusIndicator:
+          type: string
+        countValue:
+          type: number
+        level:
+          type: string
+          description: Equipment level from referential (e.g. 2-Equipement, 3-System)
+        impactUnit:
+          type: string
+          description: Impact unit from referential (e.g. kgCO2e, kWh, m3)
+
+    ApplicationIndicatorRest:
+      type: object
+      properties:
+        criteria:
+          type: string
+        unit:
+          type: string
+        impacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationImpactRest"
+    ApplicationImpactRest:
+      type: object
+      properties:
+        lifeCycle:
+          type: string
+        domain:
+          type: string
+        subDomain:
+          type: string
+        environment:
+          type: string
+        equipmentType:
+          type: string
+        applicationName:
+          type: string
+        virtualEquipmentName:
+          type: string
+        cluster:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+        statusIndicator:
+          type: string
+        provider:
+          type: string
+        location:
+          type: string
+
+    ApplicationVmIndicatorRest:
+      type: object
+      properties:
+        criteria:
+          type: string
+        unit:
+          type: string
+        impacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationVmImpactRest"
+    ApplicationVmImpactRest:
+      type: object
+      properties:
+        lifeCycle:
+          type: string
+        vmName:
+          type: string
+        cluster:
+          type: string
+        environment:
+          type: string
+        equipmentType:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+
+    # --- Application View Optimization Feature (see spec/applicationViewOptimizationFeature/solution.md) ---
+
+    ApplicationCriteriaFilterRest:
+      type: object
+      description: Shared, optional filter dimensions for the application aggregation endpoints. Multiple values on the same dimension are combined with OR, different dimensions with AND.
+      properties:
+        environment:
+          type: array
+          items:
+            type: string
+        equipmentType:
+          type: array
+          items:
+            type: string
+        lifeCycle:
+          type: array
+          items:
+            type: string
+        domain:
+          type: array
+          items:
+            type: string
+        subDomain:
+          type: array
+          items:
+            type: string
+        applicationName:
+          type: array
+          items:
+            type: string
+        criterion:
+          type: array
+          items:
+            type: string
+
+    ApplicationMultiCriteriaImpactsRequestRest:
+      type: object
+      description: Same filter dimensions as ApplicationCriteriaFilterRest, excluding applicationName (not applicable to §4.1).
+      properties:
+        environment:
+          type: array
+          items:
+            type: string
+        equipmentType:
+          type: array
+          items:
+            type: string
+        lifeCycle:
+          type: array
+          items:
+            type: string
+        domain:
+          type: array
+          items:
+            type: string
+        subDomain:
+          type: array
+          items:
+            type: string
+
+    ApplicationMultiCriteriaImpactRest:
+      type: object
+      properties:
+        criteria:
+          type: string
+        unit:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+        countValue:
+          type: integer
+          format: int64
+
+    GraphLevelRest:
+      type: string
+      description: Current position in the graph drill-down tree. GLOBAL performs no node/hierarchy grouping (initial page load, no click yet).
+      enum: [ global, domain, subDomain, application, virtualEquipment ]
+
+    RepartitionTypeRest:
+      type: string
+      description: Fixed, flat secondary breakdown axis, independent of graphLevel.
+      enum: [ lifeCycle, environment, equipmentType ]
+
+    ApplicationMultiCriteriaRequestRest:
+      type: object
+      required: [ graphLevel, repartition ]
+      properties:
+        criteria:
+          type: array
+          items:
+            type: string
+          description: >
+            Criteria to aggregate. Optional only when graphLevel=global (null/empty
+            means "all criteria present for the task"); required (non-empty) for
+            every other graphLevel.
+        graphLevel:
+          $ref: "#/components/schemas/GraphLevelRest"
+        repartition:
+          $ref: "#/components/schemas/RepartitionTypeRest"
+        filters:
+          $ref: "#/components/schemas/ApplicationCriteriaFilterRest"
+
+    ApplicationRepartitionImpactRest:
+      type: object
+      properties:
+        label:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+        countValue:
+          type: integer
+          format: int64
+        consistentCount:
+          type: integer
+          format: int64
+          description: Count of rows where statusIndicator = 'OK' (data consistent)
+        inconsistentCount:
+          type: integer
+          format: int64
+          description: Count of rows where statusIndicator = 'ERREUR' (data inconsistent)
+
+    ApplicationNodeRest:
+      type: object
+      description: One node of the graph tree at the requested graphLevel. Absent label at GLOBAL. Each level exposes only the extra fields it needs (see solution.md §4.3).
+      properties:
+        label:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+        countValue:
+          type: integer
+          format: int64
+        consistentCount:
+          type: integer
+          format: int64
+        inconsistentCount:
+          type: integer
+          format: int64
+        subDomainCount:
+          type: integer
+          format: int64
+          description: Present only when graphLevel = domain
+        applicationCount:
+          type: integer
+          format: int64
+          description: Present only when graphLevel = domain | subDomain
+        cluster:
+          type: string
+          description: Present only when graphLevel = virtualEquipment
+        equipmentType:
+          type: string
+          description: Present only when graphLevel = virtualEquipment
+        environment:
+          type: string
+          description: Present only when graphLevel = virtualEquipment
+        repartitions:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationRepartitionImpactRest"
+
+    ApplicationMultiCriteriaRest:
+      type: object
+      properties:
+        criteria:
+          type: string
+        unit:
+          type: string
+        nodes:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationNodeRest"
+
+    VirtualEquipmentLowImpactCountRest:
+      type: object
+      description: Aggregated total and low-impact virtual equipment counts, filtered by the shared dimensions. 100% database-side aggregation.
+      properties:
+        virtualEquipmentTotalCount:
+          type: integer
+          format: int64
+        lowImpactVirtualEquipmentCount:
+          type: integer
+          format: int64
+
+    VirtualEquipmentElecConsumptionSumRest:
+      type: object
+      description: Aggregated electricity consumption sum, virtual equipment quantity sum and distinct application count, filtered by the shared dimensions. 100% database-side aggregation.
+      properties:
+        elecConsumptionSum:
+          type: number
+          format: double
+        noOfVirtualEquipmentsSum:
+          type: integer
+          format: int64
+        applicationCount:
+          type: integer
+          format: int64
+
+    ApplicationFiltersRest:
+      type: object
+      description: Distinct filter values available for the inventory's latest task, used to populate the application view's filter selectors (see solution.md §4.0). domains links each domain to its distinct subDomains as a tree.
+      properties:
+        environment:
+          type: array
+          items:
+            type: string
+        equipmentType:
+          type: array
+          items:
+            type: string
+        lifeCycle:
+          type: array
+          items:
+            type: string
+        domains:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationDomainHierarchyRest"
+
+    ApplicationDomainHierarchyRest:
+      type: object
+      description: One domain and the distinct subDomains linked to it (see solution.md §4.0).
+      properties:
+        domain:
+          type: string
+        subDomains:
+          type: array
+          items:
+            type: string
+
+    ApplicationIndicatorRowRest:
+      type: object
+      description: >
+        Aggregated row (one per applicationName/criterion/unit) for the §4.4
+        paginated table view. All lifecycle-step/environment/equipmentType/
+        domain/subDomain variations of the same application+criterion are
+        summed DB-side (SUM(impact), SUM(sip)) into this single row - see
+        solution.md §4.4.1.
+      properties:
+        applicationName:
+          type: string
+        criteria:
+          type: string
+        unit:
+          type: string
+        impact:
+          type: number
+          format: double
+        sip:
+          type: number
+          format: double
+
+    ApplicationIndicatorsPageRest:
+      type: object
+      properties:
+        content:
+          type: array
+          items:
+            $ref: "#/components/schemas/ApplicationIndicatorRowRest"
+        pageNumber:
+          type: integer
+        pageSize:
+          type: integer
+        totalElements:
+          type: integer
+          format: int64
+        totalPages:
+          type: integer
+
+    # --- end Application View Optimization Feature ---
+
+    DataCentersIndicatorsRest:
+      type: array
+      items:
+        $ref: "#/components/schemas/DataCentersInformationRest"
+    DataCentersInformationRest:
+      type: object
+      properties:
+        dataCenterName:
+          type: string
+        physicalEquipmentCount:
+          type: integer
+        country:
+          type: string
+        entity:
+          type: string
+        equipment:
+          type: string
+        status:
+          type: string
+        pue:
+          type: number
+          format: float
+    PhysicalEquipmentsAvgAgeRest:
+      type: object
+      properties:
+        workspace:
+          type: string
+        inventoryName:
+          type: string
+        country:
+          type: string
+        type:
+          type: string
+        nomEntite:
+          type: string
+        statut:
+          type: string
+        poids:
+          type: integer
+        ageMoyen:
+          type: number
+          format: double
+        level:
+          type: string
+          description: Equipment level from referential (e.g. 2-Equipement, 3-System)
+        impactUnit:
+          type: string
+          description: Impact unit from referential (e.g. kgCO2e, kWh, m3)
+    PhysicalEquipmentElecConsumptionRest:
+      type: object
+      properties:
+        country:
+          type: string
+        type:
+          type: string
+        nomEntite:
+          type: string
+        statut:
+          type: string
+        elecConsumption:
+          type: number
+          format: double
+    PhysicalEquipmentLowImpactRest:
+      type: object
+      properties:
+        inventoryName:
+          type: string
+        country:
+          type: string
+        type:
+          type: string
+        nomEntite:
+          type: string
+        statut:
+          type: string
+        quantite:
+          type: integer
+        lowImpact:
+          type: boolean
+
+    VirtualEquipmentLowImpactRest:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        virtualEquipmentName:
+          type: string
+        applicationName:
+          type: string
+        location:
+          type: string
+        quantity:
+          type: number
+          format: double
+        lowImpact:
+          type: boolean
+        lifeCycle:
+          type: string
+          description: lifecycle step of the application
+        domain:
+          type: string
+          description: domain from application filters
+        subDomain:
+          type: string
+          description: sub domain from application filters
+        environment:
+          type: string
+          description: environment
+        equipmentType:
+          type: string
+          description: equipment type
+
+    VirtualEquipmentElecConsumptionRest:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        virtualEquipmentName:
+          type: string
+        applicationName:
+          type: string
+        location:
+          type: string
+        lifeCycle:
+          type: string
+          description: lifecycle step of the application
+        domain:
+          type: string
+          description: domain from application filters
+        subDomain:
+          type: string
+          description: sub domain from application filters
+        environment:
+          type: string
+          description: environment
+        equipmentType:
+          type: string
+          description: equipment type
+        elecConsumption:
+          type: double
+        quantity:
+          type: integer
+
+    DigitalServiceRest:
+      description: Information of a Digital Service
+      type: object
+      properties:
+        uid:
+          type: string
+        activeDsvUid:
+          type: string
+        name:
+          type: string
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+        lastCalculationDate:
+          type: string
+          format: date-time
+        criteria:
+          type: array
+          items:
+            type: string
+        note:
+          type: object
+          $ref: "#/components/schemas/NoteRest"
+        tasks:
+          type: array
+          items:
+            $ref: "#/components/schemas/TaskRest"
+        isAi:
+          type: boolean
+          description: Indique si le service digital est un service d’IA
+        isShared:
+          type: boolean
+          description: Indique si le service digital est un service d’Shared
+        enableDataInconsistency:
+          type: boolean
+          description: The flag to enable data consistency view
+        expiryDate:
+          type: string
+
+    DigitalServiceVersionRest:
+      description: Information of a Digital Service Version
+      type: object
+      properties:
+        uid:
+          type: string
+        name:
+          type: string
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+        lastCalculationDate:
+          type: string
+          format: date-time
+        criteria:
+          type: array
+          items:
+            type: string
+        note:
+          type: object
+          $ref: "#/components/schemas/NoteRest"
+        tasks:
+          type: array
+          items:
+            $ref: "#/components/schemas/TaskRest"
+        isAi:
+          type: boolean
+          description: Indique si le service digital est un service d’IA
+        isShared:
+          type: boolean
+          description: Indique si le service digital est un service d’Shared
+        enableDataInconsistency:
+          type: boolean
+          description: The flag to enable data consistency view
+        versionType:
+          type: string
+        description:
+          type: string
+
+    DigitalServiceShareRest:
+      description: Information of shared Digital Service
+      type: object
+      properties:
+        url:
+          type: string
+        expiryDate:
+          type: string
+          format: date-time
+
+    InDigitalServiceVersionRest:
+      description: Information of a Digital Service Version
+      type: object
+      properties:
+        dsName:
+          type: string
+        versionName:
+          type: string
+        isAi:
+          type: boolean
+        note:
+          type: object
+          $ref: "#/components/schemas/NoteRest"
+
+    DigitalServiceServerImpactRest:
+      type: object
+      properties:
+        name:
+          type: string
+        totalSipValue:
+          type: number
+        hostingEfficiency:
+          type: string
+        impactVmDisk:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerIndicatorImpactVmDiskRest"
+        impactStep:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerIndicatorImpactStepRest"
+
+    ServerIndicatorImpactVmDiskRest:
+      type: object
+      properties:
+        name:
+          type: string
+        quantity:
+          type: integer
+        sipValue:
+          type: number
+        rawValue:
+          type: number
+        unit:
+          type: string
+        status:
+          type: string
+        countValue:
+          type: number
+
+    ServerIndicatorImpactStepRest:
+      type: object
+      properties:
+        acvStep:
+          type: string
+        sipValue:
+          type: number
+        rawValue:
+          type: number
+        unit:
+          type: string
+        status:
+          type: string
+        countValue:
+          type: number
+
+    ServerHostType:
+      type: string
+      enum:
+        - Compute
+        - Storage
+    ServerType:
+      type: string
+      enum:
+        - Dedicated
+        - Shared
+
+    DeviceTypeRefRest:
+      description: Terminal device type referential
+      type: object
+      required:
+        - code
+      properties:
+        code:
+          description: NumEcoEval reference
+          type: string
+          default: laptop-3
+        value:
+          description: Value to display
+          type: string
+          default: Laptop
+        lifespan:
+          description: lifespan of the device
+          type: number
+          format: double
+    EcomindTypeRefRest:
+      description: Ecomind type referential
+      type: object
+      required:
+        - code
+      properties:
+        code:
+          description: NumEcoEval reference
+          type: string
+          default: laptop-3
+        value:
+          description: Value to display
+          type: string
+          default: Laptop
+        lifespan:
+          description: lifespan of the device
+          type: number
+          format: double
+        defaultCpuCores:
+          description: default cpu cores value
+          type: number
+          format: double
+        defaultGpuCount:
+          description: default GPU count value
+          type: number
+          format: int64
+        defaultGpuMemory:
+          description: default GPU memory value
+          type: number
+          format: int64
+        defaultRamSize:
+          description: default RAM size value
+          type: number
+          format: double
+        defaultDatacenterPue:
+          description: default Datacenter PUE value
+          type: number
+          format: double
+    NetworkTypeRefRest:
+      description: Network type referential
+      type: object
+      properties:
+        code:
+          description: Network type code
+          type: string
+        value:
+          description: Network type value
+          type: string
+        type:
+          description: Network type type
+          type: string
+        annualQuantityOfGo:
+          description: Network type annualQuantityOfGo
+          type: number
+        country:
+          description: Network type country
+          type: string
+    ServerHostRefRest:
+      description: Server Host referential
+      type: object
+      properties:
+        code:
+          description: Server host code
+          type: integer
+          format: int64
+        value:
+          description: Server host value
+          type: string
+        type:
+          description: Server host type
+          type: string
+        reference:
+          description: Server host reference
+          type: string
+        characteristic:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerHostRefCharacteristic"
+    ServerHostRefCharacteristic:
+      description: Server host characteristic
+      properties:
+        code:
+          description: characteristic code
+          type: string
+          enum: [ lifespan, vCPU, disk, annualElectricityConsumption ]
+          example: vCPU
+        value:
+          description: characteristic value
+          type: number
+          format: double
+    RestError:
+      description: Standard object for API error responses
+      type: object
+      properties:
+        code:
+          description: Error code
+          type: string
+        message:
+          description: Error message
+          type: string
+        status:
+          description: Response HTTP Status Code
+          type: integer
+        timestamp:
+          description: Error date/time
+          type: string
+          format: date-time
+    RestValidationError:
+      description: Standard object for API validation error responses
+      type: object
+      properties:
+        field:
+          description: Field in error
+          type: string
+        error:
+          description: Error code
+          type: string
+        message:
+          description: error msg
+          type: string
+
+    InventoryType:
+      type: string
+      enum:
+        - INFORMATION_SYSTEM
+        - SIMULATION
+
+    WorkspaceStatus:
+      type: string
+      enum:
+        - ACTIVE
+        - TO_BE_DELETED
+        - INACTIVE
+
+    InventoryCreateRest:
+      description: Inventory Create information
+      type: object
+      properties:
+        name:
+          type: string
+        type:
+          type: string
+          $ref: "#/components/schemas/InventoryType"
+          default: INFORMATION_SYSTEM
+
+    InventoryUpdateRest:
+      description: Inventory Create information
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        criteria:
+          type: array
+          items:
+            type: string
+        enableDataInconsistency:
+          type: boolean
+          description: The flag to enable data consistency view
+        note:
+          $ref: "#/components/schemas/NoteUpsertRest"
+
+    NoteRest:
+      description: Note for a digital service or IS
+      type: object
+      properties:
+        content:
+          type: string
+        creation_date:
+          type: string
+          format: date-time
+        last_update_date:
+          type: string
+          format: date-time
+
+    NoteUpsertRest:
+      description: Note update
+      type: object
+      required:
+        - content
+      properties:
+        content:
+          type: string
+
+    BusinessHoursRest:
+      description: Business hours
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        day:
+          type: string
+        start_time:
+          type: string
+        end_time:
+          type: string
+
+    #    SubscribertRest:
+    #      type: object
+    #      properties:
+    #        name:
+    #          type: string
+    #        impactStep:
+    #          type: array
+    #          items:
+    #            $ref: "#/components/schemas/OrganizationRest"
+
+    WorkspaceUpsertRest:
+      description: Workspace update
+      type: object
+      required:
+        - organizationId
+        - name
+      properties:
+        organizationId:
+          description: Organization id
+          type: integer
+          format: int64
+        name:
+          description: workspace name
+          type: string
+          pattern: "^[a-zA-Z0-9\\-\\_]+$"
+        status:
+          description: workspace status
+          type: string
+          $ref: "#/components/schemas/WorkspaceStatus"
+          default: ACTIVE
+        dataRetentionDays:
+          description: workspace date retention days
+          type: integer
+          format: int64
+        criteriaIs:
+          type: array
+          items:
+            type: string
+        criteriaDs:
+          type: array
+          items:
+            type: string
+
+    AiParameterRest:
+      description: Estimations and recommendations made for of an AI Parameter
+      type: object
+      required: [ modelName, nbParameters, framework, quantization ]
+      properties:
+        id:
+          type: integer
+          format: int64
+        modelName:
+          type: string
+        nbParameters:
+          type: string
+        framework:
+          type: string
+        type:
+          type: string
+        quantization:
+          type: string
+        totalGeneratedTokens:
+          type: integer
+          format: int64
+        numberUserYear:
+          type: integer
+          format: int64
+        averageNumberRequest:
+          type: integer
+          format: int64
+        averageNumberToken:
+          type: integer
+          format: int64
+        isInference:
+          type: boolean
+        isFinetuning:
+          type: boolean
+        creationDate:
+          type: string
+          format: date-time
+        lastUpdateDate:
+          type: string
+          format: date-time
+
+    CriteriaRest:
+      description: Criteria to evaluate the impact
+      type: object
+      properties:
+        criteria:
+          type: array
+          items:
+            type: string
+
+    AllEvaluationStatusRest:
+      description: evaluation status
+      type: object
+      properties:
+        response:
+          type: string
+
+    UserDetailsRest:
+      description: user email
+      type: object
+      properties:
+        email:
+          type: string
+
+    OrganizationDetailsRest:
+      description: organizations linked to user's domain
+      type: object
+      properties:
+        id:
+          type: number
+        name:
+          type: string
+        workspaces:
+          type: array
+          items:
+            $ref: "#/components/schemas/WorkspaceDetailsRest"
+
+    WorkspaceDetailsRest:
+      description: workspaces linked to organizations
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        status:
+          type: string
+    AIConfigurationRest:
+      description: Estimations and recommendations made for of an AI Service configuration
+      type: object
+      properties:
+        modelName:
+          type: string
+        nbParameters:
+          type: string
+        framework:
+          type: string
+        quantization:
+          type: string
+        totalGeneratedTokens:
+          type: integer
+          format: int64
+        infrastructureType:
+          type: string
+          enum: [ SERVER_DC, LAPTOP, DESKTOP ]
+        nbCpuCores:
+          type: integer
+          format: int64
+        nbGpu:
+          type: integer
+          format: int64
+        gpuMemory:
+          type: integer
+          format: int64
+        ramSize:
+          type: integer
+          format: int64
+
+    AIServiceEstimationRest:
+      description: Estimations and recommendations made for of an AI Service configuration
+      type: object
+      properties:
+        electricityConsumption:
+          type: number
+          format: float
+        runtime:
+          type: number
+          format: float
+        recommendations:
+          type: array
+          items:
+            $ref: "#/components/schemas/RecommendationRest"
+
+    RecommendationRest:
+      description: Recommendation of best practices to decrease the impact
+      type: object
+      properties:
+        type:
+          type: string
+        topic:
+          type: string
+        example:
+          type: string
+        expectedReduction:
+          type: string
+
+    AIModelConfigRest:
+      description: Existing configurations for AI model parameters
+      type: object
+      properties:
+        modelName:
+          type: string
+        parameters:
+          type: string
+        framework:
+          type: string
+        quantization:
+          type: string
+
+    InAiInfrastructureRest:
+      description: Version
+      type: object
+      required: [ infrastructureType, location ]
+      properties:
+        infrastructureType:
+          type: object
+          $ref: "#/components/schemas/DeviceTypeRefRest"
+        nbCpuCores:
+          type: integer
+          format: int64
+        nbGpu:
+          type: integer
+          format: int64
+        gpuMemory:
+          type: integer
+          format: int64
+        ramSize:
+          type: integer
+          format: int64
+        location:
+          type: string
+          maxLength: 50
+          pattern: "^[A-Za-z ]*$"
+        pue:
+          type: number
+          format: double
+          minimum: 0
+        complementaryPue:
+          type: number
+          format: double
+          minimum: 0
+
+    SharedDigitalServiceReferentialRest:
+      type: object
+      properties:
+        networkTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/NetworkTypeRefRest"
+        terminalTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/DeviceTypeRefRest"
+        computeServerTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerHostRefRest"
+        storageServerTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerHostRefRest"
+        countries:
+          $ref: "#/components/schemas/BoaviztaCountriesRest"
+        aiServerTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/ServerHostRefRest"
+    BoaviztaCountriesRest:
+      type: object
+      additionalProperties:
+        type: string
+
+    DigitalServiceVersionsListRest:
+      description: List of Digital Service Versions
+      type: object
+      properties:
+        digitalServiceUid:
+          type: string
+        digitalServiceVersionUid:
+          type: string
+        versionName:
+          type: string
+        versionType:
+          type: string
+        lastCalculationDate:
+          type: string
+          format: date-time
+
+    PromoteDigitalServiceVersionRest:
+      description: Promote Digital Service Version response
+      type: object
+      properties:
+        digitalServiceUid:
+          type: string
+        digitalServiceVersionUid:
+          type: string
+        isPromoted:
+          type: boolean
+
+    ValidateDuplicatesRest:
+      type: object
+      description: Response used to validate duplicate digital service and version names within a workspace
+      properties:
+        dsNames:
+          type: array
+          description: List of digital service names under the workspace
+          items:
+            type: string
+        versionNames:
+          type: array
+          description: List of digital service version names
+          items:
+            type: string
+
+    # This schema represents the response for getting renewal details for digital service or inventory
+    RenewRest:
+      type: object
+      description: get renewal details for digital service or inventory
+      properties:
+        serviceName:
+          type: string
+          description: Name of the service to renew
+        serviceId:
+          type: string
+          description: Uid of the service to renew, it can be digital service uid or inventory uid
+        expiryDate:
+          type: string
+          description: Expiry date of the service to renew
+        retentionDays:
+          type: Integer
+          description: Retention days of the service renewal
+
+    # This schema represents the request body for updating renewal details for digital service or inventory
+    RenewUpdateRest:
+      type: object
+      description: update renewal details for digital service or inventory
+      properties:
+        retentionDays:
+          type: Integer
+          description: Retention days to update for the service renewal
+        action:
+          type: string
+          description: Action to perform for the renewal, it can be "renew" or "cancel"
+        serviceId:
+          type: string
+          description: Uid of the service to renew, it can be digital service uid or inventory id
+
+    RenewResponseRest:
+      type: object
+      description: response for updating renewal details for digital service or inventory
+      properties:
+        serviceId:
+          type: string
+          description: Uid of the service to renew, it can be digital service uid or inventory id
+        isRenewed:
+          type: boolean
+        responseMessage:
+          type: string
+          description: Response message for the renewal update action
+
+    ReleaseNotesPublishRest:
+      type: object
+      description: Request body for publishing release notes
+      required:
+        - content
+      properties:
+        content:
+          type: string
+          minLength: 8
+          description: Content of the release notes
+
+    ReleaseNoteRest:
+      type: object
+      description: A published release note
+      required:
+        - id
+        - content
+      properties:
+        id:
+          type: integer
+          format: int64
+          description: Database identifier of this release note
+        content:
+          type: string
+          description: Content of the release notes

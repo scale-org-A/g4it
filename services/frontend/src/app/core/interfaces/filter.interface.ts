@@ -1,0 +1,37 @@
+export interface Filter<T = string | TransformedDomain> {
+    [key: string]: T[];
+}
+
+export interface ApplicationFiltersRest {
+    environment: string[];
+    equipmentType: string[];
+    lifeCycle: string[];
+    domains: ApplicationDomainHierarchyRest[];
+}
+
+interface ApplicationDomainHierarchyRest {
+    domain: string;
+    subDomains: string[];
+}
+
+export interface ConstantApplicationFilter extends ApplicationFilterItem {
+    children?: ApplicationFilterItem[];
+}
+
+interface ApplicationFilterItem {
+    field: string;
+    translated: boolean;
+}
+
+export interface TransformedDomain extends TransformedDomainItem {
+    children: TransformedDomainItem[];
+}
+
+export interface TransformedDomainItem {
+    field: string;
+    label: string;
+    key: string;
+    checked: boolean;
+    visible: boolean;
+    collapsed?: boolean;
+}

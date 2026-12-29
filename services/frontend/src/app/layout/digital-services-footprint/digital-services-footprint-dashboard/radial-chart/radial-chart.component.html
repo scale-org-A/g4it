@@ -1,0 +1,15 @@
+@if (showInconsitency()) {
+    <app-stack-bar-chart
+        [xAxisInput]="xAxisInput"
+        [statusCountMap]="criteriaMap"
+        (selectedStackBarClick)="selectedStackBarClick($event)"
+    />
+} @else {
+    <div
+        echarts
+        [options]="options"
+        (chartClick)="onChartClick($event)"
+        [style.height]="isCompareScreen ? '480px' : '520px'"
+        style="margin: 0; margin-top: 20px"
+    ></div>
+}
